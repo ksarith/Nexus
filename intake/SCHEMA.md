@@ -18,6 +18,19 @@ Source of truth for the intake surface (originally the Notion database).
 | **Verification Notes** | Text | Sweep notes, citations, skew disclosures |
 | **Ruling Owed** | Checkbox | Whether a human ruling is still required |
 
+## Provenance (optional, filled at import)
+
+Recorded when a Notion page is exported into Nexus, to make later reconciliation possible. Leave blank where unknown; do not backfill by guessing. These are not working fields and need no upkeep after import.
+
+| Field | Notes |
+|-------|-------|
+| Notion URL | Source page URL |
+| Notion Page ID | Source page identifier |
+| Notion Last Edited | As shown in Notion at export |
+| Exported On | Date the page was copied into Nexus |
+| Exported By | Agent or person who did the export |
+| Completeness | Full / Partial (say what is missing) |
+
 ## Status groups (as defined in Notion)
 
 - **to_do**: New

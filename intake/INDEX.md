@@ -3,6 +3,12 @@
 Snapshot of rows present in the live Notion Fleet Agent Intake database as of the baseline compilation.  
 Full page bodies are not yet expanded into `rows/`; this is the metadata index for orientation and migration planning.
 
+**Snapshot metadata**
+
+- Exported on: 2026-12-02
+- Completeness: **Partial**. Contains INTAKE-10 to INTAKE-22 only; INTAKE-1 to 9 are not included.
+- Provenance: Notion page IDs, URLs and last-edited dates were not captured in this snapshot.
+
 | Intake ID | Title | Date | Source | Repository | Status | Verified | Refuted | Ruling Owed | Head SHA (pinned) |
 |-----------|-------|------|--------|------------|--------|----------|---------|-------------|-------------------|
 | 22 | LazarusForge Integrity Audit — 2026-12-02 | 2026-12-02 | Grok | LazarusForge | New | — | — | No | bbebe2bd4d5a0524fda42dba16f25d44f3460250 |
