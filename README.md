@@ -26,7 +26,7 @@ This baseline captures the state of the Notion layer as of 2026-12-02:
 
 - Fleet Operations Hub index and open items
 - Fleet Agent Intake database schema + workflow
-- Key protocol pages (Workflow v1, Guided Operations, Decision Metrics, etc.)
+- Protocol pages: Workflow v1 and Guided Operations (Guided Operations is a working reconstruction, not the verbatim Notion page)
 - Snapshot of recent intake rows (titles, status, key metadata)
 
 ## Structure
@@ -38,16 +38,26 @@ Nexus/
 │   └── FLEET_OPERATIONS_HUB.md
 ├── protocols/
 │   ├── Fleet_Agent_Intake_Workflow_v1.md
-│   ├── Guided_Operations_Working_Practice_v0.1.md
-│   └── ...
+│   └── Guided_Operations_Working_Practice_v0.1.md   # reconstruction
 ├── intake/
 │   ├── SCHEMA.md             # Property definitions + status model
 │   ├── INDEX.md              # Current intake rows (snapshot)
-│   └── rows/                 # Individual intake pages (to be expanded)
+│   └── rows/                 # NOT YET CREATED: individual intake pages
 ├── ops/
-│   └── ...                   # Decision metrics, solution scout, automation directions
+│   └── README.md             # Placeholder. Decision Metrics, Solution Scout reports,
+│                             # Automation Directions and Co-Author Action Passes still to import
 └── archive/                  # Historical / superseded material
 ```
+
+## Known Baseline Gaps (2026-12-02)
+
+- Decision Metrics, Solution Scout reports, Automation Directions and Co-Author Action Passes are listed in the Hub but not yet imported (`ops/`).
+- Guided Operations is a reconstruction; the original Notion page text is not yet captured.
+- `intake/INDEX.md` is partial: INTAKE-10 to INTAKE-22 only. INTAKE-1 to 9 (including INTAKE-2) are not included.
+- Pages referenced by the Hub's open items (both Connector Reviews, Fleet Vibe Proposal, Forge External Review Pipeline v0.1) are not yet imported.
+- No provenance captured yet (Notion page IDs, URLs, last-edited and export dates). See optional provenance fields in `intake/SCHEMA.md`.
+- INTAKE-17 and INTAKE-18 are near-duplicates; both preserved pending human disposition.
+- Open question: whether the daily sweep falls inside the EIP v0.8 scheduled findings-only exception.
 
 ## Status Model (from Workflow v1)
 
