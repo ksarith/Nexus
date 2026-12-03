@@ -1,4 +1,4 @@
-# fleet/skills/
+# coalition/skills/
 
 Short, repeatable procedures. Draft v0.1. Each file has a name and one-line description in its frontmatter.
 
