@@ -36,10 +36,15 @@ Nexus/
 ├── protocols/
 │   ├── Fleet_Agent_Intake_Workflow_v1.md
 │   └── Guided_Operations_Working_Practice_v0.1.md   # reconstruction
+├── coalition/                # Draft v0.1 (proposed, not ruled)
+│   ├── workers/              # Roles: Custodian, Auditor, Architecture, Solution Scout, Historian
+│   └── skills/               # Short repeatable procedures any worker can use
 ├── intake/
 │   ├── SCHEMA.md             # Property definitions + status model
 │   ├── INDEX.md              # Current intake rows (snapshot)
 │   └── rows/                 # NOT YET CREATED: individual intake pages
+├── scripts/
+│   └── validate_intake.py    # Validates intake rows against INDEX.md
 ├── ops/
 │   └── README.md             # Placeholder. Decision Metrics, Solution Scout reports,
 │                             # Automation Directions and Co-Author Action Passes still to import
@@ -50,7 +55,7 @@ Nexus/
 
 - Decision Metrics, Solution Scout reports, Automation Directions and Co-Author Action Passes are listed in the Hub but not yet imported (`ops/`).
 - Guided Operations is a reconstruction; the original Notion page text is not yet captured.
-- `intake/INDEX.md` is partial: INTAKE-10 to INTAKE-22 only. INTAKE-1 to 9 (including INTAKE-2) are not included.
+- `intake/INDEX.md` is partial: INTAKE-10 to INTAKE-24 only. INTAKE-1 to 9 (including INTAKE-2) are not included.
 - Pages referenced by the Hub's open items (both Connector Reviews, Fleet Vibe Proposal, Forge External Review Pipeline v0.1) are not yet imported.
 - No provenance captured yet (Notion page IDs, URLs, last-edited and export dates). See optional provenance fields in `intake/SCHEMA.md`.
 - INTAKE-17 and INTAKE-18 are near-duplicates; both preserved pending human disposition.
