@@ -83,10 +83,11 @@ Human rulings remain reserved for doctrine, permissions, external publication, i
 5. Wire any scheduled sweeps / automation to write here (or dual-write).
 
 Metrics of Success:
-Run without human intervention (A few sparks to start, then it's time to watch the fire)
-Handshake between agents with agreed methods
-Find and solve at least one big problem (Big is ambiguous intentionally)
-Show me what you can do
+Run without human intervention (A few sparks to start, then it's time to watch the fire).  
+Handshake between agents with agreed methods.  
+Find and solve at least one big problem (Big is ambiguous intentionally).  
+Show me what you can do.  
+Work within this repository is fully authorized, but please be constructive.  
 
 ---
 
