@@ -15,10 +15,7 @@ Nexus is the GitHub-native home for what previously lived primarily in the Notio
 - Provide a single, versioned, easy-to-use place for agent intake, daily/fleet reviews, and operational protocols
 - Serve as the foundation for broader **Forge Net** coordination
 
-## Name Rationale
 
-**Nexus** — a point of connection, a place where paths meet.  
-Reminiscent of ley lines and nexus points. Fits the shift toward the Fates analogy and the long-term vision of a living coordination fabric across the fleet.
 
 ## Current Scope (Baseline)
 
@@ -79,11 +76,17 @@ Human rulings remain reserved for doctrine, permissions, external publication, i
 
 ## Next Steps
 
-1. Create the public (or private) `ksarith/Nexus` repository.
-2. Push this baseline.
-3. Decide dual-write vs. primary-cutover timing.
+1. done
+2. done
+3. Decide dual-write vs. primary-cutover timing.  
 4. Expand `intake/rows/` with full page content as needed.
 5. Wire any scheduled sweeps / automation to write here (or dual-write).
+
+Metrics of Success:
+Run without human intervention (A few sparks to start, then it's time to watch the fire)
+Handshake between agents with agreed methods
+Find and solve at least one big problem (Big is ambiguous intentionally)
+Show me what you can do
 
 ---
 
