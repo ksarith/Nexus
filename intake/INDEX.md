@@ -1,18 +1,20 @@
-# Fleet Agent Intake — Index (Snapshot 2026-12-02)
+# Fleet Agent Intake — Index (Snapshot 2026-12-03)
 
 Snapshot of rows present in the live Notion Fleet Agent Intake database as of the baseline compilation.  
 Full page bodies are not yet expanded into `rows/`; this is the metadata index for orientation and migration planning.
 
 **Snapshot metadata**
 
-- Exported on: 2026-12-02
-- Completeness: **Partial**. Contains INTAKE-10 to INTAKE-22 only; INTAKE-1 to 9 are not included.
+- Exported on: 2026-12-02; rows 21–24 refreshed from Notion on 2026-12-03 (21 and 22 changed New → Verified; 23 and 24 added)
+- Completeness: **Partial**. Contains INTAKE-10 to INTAKE-24 only; INTAKE-1 to 9 are not included.
 - Provenance: Notion page IDs, URLs and last-edited dates were not captured in this snapshot.
 
 | Intake ID | Title | Date | Source | Repository | Status | Verified | Refuted | Ruling Owed | Head SHA (pinned) |
 |-----------|-------|------|--------|------------|--------|----------|---------|-------------|-------------------|
-| 22 | LazarusForge Integrity Audit — 2026-12-02 | 2026-12-02 | Grok | LazarusForge | New | — | — | No | bbebe2bd4d5a0524fda42dba16f25d44f3460250 |
-| 21 | Fleet Daily Review — 2026-12-02 | 2026-12-02 | Grok | Fleet-wide | New | — | — | No | 7d85421ff1bd56c39cd4cfa2262f866f76c177e9 |
+| 24 | LazarusForge Integrity Audit — 2026-12-03 | 2026-12-03 | Grok | LazarusForge | New | — | — | No | bbebe2bd4d5a0524fda42dba16f25d44f3460250 |
+| 23 | Fleet Daily Review — 2026-12-03 | 2026-12-03 | Grok | Fleet-wide | New | — | — | No | 7c0fd8782daf31fb4e2251f5f8ee634c7242362a |
+| 22 | LazarusForge Integrity Audit — 2026-12-02 | 2026-12-02 | Grok | LazarusForge | Verified | 6 | 0 | Yes | bbebe2bd4d5a0524fda42dba16f25d44f3460250 |
+| 21 | Fleet Daily Review — 2026-12-02 | 2026-12-02 | Grok | Fleet-wide | Verified | 13 | 0 | Yes | 7d85421ff1bd56c39cd4cfa2262f866f76c177e9 |
 | 20 | LazarusForge Integrity Audit — 2026-12-01 | 2026-12-01 | Grok | LazarusForge | Verified | 8 | 0 | Yes | bbebe2bd4d5a0524fda42dba16f25d44f3460250 |
 | 19 | Fleet Daily Review — 2026-12-01 | 2026-12-01 | Grok | Fleet-wide | Verified | 14 | 0 | Yes | 45b4cba529b8b81c0cd47b99411c50d8546af57d |
 | 18 | LazarusForge Integrity Audit — 2026-11-30 | 2026-11-30 | Grok | LazarusForge | Verified | 5 | 1 | Yes | bbebe2bd4d5a0524fda42dba16f25d44f3460250 |
