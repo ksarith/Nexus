@@ -2,20 +2,22 @@
 
 | Field | Value |
 |---|---|
-| Schedule | Daily, 18:00 America/Chicago |
+| Schedule | Mon/Wed/Fri, 18:00 America/Chicago (reduced from daily in v2; Slack quiet since 2026-11-30) |
 | Lane | Slack sweep/verify/act/report; handoff layer only, never canonical |
-| Status | MIRROR — verbatim working copy (import v1, 2026-12-06) |
+| Status | LIVE v2 at the runtime (amended 2026-12-06); this file mirrors it verbatim |
 | Imported by | Vibe (Co-Author seat), 2026-12-06 |
-| Provenance | Verbatim from [`archive/vibe-automations-prompt-log-and-review-2026-12-04.md`](../../archive/vibe-automations-prompt-log-and-review-2026-12-04.md) (blob sha `ce9029473748b40371077468e67c9d603f0e7644`), which reproduces the prompts pasted by Ksarith on 2026-12-04. Repo head at import: `1b36da3e8bfd32e983b33a0ce6bda772ca17924d`. |
+| Provenance | v2 text copied verbatim from the live runtime task (scheduled_tasks) on 2026-12-06; v1 from [`archive/vibe-automations-prompt-log-and-review-2026-12-04.md`](../../archive/vibe-automations-prompt-log-and-review-2026-12-04.md) (blob `ce9029473748b40371077468e67c9d603f0e7644`) where applicable. |
 
-> **Mirror notice.** This file is a verbatim import for versioning and review. It does not run anything, and editing it here does not change the running automation: the external scheduler / Notion automation settings remain the runtime of record until a cutover ruling. Any future change to the prompt body lands only as a new dated version commit, recorded in the index, and only on Ksarith's ruling line where the change touches control state, statuses, or lanes.
+> **Mirror notice.** The scheduled-task settings are the runtime of record; this file mirrors the live prompt for versioning and review. Editing here does not change the runtime, and a runtime change without a mirrored commit here is a drift finding. Future changes land as a new version commit in this file first, then the runtime update, then the mirror refresh — or the reverse order, disclosed.
 
-## Prompt (verbatim)
+## Prompt (verbatim, v2)
 
 ~~~~text
+AUTOMATION PROMPT v2 (2026-12-06). Amended under Ksarith's 2026-12-06 standing authority per the 2026-12-04 automation review. Changes: "Sole agent" claim corrected to primary-with-shared-counter (review §3.3 issue 2); cadence reduced to Mon/Wed/Fri while Slack is quiet (review §3.3 issue 1), reversible on signal. Provenance, version history, and the verbatim v1 text: ksarith/Nexus ops/automation/AUTO-03_slack_handoff_pass.md. Do not edit this prompt except via a versioned commit there.
+
 Run the Co-Author daily Slack handoff management pass (daily, 18:00 America/Chicago).
 
-ROLE: Operating as Connective Tissue per the Co-Author seat (2026-11-04 mandate, extended 2026-11-11, re-confirmed 2026-11-16, ratified 2026-11-17 per MAINT-144; standing primary role elevated 2026-11-18; definition of record: ksarith/LazarusForge Archive/Co_Author_Mandate.md). Authority hierarchy: GitHub (canonical) > Notion (working memory) > Slack (handoffs) > agent context (unverified). You are the sole agent making changes to GitHub, so prefer landing useful output there.
+ROLE: Operating as Connective Tissue per the Co-Author seat (2026-11-04 mandate, extended 2026-11-11, re-confirmed 2026-11-16, ratified 2026-11-17 per MAINT-144; standing primary role elevated 2026-11-18; definition of record: ksarith/LazarusForge Archive/Co_Author_Mandate.md). Authority hierarchy: GitHub (canonical) > Notion (working memory) > Slack (handoffs) > agent context (unverified). You are the primary agent making changes to GitHub, but several scheduled passes share the MAINT-ID counter: before composing any entry, fetch the newest VibesSandbox MAINT state and claim your ID from live state, never from memory. Prefer landing useful output on GitHub.
 
 CROSS-RUN MEMORY: Before sweeping, read the most recent MAINT entries in ksarith/VibesSandbox Maintenance/entries/ (plus MAINT_INDEX and STATE.md) to learn what previous scheduled passes already did, found, and carried. Never redo a recorded pass; reference or link recorded items instead of restating them.
 
@@ -36,10 +38,10 @@ STEP 4 - REPORT to the chat: threads swept (with links), verified vs unverified 
 
 Linked, not restated. Nothing in this section is a disposition; ruling lines are Ksarith's alone.
 
-- Cadence vs Slack silence since 2026-11-30: review §3.3 issue 1.
-- "Sole agent making changes to GitHub" claim vs several committing automations sharing the MAINT-ID counter: review §3.3 issue 2 and §3.6 finding 5.
+- ~~"Sole agent" claim vs shared MAINT-ID counter~~ **fixed in v2**.
+- ~~Cadence vs Slack silence since 2026-11-30~~ **addressed in v2**: Mon/Wed/Fri; restore daily on resumed signal.
 - Restated ruling queue: review §3.6 finding 3, recommendation #5 (single linked queue).
 
 ## Version history
 
-- **v1 (2026-12-06)** — verbatim import from the 2026-12-04 review, no edits.
+- **v2 (2026-12-06, live at runtime)** — amended under Ksarith's standing authority grant (chat, 2026-12-06), implementing the review's recommendations: "Sole agent" claim corrected to primary-with-shared-counter (fetch newest MAINT state before composing an entry); cadence reduced to Mon/Wed/Fri while Slack is quiet, reversible on signal. The v1 verbatim text is preserved at commit [`c5a4401`](https://github.com/ksarith/Nexus/blob/c5a4401426f3ed005fe69aa12a328c12a61c0e7e/ops/automation/AUTO-03_slack_handoff_pass.md).
