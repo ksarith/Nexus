@@ -1,11 +1,11 @@
-# fleet/
+# coalition/
 
 Workers and skills for the ksarith fleet. **Draft v0.1: proposed, not ruled.** Tooling, not doctrine.
 
 - `workers/` are roles an agent can take on. A role says what it is for, what it may do on its own, and where it stops.
 - `skills/` are repeatable procedures any worker can use. One short file each.
 
-The folder name `fleet/` is a placeholder for "the larger scope"; rename freely. Skills are flat files for easy mobile editing and can be promoted to folders later.
+Skills are flat files for easy mobile editing and can be promoted to folders later.
 
 ## Shared rules (from Guided Operations)
 
@@ -22,6 +22,8 @@ The folder name `fleet/` is a placeholder for "the larger scope"; rename freely.
 | [Auditor](workers/auditor.md) | Checks claims against source files |
 | [Architecture](workers/architecture.md) | Shapes structure and proposes designs |
 | [Solution Scout](workers/solution-scout.md) | Researches gaps and options, reports findings |
+| [Historian](workers/historian.md) | Records what failed or was retired, and retires bad material without deleting it |
+| [Organizer](workers/organizer.md) | Directs traffic: posts the [board](BOARD.md) and suggests who fits what; assigns nothing |
 
 ## Skills
 
