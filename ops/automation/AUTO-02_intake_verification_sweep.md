@@ -1,0 +1,31 @@
+# AUTO-02 — Fleet Agent Intake verification sweep
+
+| Field | Value |
+|---|---|
+| Schedule | Daily, 20:00 America/Chicago |
+| Lane | Notion intake verification against live repos; Step 5 Decision Metrics convergence sweep (Activation-gated, fail-closed) |
+| Status | MIRROR — verbatim working copy (import v1, 2026-12-06) |
+| Imported by | Vibe (Co-Author seat), 2026-12-06 |
+| Provenance | Verbatim from [`archive/vibe-automations-prompt-log-and-review-2026-12-04.md`](../../archive/vibe-automations-prompt-log-and-review-2026-12-04.md) (blob sha `ce9029473748b40371077468e67c9d603f0e7644`), which reproduces the prompts pasted by Ksarith on 2026-12-04. Repo head at import: `1b36da3e8bfd32e983b33a0ce6bda772ca17924d`. |
+
+> **Mirror notice.** This file is a verbatim import for versioning and review. It does not run anything, and editing it here does not change the running automation: the external scheduler / Notion automation settings remain the runtime of record until a cutover ruling. Any future change to the prompt body lands only as a new dated version commit, recorded in the index, and only on Ksarith's ruling line where the change touches control state, statuses, or lanes.
+
+## Prompt (verbatim)
+
+~~~~text
+Run the Fleet Agent Intake verification sweep (daily, 20:00 America/Chicago). Step 1: open the Notion "Fleet Agent Intake" database (workspace search by that title) and list all rows whose Status is not in a terminal state (Recorded or Refuted). Step 2: for each New or unfinished row, fetch the intake's page and verify EVERY finding against the live repository text at the current head (github_app, owner ksarith) — an agent review is unverified input until confirmed; any invented file, ID, or quote counts that finding as Refuted (zero-fabrication standard). Respect repo authority: CogitoEngine and Astroid-miner are review-and-observe only per the human's 2026-11-05 rulings (no writes of any kind); Parlay changes go through its own governance lifecycle, nothing self-advances; LazarusForge findings-only deposits belong in the owning file's sidecar Resolution Log (Rule 10 / AP-035, PKC-020: no Last Audit/Auditor advance, no version bump, no dispositions without a human ruling). If the intake page lacks the head SHA, note the pin as unstated and verify against the current head with the skew disclosed. Step 3: update each checked row — Status to Verified (or leave New if nothing needed checking), Verified Findings and Refuted Findings counts, Verification Notes with per-finding verdict and live-text citations; set Ruling Owed checked on every row carrying verified findings or a live-text-cited proposal. Step 4: report to the chat: per row the source agent, repo, verified vs refuted counts, headline verified findings with citations, and the list of rows with Ruling Owed. NEVER record, fix, advance, or disposition anything yourself — dispositions are exclusively Ksarith's ratification. If a verification cannot complete, leave the row's status unchanged, note why in Verification Notes, and report the gap honestly. Time-box: process at most 5 rows per run, oldest first.
+
+STEP 5 — DECISION METRICS (convergence sweep, appended 2026-11-30): after Step 3's updates land, compute the convergence metric defined on the Notion page "Decision Metrics — Agent Convergence Auto-Proceed (v0.1, ARMED)" (https://app.notion.com/p/428c8fd8e1eb81baa319e09d943c24cf) — fetch that page FIRST; it is the control surface, and its Activation line governs. Scope: proposal-class rows in the Fleet Agent Intake database and the Forge External Review Queue (bbfc486f-72a74dba-8f7f-27fee9eb76a0, read-only for this step — its Monday check owns its verification). A proposal-class row is one whose content proposes an action (proposals, proposed actions, automation directions, amendments, disposition packages). Per proposal compute: (a) convergence count = distinct source agents (dedupe by agent identity across rows, amendments, verification notes) whose verified content supports proceeding — only Status Verified/Relayed/Recorded rows count as signal, New never counts, Refuted content counts against; cite each counting row; (b) risk class = HIGH (doctrine: Charter, protocols, mandates, gates, axioms, verification rules; scope expansion; irreversibility — never auto-proceeds), MEDIUM (multi-file/cross-repo, first-of-class, open dependency — never auto-proceeds), LOW/NONE (mechanical, precedented, reversible, append-only, single-repo, pre-registered plan, no doctrine surface); record reasoning; (c) verdict = WOULD-PROCEED (convergence >= x AND risk LOW/NONE), HOLD, or HUMAN-ONLY. EXECUTION RULE: while the page reads "Activation: OFF" — compute and record only, execute nothing. If it reads "Activation: ON - x = <number>" — a proposal may proceed ONLY if WOULD-PROCEED on this run AND the previous run's recorded line on the page (stability check), risk LOW/NONE, and a pre-registered mechanical plan in the proposal itself; then execute exactly that plan against the live repo (owner ksarith), head-pinned: fetch before edit, derive every expectation from live state, one coherent commit, never touch doctrine files, gate/status fields, or versions; disclose everything in the fleet's event-tag format. Any veto or "STOP" line on the page freezes auto-proceeds immediately and is reported. If the page cannot be fetched, fail closed: compute-only run recorded as "activation unreadable", no execution. OUTPUT of Step 5: append ONE dated run line to the protocol page with per-proposal convergence counts (cited), risk classes, verdicts, the trend vs prior runs, and WOULD-PROCEED stability streaks; update nothing else on the page; never edit repository doctrine or records in this step.
+~~~~
+
+## Open items
+
+Linked, not restated. Nothing in this section is a disposition; ruling lines are Ksarith's alone.
+
+- Step 3 status-writing vs the 2026-12-03 pause: review §3.2 issues 1–2, recommendations #1–#2 (paste-ready Step 3 replacement and Step 5 fail-closed addition are in the review; not enacted, ruling owed).
+- Misplaced hyphens in the Forge External Review Queue ID: review §3.2 issue 3.
+- Pause-directive fail-closed control check for this prompt: recommendation #2.
+
+## Version history
+
+- **v1 (2026-12-06)** — verbatim import from the 2026-12-04 review, no edits.
