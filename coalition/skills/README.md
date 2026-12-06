@@ -18,3 +18,4 @@ Short, repeatable procedures. Draft v0.1. Each file has a name and one-line desc
 | [file-proposal](file-proposal.md) | Propose through intake, not protocols |
 | [daily-review](daily-review.md) | Produce the daily fleet review |
 | [item-review](item-review.md) | Review one item and report; no changes, no disposition |
+| [status-board](status-board.md) | Rewrite the coalition board |
