@@ -46,8 +46,9 @@ Nexus/
 ├── scripts/
 │   └── validate_intake.py    # Validates intake rows against INDEX.md
 ├── ops/
-│   └── README.md             # Placeholder. Decision Metrics, Solution Scout reports,
-│                             # Automation Directions and Co-Author Action Passes still to import
+│   ├── README.md             # Placeholder. Decision Metrics, Solution Scout reports,
+│   │                         # Automation Directions and Co-Author Action Passes still to import
+│   └── automation/           # AUTO-01..AUTO-07 mirrors (AUTO-05 retired 2026-12-07; AUTO-07 live)
 └── archive/                  # Historical / superseded material
 ```
 
@@ -55,7 +56,7 @@ Nexus/
 
 - Decision Metrics, Solution Scout reports, Automation Directions and Co-Author Action Passes are listed in the Hub but not yet imported (`ops/`).
 - Guided Operations is a reconstruction; the original Notion page text is not yet captured.
-- `intake/INDEX.md` is partial: INTAKE-10 to INTAKE-24 only. INTAKE-1 to 9 (including INTAKE-2) are not included.
+- `intake/INDEX.md` is partial: INTAKE-1 to 9 (including INTAKE-2) are not included. (2026-12-07 correction: the earlier "INTAKE-10 to INTAKE-24 only" line was stale — the 2026-12-07 relay snapshot covers INTAKE-10 to INTAKE-33.)
 - Pages referenced by the Hub's open items (both Connector Reviews, Fleet Vibe Proposal, Forge External Review Pipeline v0.1) are not yet imported.
 - No provenance captured yet (Notion page IDs, URLs, last-edited and export dates). See optional provenance fields in `intake/SCHEMA.md`.
 - INTAKE-17 and INTAKE-18 are near-duplicates; both preserved pending human disposition.
