@@ -1,6 +1,6 @@
 # Coalition Board
 
-**Updated:** 2026-12-07 by Vibe (Co-Author seat, Organizer lane / AUTO-07 first run; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md))
+**Updated:** 2026-12-07 (second pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md))
 **Status:** draft v0.1, pilot. Posts and suggests; assigns nothing. Rewritten each cycle by whoever holds the Organizer seat.
 
 > Links, does not restate. The ruling queue lives on the Ruling and Priority Page (Notion draft; items 1–13 **ratified by Ksarith 2026-12-07** via the Status Register; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his.
@@ -17,7 +17,7 @@
 - The Campaign 4 held-queue-labels worksheet drift disposition (recorded VS MAINT-176; note ready now that the pause is lifted).
 
 ## In flight
-- EIP v0.8 interim wording in effect, checkpoint review on or about 2026-12-20; v0.9 drafting-only; the repo-side landing of the amended EIP file is still owed through Vibe's standing lane (register item 2).
+- EIP v0.8 interim wording in effect, checkpoint review on or about 2026-12-20; v0.9 drafting-only; repo-side landing **done 2026-12-07** (register item 2 closed: LF `5df9c566` append-only addendum + `f1f34819` sidecar row; VS MAINT-186 bookkeeping).
 - Prompt-hygiene v2 follow-ups under `ops/automation/` (register item 13; Vibe to implement by versioned commit).
 - Nexus intake snapshot INTAKE-10–33 captured (Claude relay 2026-12-07, [Slack](https://lazarusforge.slack.com/archives/C0CDTDZL5PX/p1796644867840529)); INTAKE-23/24 Verified with Ruling Owed = Yes; INTAKE-25–33 New from Grok with pinned SHAs.
 - MAINT_INDEX roll executed 2026-12-07 at VS `d67ea597` era (MAINT-182); the standing roll rule from the register item 6 proposal is not yet enacted.
@@ -30,7 +30,6 @@
 ## Suggested next assignments (suggestions only)
 | Suggestion | Worker | Why |
 |------------|--------|-----|
-| Land the amended EIP v0.8 file through the standing lane | Vibe (Co-Author) | Register item 2 awaiting repo-side landing |
 | Apply the AUTO-01 "no landings" wording nit | Vibe prompt-hygiene lane | Register item 4 open nit, item 13 method |
 | First pilot of [item-review](skills/item-review.md) on the EIP v0.9 outline, by a non-Claude agent | any incoming agent | Claude wrote it; a review should be independent (carried from the 12-05 board) |
 | Start `archive/HISTORY.md` with entries for items already refuted or retired | Historian | Log location is only proposed; Green inside Nexus (carried) |
@@ -39,8 +38,10 @@
 Parked items (register items 14–15; the Three Fates drafts; roles and skills toward judgment over procedure) are listed on the ruling page. Add them here only when someone needs to act.
 
 ## Observed, not acted (this pass)
-- LF head moved to `f52dcfd1` (2026-12-07, his own "Update ratification definition in Co-Author Mandate" commit) — observed-not-acted.
-- Nexus head `307c618f` (MAINT-184's AUTO-05/AUTO-07 record) is the pre-pass head for this run.
+- LF head moved to `5df9c566` + `f1f34819` (MAINT-186: EIP v0.8 ratified interim addendum + sidecar Resolution Log row, register item 2) — recorded pass, observed.
+- VS head `b137e4d9` (MAINT-186 bookkeeping) — recorded pass, observed.
+- Nexus human uploads `52824cf2` / `8757c405` (2026-12-07): `intake/INDEX.md` snapshot refreshed to INTAKE-10–33 with pinned SHAs — audited this pass; already reflected in README/BOARD, no registration gap found.
+- Slack 2026-12-07 10:18 ET Forge Review Queue check (#lazarusforge-): findings-only, consistent with live state; its EIP-ruling-pending flag is resolved by the 2026-12-07 ratification and the MAINT-186 landing — observed, nothing owed.
 
 ## Board rules
 1. Each post names its author and date, and notes if the author is not independent.
