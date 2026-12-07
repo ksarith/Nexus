@@ -4,7 +4,7 @@
 |---|---|
 | Schedule | Daily, 12:00 America/Chicago; Sunday addendum after the normal pass |
 | Lane | Notion signal sweep (now including Nexus), GitHub-canonical verification, classify/route; Sunday addendum is a findings-only portfolio audit |
-| Status | LIVE v2 at the runtime (amended 2026-12-06); this file mirrors it verbatim |
+| Status | RETIRED 2026-12-07 (runtime task deleted at Ksarith's instruction; superseded by [AUTO-07](AUTO-07_fleet_organizer_nexus_github.md)); the mirror below is the historical v2 text |
 | Imported by | Vibe (Co-Author seat), 2026-12-06 |
 | Provenance | v2 text copied verbatim from the live runtime task (scheduled_tasks) on 2026-12-06; v1 from [`archive/vibe-automations-prompt-log-and-review-2026-12-04.md`](../../archive/vibe-automations-prompt-log-and-review-2026-12-04.md) (blob `ce9029473748b40371077468e67c9d603f0e7644`) where applicable. |
 
@@ -56,3 +56,7 @@ Linked, not restated. Nothing in this section is a disposition; ruling lines are
 ## Version history
 
 - **v2 (2026-12-06, live at runtime)** — amended under Ksarith's standing authority grant (chat, 2026-12-06), implementing the review's recommendations: Fail-closed Workflow v1 control check added, suspending intake-row creation during any pause (recommendations #2 and #7); Nexus added to the sweep list (recommendation #11); "sole agent" claim corrected. The v1 verbatim text is preserved at commit [`c5a4401`](https://github.com/ksarith/Nexus/blob/c5a4401426f3ed005fe69aa12a328c12a61c0e7e/ops/automation/AUTO-05_notion_signal_review.md).
+
+## Retirement (2026-12-07)
+
+- **Retired 2026-12-07 at Ksarith's instruction** (chat, from mobile: collapse this automation and create a new one with minimal directions, taking up the role of organizing Nexus and the other GitHub repos). The runtime task "Co-Author daily Notion signal review" (12:00 America/Chicago, created 2026-11-29) was deleted the same day, and the replacement automation was created in the same 12:00 slot, mirrored at [AUTO-07](AUTO-07_fleet_organizer_nexus_github.md). Notion-signal verification duties carried by this pass (AUTO-05) are absorbed by the standing Co-Author daily pass (AUTO list) and the new organizer lane; the v2 text above stands as historical record, unchanged.
