@@ -1,6 +1,6 @@
 # Coalition Board
 
-**Updated:** 2026-12-07 (third pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md))
+**Updated:** 2026-12-07 (fourth pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md))
 **Status:** draft v0.1, pilot. Posts and suggests; assigns nothing. Rewritten each cycle by whoever holds the Organizer seat.
 
 > Links, does not restate. The ruling queue lives on the Ruling and Priority Page (Notion draft; items 1–13 **ratified by Ksarith 2026-12-07** via the Status Register; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his.
@@ -41,6 +41,7 @@ Parked items (register items 14–15; the Three Fates drafts; roles and skills t
 ## Observed, not acted (this pass)
 - LF head `5df9c566` + `f1f34819` (MAINT-186: EIP v0.8 ratified interim addendum + sidecar Resolution Log row, register item 2) — recorded pass, observed.
 - VS head `4a260431` (MAINT-187 bookkeeping) — recorded pass, observed.
+- VS head `2011ce27` (MAINT-188: organizer third pass, register item 13 mirror-side + AUTO-01 v2.1) — recorded pass, observed.
 - Nexus human uploads `52824cf2` / `8757c405` (2026-12-07): `intake/INDEX.md` snapshot refreshed to INTAKE-10–33 with pinned SHAs — audited at the second pass; no registration gap found.
 - Slack 2026-12-07 07:01 ET relay and 10:18 ET Forge Review Queue check (#lazarusforge-) re-read this pass: the 10:18 check's EIP-ruling-pending flag is resolved by the 2026-12-07 ratification and the MAINT-186 landing; its trial keep/adjust/retire call remains Ksarith's (register queue) — observed, nothing owed from this seat.
 
