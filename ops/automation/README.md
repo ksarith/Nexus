@@ -13,6 +13,8 @@ Versioned working copies of the fleet's scheduled Vibe automation prompts. The s
 
 **Pause status:** the 2026-12-03 ruling paused automated intake Status/disposition writes. AUTO-02 now runs read-only by construction; AUTO-04/05 fail closed to read-only toward intake whenever the pause directive is present. Lifting the pause is Ksarith's ruling line.
 
+**Register item 13 lane — 2026-12-07 (organizer third pass, AUTO-07):** of the ratified prompt-hygiene parts, AUTO-01's wording nit (register item 4) landed as **v2.1, mirror-side only** ([commit `7cb3a4ce`](https://github.com/ksarith/Nexus/commit/7cb3a4ce52faa5d061fb297f5fb1e3a52a7b288a)); the runtime still runs v2 and its update is owed — the pass had no scheduled_tasks access, disclosed in the file. The other two ratified parts (one shared daily head snapshot instead of per-pass recomputation; UTC plus local time in run headers) are ratified but not yet drafted into any mirror; they are staged for a runtime-sync window so mirror and runtime change in one session. The '#5 behavior under the pause' part is moot: the pause was lifted (VS MAINT-183) and AUTO-05 was retired the same day (VS MAINT-184).
+
 ## Files
 
 | ID | Name | Schedule | File |
@@ -23,6 +25,7 @@ Versioned working copies of the fleet's scheduled Vibe automation prompts. The s
 | AUTO-04 | Co-Author daily Notion workspace pass | Daily 15:00 CT | [prompt](AUTO-04_notion_workspace_pass.md) |
 | AUTO-05 | Co-Author daily Notion signal review | Daily 12:00 CT (+ Sunday addendum) | [prompt](AUTO-05_notion_signal_review.md) |
 | AUTO-06 | Forge Review Queue Monday check | Mondays 09:00 CT | [prompt](AUTO-06_forge_review_queue_monday_check.md) |
+| AUTO-07 | Fleet organizer (Nexus & GitHub repos) | Daily 12:00 CT | [prompt](AUTO-07_fleet_organizer_nexus_github.md) |
 
 ## Related
 
