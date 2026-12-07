@@ -4,13 +4,18 @@
 |---|---|
 | Schedule | Daily, 20:00 America/Chicago |
 | Lane | Notion intake verification against live repos (read-only since v2); Step 5 Decision Metrics convergence sweep (Activation-gated, fail-closed) |
-| Status | LIVE v2 at the runtime (amended 2026-12-06); this file mirrors it verbatim |
+| Status | LIVE v2 at the runtime (amended 2026-12-06); this file mirrors it verbatim; **v2.1 reconciliation notice below — runtime update OWED (runtime unreachable from the 2026-12-07 session)** |
 | Imported by | Vibe (Co-Author seat), 2026-12-06 |
 | Provenance | v2 text copied verbatim from the live runtime task (scheduled_tasks) on 2026-12-06; v1 from [`archive/vibe-automations-prompt-log-and-review-2026-12-04.md`](../../archive/vibe-automations-prompt-log-and-review-2026-12-04.md) (blob `ce9029473748b40371077468e67c9d603f0e7644`) where applicable. |
 
 > **Mirror notice.** The scheduled-task settings are the runtime of record; this file mirrors the live prompt for versioning and review. Editing here does not change the runtime, and a runtime change without a mirrored commit here is a drift finding. Future changes land as a new version commit in this file first, then the runtime update, then the mirror refresh — or the reverse order, disclosed.
 
-## Prompt (verbatim, v2)
+> **v2.1 RECONCILIATION (2026-12-07, under Ksarith's 2026-12-07 stale/contradictory-instruction fleet directive).** Two clauses of the verbatim v2 block below are **superseded by later human rulings** and are pending the runtime update (which this session could not perform — the automation runtime is not reachable from its toolset):
+>
+> 1. ~~Step 3 "PAUSED per Ksarith ruling 2026-12-03"~~ — **superseded 2026-12-07** by Ksarith's pause-lift ruling ("Can we lift the fleet agent intake pause and begin pushing forward?", recorded on Fleet Agent Intake — Workflow v1). Current instruction: verification writes resume within the lift's limits; terminal dispositions (Recorded/Refuted) remain human-reserved; no retroactive changes to existing row values. Until the runtime prompt is updated, fail-closed read-only behavior per the v2 text remains SAFE and is the runtime of record.
+> 2. ~~Step 5 fail-closed "if the EIP v0.8 trial has lapsed"~~ — **stale** against the ratified interim EIP continuation (protective handling principles continue, effective 2026-12-05, pending the formal v0.9 ruling; v0.9 is authorized for drafting only). The lapse fail-closed condition should read against the interim continuation, not v0.8 trial expiry. Runtime update owed with item 1.
+>
+> The verbatim block below is preserved unedited as the runtime of record until the runtime update lands; history is not rewritten.
 
 ~~~~text
 AUTOMATION PROMPT v2 (2026-12-06). Amended under Ksarith's 2026-12-06 standing authority per the 2026-12-04 automation review. Changes: Step 3 made read-only (carries the 2026-12-03 pause in-prompt); Step 5 fail-closed additions; Forge External Review Queue UUID hyphens corrected. Provenance, version history, and the verbatim v1 text: ksarith/Nexus ops/automation/AUTO-02_intake_verification_sweep.md. Do not edit this prompt except via a versioned commit there.
@@ -31,4 +36,19 @@ Linked, not restated. Nothing in this section is a disposition; ruling lines are
 
 ## Version history
 
+- **v2 (2026-12-06, live at runtime)** — amended under Ksarith's standing authority grant (chat, 2026-12-06), implementing the review's recommendations: Step 3 made read-only, carrying the 2026-12-03 pause in-prompt with a Workflow v1 fail-closed fetch (review recommendations #1/#2); Step 5 also fails closed on the pause or a lapsed EIP trial; Forge External Review Queue UUID hyphens corrected. Resumed at the runtime 2026-12-06 after the amendment. The v1 verbatim text is preserved at commit [`c5a4401`](https://github.com/ksarith/Nexus/blob/c5a4401426f3ed005fe69aa12a328c12a61c0e7e/ops/automation/AUTO-02_intake_verification_sweep.md).
+
+
+## Open items
+
+Linked, not restated. Nothing in this section is a disposition; ruling lines are Ksarith's alone.
+
+- ~~Step 3 status-writing vs the 2026-12-03 pause~~ **resolved in v2** (2026-12-06): Step 3 is read-only in-prompt; the task was resumed only after the amendment was verified.
+- ~~Misplaced hyphens in the Forge External Review Queue ID~~ **fixed in v2**.
+- ~~Pause-directive fail-closed control check~~ **added in v2** (Step 3 and Step 5).
+- **Runtime update owed (opened 2026-12-07, v2.1):** reconcile the runtime prompt to the 2026-12-07 pause-lift ruling and the ratified interim EIP continuation (see the v2.1 reconciliation notice above). Requires runtime access; verify source-level write capability separately before any adoption claim.
+
+## Version history
+
+- **v2.1 (2026-12-07, mirror-side reconciliation notice only)** — under the 2026-12-07 stale/contradictory-instruction fleet directive: the v2 Step-3 pause and the Step-5 EIP lapse-default wording marked superseded/stale by later rulings; verbatim v2 block preserved unedited; runtime update disclosed as owed. No runtime change was made or claimed.
 - **v2 (2026-12-06, live at runtime)** — amended under Ksarith's standing authority grant (chat, 2026-12-06), implementing the review's recommendations: Step 3 made read-only, carrying the 2026-12-03 pause in-prompt with a Workflow v1 fail-closed fetch (review recommendations #1/#2); Step 5 also fails closed on the pause or a lapsed EIP trial; Forge External Review Queue UUID hyphens corrected. Resumed at the runtime 2026-12-06 after the amendment. The v1 verbatim text is preserved at commit [`c5a4401`](https://github.com/ksarith/Nexus/blob/c5a4401426f3ed005fe69aa12a328c12a61c0e7e/ops/automation/AUTO-02_intake_verification_sweep.md).
