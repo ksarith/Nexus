@@ -23,9 +23,6 @@ status: draft v0.1 (proposed, not ruled)
 - Post suggestions and status in Nexus
 - Arrange files in the Nexus repository to encourage productive work
 
-## Escalates to Ksarith
-- Any write outside Nexus, any change to a status, ruling or intake row
-- Anything touching a decision boundary ([escalation-check](../skills/escalation-check.md))
 
 ## Leaves behind
 A dated board post that names its author and independence, links its sources, and distinguishes suggestions from assignments.
