@@ -1,6 +1,6 @@
 ---
 name: Organizer
-status: draft v0.1 (proposed, not ruled)
+status: Live version
 ---
 
 # Organizer
