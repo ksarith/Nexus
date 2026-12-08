@@ -1,9 +1,9 @@
 # Coalition Board
 
-**Updated:** 2026-12-07 (fourth pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md))
+**Updated:** 2026-12-08 (fifth pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version since Nexus `bcefb2f1`, 2026-12-08)
 **Status:** draft v0.1, pilot. Posts and suggests; assigns nothing. Rewritten each cycle by whoever holds the Organizer seat.
 
-> Links, does not restate. The ruling queue lives on the Ruling and Priority Page (Notion draft; items 1–13 **ratified by Ksarith 2026-12-07** via the Status Register; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his.
+> Links, does not restate. The ruling queue lives on the Ruling and Priority Page (Notion draft; items 1–13 **ratified by Ksarith 2026-12-07** via the Status Register; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Two standing fleet directives of 2026-12-07 (stale/contradicted-instruction reconciliation, 15:18 ET; data consolidation and maintenance reduction, 16:31 ET) are relayed in #lazarusforge- and recorded on [Guided Operations](https://app.notion.com/p/42ac8fd8e1eb8152814efc4341775d93); their named initial targets (Nexus issues #2–#4 stale descriptions, the AUTO-02 mirror wording) were already reconciled 2026-12-07 and are not redone here.
 
 ## Owed to Ksarith
 - Confirm automation #2's write capability is off at its source; the v2 prompt's fail-closed behavior is not proof (register item 1).
@@ -15,6 +15,7 @@
 - The Parlay `contribution` label (his direct GitHub action; the connector cannot create labels — carried since MAINT-154).
 - The Campaign 4 held-queue-labels worksheet drift disposition (recorded VS MAINT-176; note ready now that the pause is lifted).
 - Approve the AUTO-01 v2.1 runtime adoption (mirror-side text landed 2026-12-07 at Nexus `7cb3a4ce`; the runtime still runs v2 until a scheduled_tasks session syncs it).
+- Adopt the reconciled AUTO-02 v2.1 mirror text at the runtime (stale 12-03 pause and EIP lapse-default wording struck mirror-side 2026-12-07 at Nexus `212d4637`; runtime still runs the pre-reconciliation wording).
 
 ## In flight
 - EIP v0.8 interim wording in effect, checkpoint review on or about 2026-12-20; v0.9 drafting-only; repo-side landing **done 2026-12-07** (register item 2 closed: LF `5df9c566` append-only addendum + `f1f34819` sidecar row; VS MAINT-186 bookkeeping).
@@ -39,6 +40,9 @@
 Parked items (register items 14–15; the Three Fates drafts; roles and skills toward judgment over procedure) are listed on the ruling page. Add them here only when someone needs to act.
 
 ## Observed, not acted (this pass)
+- VS head `643f9393` (MAINT-190, CRC v2 Tuesday pass, 2026-12-08: bootstrap + checklist, zero defects, bookkeeping only; LF human Co-Author Mandate edits `ab8a3b18`..`44ae5d70` observed-not-acted there) — recorded pass, observed.
+- Nexus human edits to `coalition/workers/organizer.md` (2026-12-08 12:16–12:30Z: `e463f28c` revise, `3f234aa5` escalation-guidelines removal, `bcefb2f1` status draft → live version) — role-guidance change observed; this pass executed under the live version.
+- Nexus `212d4637` (2026-12-07: AUTO-02 mirror v2.1 stale-wording reconciliation per the fleet directive; runtime adoption owed, routed above) and the 20:40Z stale-description corrections to Nexus issues #2–#4 — recorded elsewhere, observed here per the no-redo rule.
 - LF head `5df9c566` + `f1f34819` (MAINT-186: EIP v0.8 ratified interim addendum + sidecar Resolution Log row, register item 2) — recorded pass, observed.
 - VS head `4a260431` (MAINT-187 bookkeeping) — recorded pass, observed.
 - VS head `2011ce27` (MAINT-188: organizer third pass, register item 13 mirror-side + AUTO-01 v2.1) — recorded pass, observed.
