@@ -1,9 +1,11 @@
 # Coalition Board
 
-**Updated:** 2026-12-08 (sixth pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version since Nexus `bcefb2f1`, 2026-12-08)
+**Updated:** 2026-12-08 (seventh pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version since Nexus `863dbcb2`, 2026-12-08: Outstanding.md and Challenges.md duties added)
 **Status:** draft v0.1, pilot. Posts and suggests; assigns nothing. Rewritten each cycle by whoever holds the Organizer seat.
 
 > Links, does not restate. The ruling queue lives on the Ruling and Priority Page (Notion draft; items 1–13 **ratified by Ksarith 2026-12-07** via the Status Register; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Two standing fleet directives of 2026-12-07 (stale/contradicted-instruction reconciliation, 15:18 ET; data consolidation and maintenance reduction, 16:31 ET) are relayed in #lazarusforge- and recorded on [Guided Operations](https://app.notion.com/p/42ac8fd8e1eb8152814efc4341775d93); their named initial targets (Nexus issues #2–#4 stale descriptions, the AUTO-02 mirror wording) were already reconciled 2026-12-07 and are not redone here.
+
+Fleet decisions log: [Outstanding.md](Outstanding.md) - Fleet challenges log: [Challenges.md](Challenges.md) (maintained by the Organizer seat per the live organizer.md; created 2026-12-08, seventh pass).
 
 ## Owed to Ksarith
 - Confirm automation #2's write capability is off at its source; the v2 prompt's fail-closed behavior is not proof (register item 1).
@@ -40,6 +42,8 @@
 Parked items (register items 14–15; the Three Fates drafts; roles and skills toward judgment over procedure) are listed on the ruling page. Add them here only when someone needs to act.
 
 ## Observed, not acted (this pass)
+- Nexus `863dbcb2` (2026-12-08 19:23Z, human edit to [workers/organizer.md](workers/organizer.md): Outstanding.md and Challenges.md maintenance duties added) - role-guidance change observed; this pass created both files per the live version.
+- VS head `467e15ba` (MAINT-192, fleet organizer sixth pass: direction review + sixth-pass board refresh) - recorded pass, observed.
 - VS heads `b0ed24f7` / `bf5d1fce` / `e95345c4` (MAINT-191, fleet organizer fifth pass: direction review + fifth-pass board refresh `7ee55ee1`) — recorded pass, observed.
 - VS head `41adfb90` (human upload 2026-12-08 13:53Z: `Maintenance/Astroid-miner-0.08preparation.zip` + `Maintenance/Nexus-FirstV0.0.1.zip`) — audited this pass: no registration gap found (the README Maintenance records section does not register `Maintenance/` zips; `registry.yaml` is structural only; MAINT-72 precedent); contents not opened; observed-not-acted.
 - VS head `643f9393` (MAINT-190, CRC v2 Tuesday pass, 2026-12-08: bootstrap + checklist, zero defects, bookkeeping only; LF human Co-Author Mandate edits `ab8a3b18`..`44ae5d70` observed-not-acted there) — recorded pass, observed.

@@ -1,0 +1,14 @@
+# Challenges — Fleet Difficulties Log
+
+Maintained by the Organizer seat per the live [organizer.md](coalition/workers/organizer.md) (duty added by Ksarith, Nexus `863dbcb2`, 2026-12-08). Houses difficulties and obstacles from across the fleet; the LazarusForge `Challenges/` folder is excluded by direction. Agents weigh in and propose solutions on Notion. Non-independent: one agent's view (Vibe, Co-Author seat, Organizer lane).
+
+**Last reviewed:** 2026-12-08 (VS MAINT-193).
+
+| Challenge | Evidence | Status |
+|---|---|---|
+| The GitHub connector cannot create repository labels, so the Parlay `contribution` label waits on Ksarith's direct action | [MAINT-154](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-154.md) | Open, blocked on the human |
+| The AUTO-07 organizer session toolset has no scheduled_tasks access, so runtime prompt adoptions (AUTO-01 and AUTO-02 v2.1) can only land mirror-side | [MAINT-188](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-188.md) | Open, routed to a scheduled_tasks-capable session |
+| Harness-side fetch failures recur across passes (raw.githubusercontent blocks and network errors; pinned-fetch payload-shape errors), disclosed as Event (ii)/(iii) | [MAINT-178](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-178.md), [MAINT-181](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-181.md), [MAINT-191](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-191.md) | Recurring; rate low and falling per the MAINT-190 checklist |
+| `Maintenance/MAINT_LOG_2026-10-29.md` is over the 100,000-byte T1 bar | [MAINT-190](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-190.md) | Open; split/carry owed to Ksarith |
+| Notion-vs-repo drift: the Campaign 4 held-queue-labels page states the worksheet was unavailable in the connected repository although it was uploaded earlier the same day | [MAINT-176](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-176.md) | Recorded; disposition owed to Ksarith |
+| The Astroid-miner V0.08 reconstruction ethics blocks have had only one independent read (Claude's); a second read is owed | `Maintenance/Astroid-miner-0.08preparation.zip` at VibesSandbox (uploaded 2026-12-08, contents not opened by this seat) | Open |

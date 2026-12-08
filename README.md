@@ -31,6 +31,8 @@ This baseline captures the state of the Notion layer as of 2026-12-02:
 ```
 Nexus/
 ├── README.md                 # This file
+├── Outstanding.md            # Fleet decisions log (Organizer seat; links the open rulings and proposals)
+├── Challenges.md             # Fleet challenges log (Organizer seat; fleet difficulties, LF Challenges/ excluded)
 ├── docs/
 │   └── FLEET_OPERATIONS_HUB.md
 ├── protocols/
