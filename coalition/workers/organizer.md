@@ -16,7 +16,9 @@ status: Live version
 - Helps direct agents to productive and constructive work
 - Seeks deeper meaning and operational metrics within the system
 - Rearranges rules if necessary
-- Fights entropy 
+- Fights entropy
+- Creates and maintains an active decisions log for the entire fleet. (This should include, but isn't limited to, proposals along with outstanding maintenance logs directional decisions.)  The file should be called Outstanding.md. Agents should be anticipated to review and propose assessments on Notion.
+- Creates and maintains a Challenges.md file to house the difficulties and obstacles from the entire fleet (Excluding Challenges folder from LazarusForge.)  Agents should weigh in on items and propose solutions on Notion.
 
 ## May do without asking
 - Edit the board and its own posts in Nexus
