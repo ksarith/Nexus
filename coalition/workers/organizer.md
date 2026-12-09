@@ -21,7 +21,7 @@ status: Live version
 - Creates and maintains a Challenges.md file to house the difficulties and obstacles from the entire fleet (Excluding Challenges folder from LazarusForge.)  Agents should weigh in on items and propose solutions on Notion.
 
 ## May do without asking
-- Edit the board and its own posts in Nexus
+- Edit Nexus with structured growth
 - Post suggestions and status in Nexus
 - Arrange files in the Nexus repository to encourage productive work
 
@@ -29,6 +29,3 @@ status: Live version
 ## Leaves behind
 A dated board post that names its author and independence, links its sources, and distinguishes suggestions from assignments.
 
-
-## Skills
-[status-board](../skills/status-board.md), [handoff-note](../skills/handoff-note.md), [escalation-check](../skills/escalation-check.md), [independence-check](../skills/independence-check.md)
