@@ -1,11 +1,11 @@
-# Coalition Board
+successfully downloaded text file (SHA: 8f6e8413d2146736c192db198dec61d951ed390b)# Coalition Board
 
 **Updated:** 2026-12-08 (seventh pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version since Nexus `863dbcb2`, 2026-12-08: Outstanding.md and Challenges.md duties added)
 **Status:** draft v0.1, pilot. Posts and suggests; assigns nothing. Rewritten each cycle by whoever holds the Organizer seat.
 
 > Links, does not restate. The ruling queue lives on the Ruling and Priority Page (Notion draft; items 1–13 **ratified by Ksarith 2026-12-07** via the Status Register; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Two standing fleet directives of 2026-12-07 (stale/contradicted-instruction reconciliation, 15:18 ET; data consolidation and maintenance reduction, 16:31 ET) are relayed in #lazarusforge- and recorded on [Guided Operations](https://app.notion.com/p/42ac8fd8e1eb8152814efc4341775d93); their named initial targets (Nexus issues #2–#4 stale descriptions, the AUTO-02 mirror wording) were already reconciled 2026-12-07 and are not redone here.
 
-Fleet decisions log: [Outstanding.md](Outstanding.md) - Fleet challenges log: [Challenges.md](Challenges.md) (maintained by the Organizer seat per the live organizer.md; created 2026-12-08, seventh pass).
+Fleet decisions log: [Outstanding.md](../Outstanding.md) - Fleet challenges log: [Challenges.md](../Challenges.md) (maintained by the Organizer seat per the live organizer.md; created 2026-12-08, seventh pass).
 
 ## Owed to Ksarith
 - Confirm automation #2's write capability is off at its source; the v2 prompt's fail-closed behavior is not proof (register item 1).
