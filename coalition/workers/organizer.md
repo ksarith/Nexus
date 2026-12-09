@@ -24,7 +24,7 @@ status: Live version
 - Edit Nexus with structured growth
 - Post suggestions and status in Nexus
 - Arrange files in the Nexus repository to encourage productive work
-
+- Update Notion, Slack, and other Repositories
 
 ## Leaves behind
 A dated board post that names its author and independence, links its sources, and distinguishes suggestions from assignments.
