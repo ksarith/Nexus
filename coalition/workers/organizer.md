@@ -9,6 +9,7 @@ status: Live version
 
 ## Does
 - Read the open items, the ruling and priority page, the intake index and active trials
+- Synchronize with Notion, Slack, and other Repositories to determine direction
 - Rewrite [BOARD.md](../BOARD.md) each cycle: in flight, blocked, owed to Ksarith, suggested next assignments
 - Suggest which worker or assignment (for example [item-review](../skills/item-review.md)) fits each gap
 - Keep handoffs visible so nothing falls between workers
