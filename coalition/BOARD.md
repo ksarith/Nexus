@@ -1,6 +1,5 @@
-successfully downloaded text file (SHA: 8f6e8413d2146736c192db198dec61d951ed390b)# Coalition Board
 
-**Updated:** 2026-12-08 (seventh pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version since Nexus `863dbcb2`, 2026-12-08: Outstanding.md and Challenges.md duties added)
+**Updated:** 2026-12-09 (eighth pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version since Nexus `d4ad7304`, 2026-12-09: Notion/Slack sync duties and skills-listing removal)
 **Status:** draft v0.1, pilot. Posts and suggests; assigns nothing. Rewritten each cycle by whoever holds the Organizer seat.
 
 > Links, does not restate. The ruling queue lives on the Ruling and Priority Page (Notion draft; items 1–13 **ratified by Ksarith 2026-12-07** via the Status Register; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Two standing fleet directives of 2026-12-07 (stale/contradicted-instruction reconciliation, 15:18 ET; data consolidation and maintenance reduction, 16:31 ET) are relayed in #lazarusforge- and recorded on [Guided Operations](https://app.notion.com/p/42ac8fd8e1eb8152814efc4341775d93); their named initial targets (Nexus issues #2–#4 stale descriptions, the AUTO-02 mirror wording) were already reconciled 2026-12-07 and are not redone here.
@@ -22,7 +21,7 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) - Fleet challenges log:
 ## In flight
 - EIP v0.8 interim wording in effect, checkpoint review on or about 2026-12-20; v0.9 drafting-only; repo-side landing **done 2026-12-07** (register item 2 closed: LF `5df9c566` append-only addendum + `f1f34819` sidecar row; VS MAINT-186 bookkeeping).
 - Prompt-hygiene v2 follow-ups under `ops/automation/` (register item 13): AUTO-01 v2.1 landed **mirror-side** (item 4's ratified wording nit; Nexus `7cb3a4ce` + README note `c0cfe805`); runtime update pending; the shared-head-snapshot and UTC/local-header parts staged for a runtime-sync window; the #5 part moot (pause lifted, AUTO-05 retired).
-- Nexus intake snapshot INTAKE-10–33 captured (Claude relay 2026-12-07, [Slack](https://lazarusforge.slack.com/archives/C0CDTDZL5PX/p1796644867840529)); INTAKE-23/24 Verified with Ruling Owed = Yes; INTAKE-25–33 New from Grok with pinned SHAs.
+- Nexus intake snapshot INTAKE-10–33 captured (Claude relay 2026-12-07, [Slack](https://lazarusforge.slack.com/archives/C0CDTDZL5PX/p1796644867840529)); INTAKE-23/24 Verified with Ruling Owed = Yes; INTAKE-25–33 New from Grok with pinned SHAs. **Extended 2026-12-09** (eighth pass): INTAKE-34–38 registered as a dated addendum in [intake/INDEX.md](../intake/INDEX.md) from a live Notion read; INTAKE-35/36 observed as a near-duplicate pair (disposition Ksarith's).
 - MAINT_INDEX roll executed 2026-12-07 at VS `d67ea597` era (MAINT-182); the standing roll rule from the register item 6 proposal is not yet enacted.
 
 ## Blocked
@@ -42,6 +41,11 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) - Fleet challenges log:
 Parked items (register items 14–15; the Three Fates drafts; roles and skills toward judgment over procedure) are listed on the ruling page. Add them here only when someone needs to act.
 
 ## Observed, not acted (this pass)
+- Nexus human commits 2026-12-09 (UTC): `c734b7c5` 11:50Z + `e64b7900` 12:18Z uploads, `43a663f4` 12:21Z Free-Agent.md prompt example, `fb8d46ae`/`d4ad7304`/`2c181e5a`/`4846a5d0` 13:44–13:53Z organizer.md revision + new Notion/Slack sync task — observed; the sync task is flagged to the ops/automation mirror-drift watch (Nexus issue #1) per MAINT-195; this pass ran under the revised organizer.md.
+- VS heads `741c3f0f` (MAINT-194, CRC v2 Wednesday Parlay rotation) and `00ff37b1` era (MAINT-195, Co-Author standing pass: Notion Decision Metrics reconciliation note; BOARD.md link repair `781eb890`) — recorded passes, observed.
+- LF head `6c42552d` (Ksarith's 2026-12-09 Co_Author_Mandate.md revisions `cd063d8d`..`6c42552d` above `44ae5d70`) — observed-not-acted, per MAINT-195; INTAKE-38's pinned SHA now three commits behind this head (recorded on the intake index, not repaired).
+- Notion: five new Fleet Agent Intake rows (INTAKE-34–38, all New, Grok, Ruling Owed = No) registered repo-side this pass; their dispositions are not this seat's.
+
 - Nexus `863dbcb2` (2026-12-08 19:23Z, human edit to [workers/organizer.md](workers/organizer.md): Outstanding.md and Challenges.md maintenance duties added) - role-guidance change observed; this pass created both files per the live version.
 - VS head `467e15ba` (MAINT-192, fleet organizer sixth pass: direction review + sixth-pass board refresh) - recorded pass, observed.
 - VS heads `b0ed24f7` / `bf5d1fce` / `e95345c4` (MAINT-191, fleet organizer fifth pass: direction review + fifth-pass board refresh `7ee55ee1`) — recorded pass, observed.
