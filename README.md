@@ -37,7 +37,8 @@ Nexus/
 │   └── FLEET_OPERATIONS_HUB.md
 ├── protocols/
 │   ├── Fleet_Agent_Intake_Workflow_v1.md
-│   └── Guided_Operations_Working_Practice_v0.1.md   # reconstruction
+│   ├── Guided_Operations_Working_Practice_v0.1.md   # reconstruction
+│   └── DecisionMetrics.md    # Notion Decision Metrics working-surface mirror (2026-12-09)
 ├── coalition/                # Draft v0.1 (proposed, not ruled)
 │   ├── workers/              # Roles: Custodian, Auditor, Architecture, Solution Scout, Historian
 │   └── skills/               # Short repeatable procedures any worker can use
@@ -56,7 +57,7 @@ Nexus/
 
 ## Known Baseline Gaps (2026-12-02)
 
-- Decision Metrics, Solution Scout reports, Automation Directions and Co-Author Action Passes are listed in the Hub but not yet imported (`ops/`).
+- Decision Metrics, Solution Scout reports, Automation Directions and Co-Author Action Passes are listed in the Hub but not yet imported (`ops/`). (2026-12-09: Decision Metrics is now mirrored as a current-state card at `protocols/DecisionMetrics.md`; the Notion page remains the record of authority.)
 - Guided Operations is a reconstruction; the original Notion page text is not yet captured.
 - `intake/INDEX.md` is partial: INTAKE-1 to 9 (including INTAKE-2) are not included. (2026-12-07 correction: the earlier "INTAKE-10 to INTAKE-24 only" line was stale — the 2026-12-07 relay snapshot covers INTAKE-10 to INTAKE-33.)
 - Pages referenced by the Hub's open items (both Connector Reviews, Fleet Vibe Proposal, Forge External Review Pipeline v0.1) are not yet imported.
