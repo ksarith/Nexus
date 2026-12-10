@@ -1,8 +1,8 @@
-# Outstanding — Fleet Decisions Log
+successfully downloaded text file (SHA: f338e80c1c24636a88f08dac20faca5e4a18df41)# Outstanding — Fleet Decisions Log
 
 Maintained by the Organizer seat per the live [organizer.md](coalition/workers/organizer.md) (duty added by Ksarith, Nexus `863dbcb2`, 2026-12-08). Links, does not restate. Nothing here is a disposition: every item awaits Ksarith's word. Non-independent: maintained by one agent (Vibe, Co-Author seat, Organizer lane).
 
-**Last reviewed:** 2026-12-10 (VS MAINT-198). Sources live-read this pass: the Ruling and Priority Page (Notion, last edited 2026-12-08 11:49Z), the Fleet Operations Hub (Notion, last edited 2026-12-09 23:56Z), the Decision Metrics page (Notion, reconciliation note of 2026-12-09), [coalition/BOARD.md](coalition/BOARD.md) (tenth pass), and the VibesSandbox MAINT entries cited below.
+**Last reviewed:** 2026-12-10 (twelfth organizer pass, VS MAINT-202). Sources live-read this pass: the Ruling and Priority Page (Notion, last edited 2026-12-08 11:49Z), the Fleet Operations Hub (Notion, last edited 2026-12-09 23:56Z), the Decision Metrics page (Notion), [coalition/BOARD.md](coalition/BOARD.md) (twelfth pass), and the VibesSandbox MAINT entries cited below. Change this pass: the Parlay `contribution` label row removed — resolved by Ksarith's direct GitHub action, verified applied to test issues #1/#2 by VS [MAINT-200](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-200.md); history remains in MAINT-154/200. Sources live-read this pass: the Ruling and Priority Page (Notion, last edited 2026-12-08 11:49Z), the Fleet Operations Hub (Notion, last edited 2026-12-09 23:56Z), the Decision Metrics page (Notion, reconciliation note of 2026-12-09), [coalition/BOARD.md](coalition/BOARD.md) (tenth pass), and the VibesSandbox MAINT entries cited below.
 
 ## Authoritative surfaces
 
@@ -16,7 +16,7 @@ Maintained by the Organizer seat per the live [organizer.md](coalition/workers/o
 | Item | Recorded at |
 |---|---|
 | Register items 1, 5, 8, 9, 10 and the intake-backlog batch rulings (~23 Ruling-Owed rows) | Ruling and Priority Page (Notion, above) |
-| Parlay `contribution` label - his direct GitHub action; the connector cannot create labels; carried since MAINT-154 | [MAINT-154](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-154.md) |
+ [MAINT-154](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-154.md) |
 | Campaign 4 held-queue-labels worksheet drift disposition | [MAINT-176](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-176.md) |
 | AUTO-01 v2.1 runtime adoption (mirror-side text at Nexus `7cb3a4ce`) | [MAINT-188](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-188.md) and [ops/automation](ops/automation) |
 | AUTO-02 v2.1 runtime adoption (reconciled mirror text at Nexus `212d4637`) | [coalition/BOARD.md](coalition/BOARD.md) Owed section |

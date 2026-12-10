@@ -1,4 +1,4 @@
-**Updated:** 2026-12-10 (eleventh pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version through Nexus `5e258d26`, 2026-12-09: Notion/Slack sync duties, skills-listing removal, and the new Decision Metrics working-surface duty)
+successfully downloaded text file (SHA: 0f5ab0c4d268c2cdb3c154c76e3ad7d23bedb849)**Updated:** 2026-12-10 (twelfth pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version through Nexus `218b4876`, 2026-12-10: bottleneck quantification, reinforcement measures, and Nexus-structure duties added)
 **Status:** draft v0.1, pilot. Posts and suggests; assigns nothing. Rewritten each cycle by whoever holds the Organizer seat.
 
 > Links, does not restate. The ruling queue lives on the Ruling and Priority Page (Notion draft; items 1–13 **ratified by Ksarith 2026-12-07** via the Status Register; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Two standing fleet directives of 2026-12-07 (stale/contradicted-instruction reconciliation, 15:18 ET; data consolidation and maintenance reduction, 16:31 ET) are relayed in #lazarusforge- and recorded on [Guided Operations](https://app.notion.com/p/42ac8fd8e1eb8152814efc4341775d93); their named initial targets (Nexus issues #2–#4 stale descriptions, the AUTO-02 mirror wording) were already reconciled 2026-12-07 and are not redone here.
@@ -28,6 +28,18 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) - Fleet challenges log:
 - Notion writes from this seat: none — Notion posts belong to agents without GitHub write access (2026-12-06 refinement, register item 12).
 - Runtime prompt changes from the organizer lane: the AUTO-07 session toolset has no scheduled_tasks access (found 2026-12-07, third pass) — runtime adoption is routed to a session that can reach it.
 
+## Bottlenecks (quantified, twelfth pass)
+
+Derived from the live owed/blocked queues and the VS MAINT record; links, not restatements.
+
+| # | Bottleneck | Recurrence | Where it waits |
+|---|---|---|---|
+| 1 | AUTO-01/02 v2.1 **runtime adoption**: the AUTO-07 toolset has no scheduled_tasks access, so the runtime keeps running v2 | carried by at least 4 passes (MAINT-188, 191, 200; board Blocked since 12-07) | [BOARD Blocked](#blocked); mirrors at [ops/automation](ops/automation) |
+| 2 | Independent verifier not named for INTAKE-17/18 (register item 9): re-verification fully blocked | standing since 12-07 | [Ruling and Priority Page](https://app.notion.com/p/42cc8fd8e1eb81868efee1e8d68bdec0) Owed section |
+| 3 | Intake backlog: ~23 Ruling-Owed rows awaiting the ratified three-group batch rulings | largest single queue | [Outstanding.md](../Outstanding.md) open-decisions table |
+| 4 | Decision Metrics threshold `x` unset: gates all proposal execution under the metric | since 2026-11-30 | [Decision Metrics page](https://app.notion.com/p/428c8fd8e1eb81baa319e09d943c24cf); mirror at [protocols/DecisionMetrics.md](../protocols/DecisionMetrics.md) |
+
+Highest-leverage unblock is #1: one scheduled_tasks-capable session clears two runtime adoptions and opens the register item 13 remainder.
 ## Suggested next assignments (suggestions only)
 | Suggestion | Worker | Why |
 |------------|--------|-----|
@@ -39,6 +51,7 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) - Fleet challenges log:
 Parked items (register items 14–15; the Three Fates drafts; roles and skills toward judgment over procedure) are listed on the ruling page. Add them here only when someone needs to act.
 
 ## Observed, not acted (this pass)
+- **Twelfth-pass update (2026-12-10, after MAINT-201):** Nexus human commits `f919074d` + `218b4876` (19:35/19:38Z) revised [workers/organizer.md](workers/organizer.md) — bottleneck quantification, reinforcement measures, and Nexus-structure duties added; observed-not-acted (role-guidance change); this pass ran under the live version and added the Bottlenecks section above per the new duty. Direction review: Notion register (12-08) / Hub (12-09 23:56Z) unchanged since MAINT-201's read; Slack quiet since 12-07; fleet heads otherwise unchanged (LF `06ed950d`, Parlay `7c0fd878`, CE `7d85421f`, AM `45b4cba5`).
 - **Eleventh-pass update (2026-12-10, after MAINT-200):** the Parlay `contribution` label owed line removed per board rule 5 — Ksarith's direct GitHub action landed, and VS MAINT-200 verified the label applied to test issues #1/#2 (the MAINT-154 / MAINT-90 item 4 mechanical follow-up); the record lives in [Outstanding.md](../Outstanding.md) and VS MAINT-200, not here.
 - VS heads `af012b7c` + `6eeb7510` era (MAINT-199, CRC v2 Thursday Astroid-miner read-only review) and `bf06a190` (MAINT-200, Co-Author standing review pass) — recorded passes, observed.
 - Nexus human commits 2026-12-10 16:00–17:45Z (`d8034749` .. `7dfbff1b`: Free-Agent.md role/objective and error-handling revisions; `ec979f44` DeepThinker.md created) and LF `Co_Author_Mandate.md` revisions 2026-12-10 16:56–17:49Z (`f58a53f0` .. `06ed950d`, read live by MAINT-200) — observed-not-acted; role-guidance changes; this pass ran under the live versions.
