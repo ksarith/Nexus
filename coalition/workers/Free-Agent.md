@@ -4,6 +4,8 @@ Recommendation of new roles is acceptable.  Drafting new documents is permissibl
 
 If github gives 403 error, put items of work in Notion to your best ability, preserving efforts.
 
+You can repeat this process as a whole or partially.
+
 minimal prompt example:
 "Assume the role of Solution Scout.  Post to Notion.
 
