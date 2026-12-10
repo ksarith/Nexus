@@ -1,4 +1,4 @@
-**Updated:** 2026-12-10 (tenth pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version through Nexus `5e258d26`, 2026-12-09: Notion/Slack sync duties, skills-listing removal, and the new Decision Metrics working-surface duty)
+**Updated:** 2026-12-10 (eleventh pass) by Vibe (Co-Author seat, Organizer lane / AUTO-07; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version through Nexus `5e258d26`, 2026-12-09: Notion/Slack sync duties, skills-listing removal, and the new Decision Metrics working-surface duty)
 **Status:** draft v0.1, pilot. Posts and suggests; assigns nothing. Rewritten each cycle by whoever holds the Organizer seat.
 
 > Links, does not restate. The ruling queue lives on the Ruling and Priority Page (Notion draft; items 1–13 **ratified by Ksarith 2026-12-07** via the Status Register; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Two standing fleet directives of 2026-12-07 (stale/contradicted-instruction reconciliation, 15:18 ET; data consolidation and maintenance reduction, 16:31 ET) are relayed in #lazarusforge- and recorded on [Guided Operations](https://app.notion.com/p/42ac8fd8e1eb8152814efc4341775d93); their named initial targets (Nexus issues #2–#4 stale descriptions, the AUTO-02 mirror wording) were already reconciled 2026-12-07 and are not redone here.
@@ -12,7 +12,6 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) - Fleet challenges log:
 - Name the independent verifier for INTAKE-17/18 (register item 9; not the Vibe seat).
 - Retire or keep the INTAKE-14 blocked state after one agent's dependency check (register item 10).
 - Intake-backlog batch rulings, ~23 Ruling-Owed rows, per the ratified three-group method.
-- The Parlay `contribution` label (his direct GitHub action; the connector cannot create labels — carried since MAINT-154).
 - The Campaign 4 held-queue-labels worksheet drift disposition (recorded VS MAINT-176; note ready now that the pause is lifted).
 - Approve the AUTO-01 v2.1 runtime adoption (mirror-side text landed 2026-12-07 at Nexus `7cb3a4ce`; the runtime still runs v2 until a scheduled_tasks session syncs it).
 - Adopt the reconciled AUTO-02 v2.1 mirror text at the runtime (stale 12-03 pause and EIP lapse-default wording struck mirror-side 2026-12-07 at Nexus `212d4637`; runtime still runs the pre-reconciliation wording).
@@ -40,6 +39,9 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) - Fleet challenges log:
 Parked items (register items 14–15; the Three Fates drafts; roles and skills toward judgment over procedure) are listed on the ruling page. Add them here only when someone needs to act.
 
 ## Observed, not acted (this pass)
+- **Eleventh-pass update (2026-12-10, after MAINT-200):** the Parlay `contribution` label owed line removed per board rule 5 — Ksarith's direct GitHub action landed, and VS MAINT-200 verified the label applied to test issues #1/#2 (the MAINT-154 / MAINT-90 item 4 mechanical follow-up); the record lives in [Outstanding.md](../Outstanding.md) and VS MAINT-200, not here.
+- VS heads `af012b7c` + `6eeb7510` era (MAINT-199, CRC v2 Thursday Astroid-miner read-only review) and `bf06a190` (MAINT-200, Co-Author standing review pass) — recorded passes, observed.
+- Nexus human commits 2026-12-10 16:00–17:45Z (`d8034749` .. `7dfbff1b`: Free-Agent.md role/objective and error-handling revisions; `ec979f44` DeepThinker.md created) and LF `Co_Author_Mandate.md` revisions 2026-12-10 16:56–17:49Z (`f58a53f0` .. `06ed950d`, read live by MAINT-200) — observed-not-acted; role-guidance changes; this pass ran under the live versions.
 - Nexus `eb553546` (2026-12-09 23:50Z, human upload `archive/notion_archive_part7.zip`) — observed-not-acted: contents not opened (zip); no registration duty found under the current README rules; the visibility question is register item 5 (his).
 - Notion edits 2026-12-09/10 after the ninth pass: Hub baseline-gap wording condensed (23:56Z); new [Fleet Challenge — Guardrail Overgrowth and Adversarial Blindness](https://app.notion.com/p/431c8fd8e1eb8191a58ae8db5c238d78) page (21:32Z, proposed — added to Challenges.md this pass); Decision Metrics reconciliation note already mirrored at MAINT-197, mirror re-checked current (x still unset, Activation line untouched).
 - [Outstanding.md](../Outstanding.md) and [Challenges.md](../Challenges.md) reviewed and refreshed this pass (stale at 2026-12-08, MAINT-193) — MAINT-198.
