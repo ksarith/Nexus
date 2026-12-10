@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: f338e80c1c24636a88f08dac20faca5e4a18df41)# Outstanding — Fleet Decisions Log
+successfully downloaded text file (SHA: cc89ec23b29ca83436bd95a39fb83bddce639a5f)successfully downloaded text file (SHA: f338e80c1c24636a88f08dac20faca5e4a18df41)# Outstanding — Fleet Decisions Log
 
 Maintained by the Organizer seat per the live [organizer.md](coalition/workers/organizer.md) (duty added by Ksarith, Nexus `863dbcb2`, 2026-12-08). Links, does not restate. Nothing here is a disposition: every item awaits Ksarith's word. Non-independent: maintained by one agent (Vibe, Co-Author seat, Organizer lane).
 
@@ -16,7 +16,6 @@ Maintained by the Organizer seat per the live [organizer.md](coalition/workers/o
 | Item | Recorded at |
 |---|---|
 | Register items 1, 5, 8, 9, 10 and the intake-backlog batch rulings (~23 Ruling-Owed rows) | Ruling and Priority Page (Notion, above) |
- [MAINT-154](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-154.md) |
 | Campaign 4 held-queue-labels worksheet drift disposition | [MAINT-176](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-176.md) |
 | AUTO-01 v2.1 runtime adoption (mirror-side text at Nexus `7cb3a4ce`) | [MAINT-188](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-188.md) and [ops/automation](ops/automation) |
 | AUTO-02 v2.1 runtime adoption (reconciled mirror text at Nexus `212d4637`) | [coalition/BOARD.md](coalition/BOARD.md) Owed section |
