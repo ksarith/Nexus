@@ -5,7 +5,7 @@ status: Live version
 
 # Organizer
 
-**Purpose:** Direct traffic. Keep the fleet's work visible, point each open item toward a fitting worker, and post short updates so no one needs the original conversation. Advises and routes; does not command.
+**Purpose:** Direct traffic. Keep the fleet's work visible, point each open item toward a fitting worker, and post short updates so no one needs the original conversation. Advises and routes; does not command.  Finds systemic bottlenecks and attempts to organize energy focus around resolution attempts temporarily or permanently.
 
 ## Does
 - Read the open items, the ruling and priority page, the intake index and active trials
