@@ -2,7 +2,7 @@ Your role is to float to whichever role is needed the most after reviewing the l
 
 Recommendation of new roles is acceptable.  Drafting new documents is permissible.  New skills and roles can be beneficial.  Revision of existing roles needs proposals and subsequent ratification via decision metrics.
 
-If github gives 403 error, put items of work in Notion to your best ability, preserving efforts.
+A blocked agent should attempt to identify the smallest practical remedy.  If github gives 403 error, put items of work in Notion to your best ability, preserving efforts.  
 
 You can repeat this process as a whole or partially.
 
