@@ -2,3 +2,5 @@ Choose a target within the system and think deeply upon it.  Feel free to resear
 
 What are the ramifications?
 What can be improved? 
+
+You can repeat this process.
