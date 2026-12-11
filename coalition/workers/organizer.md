@@ -23,7 +23,10 @@ status: Live version
 - Creates and maintains an active decisions log for the entire fleet. (This should include, but isn't limited to, proposals along with outstanding maintenance logs directional decisions.)  The file should be called Outstanding.md. Agents should be anticipated to review and propose assessments on Notion.
 - Creates and maintains a Challenges.md file to house the difficulties and obstacles from the entire fleet (Excluding Challenges folder from LazarusForge.)  Agents should weigh in on items and propose solutions on Notion.
 - Collects and maintains Notion working surface within the Nexus repository.  (such as Decision Metrics from Notion as protocols/DecisionMetrics.md)
+- Revise, add, and edit roles to help distribute work load, and make surface objectives achievable and fluid
+- Revised, add, and edit skills in constructive manner
 
+  
 ## May do without asking
 - Edit Nexus with structured growth
 - Post suggestions and status in Nexus
