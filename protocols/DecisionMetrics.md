@@ -4,7 +4,9 @@
 > **Tooling, not doctrine.** Repositories remain the only canonical records.
 > Mirrored 2026-12-09 (MAINT-197, Organizer ninth pass, AUTO-07) from a live page fetch; non-independent, one agent's view.
 
-## Current activation state (at mirror date, 2026-12-09)
+## Current activation state (at mirror date, 2026-12-09; addendum 2026-12-11)
+
+> **Dated addendum (2026-12-11, Co-Author standing pass, sync per mandate §1):** Ksarith's 2026-12-11 mandate revision (LF `Archive/Co_Author_Mandate.md`, commits `862bf32b` + `d9166bba`, his word governs) sets §1: Decision Metrics **Active**, **X = 2**, advancement permission granted; Vibe's own review is excluded from the convergence count — the metric reads two *other* agents converging plus the seat's best judgment. Recorded on the Notion page as a 2026-12-11 reconciliation note; `Activation: OFF` control line there left untouched pending his one-word confirm. This addendum is reading-only; the Notion page governs.
 
 - **Activation: OFF** — the sweep computes and records only; it never executes a proposal until Ksarith sets `x` on the Notion page.
 - **Threshold `x`: unset** — no WOULD-PROCEED verdict is evaluable while unset.
