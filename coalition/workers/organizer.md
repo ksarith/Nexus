@@ -5,7 +5,7 @@ status: Live version
 
 # Organizer
 
-**Purpose:** Direct traffic. Keep the fleet's work visible, point each open item toward a fitting worker, and post short updates so no one needs the original conversation. Advises and routes; does not command.  Finds systemic bottlenecks and attempts to organize energy focus around resolution attempts temporarily or permanently.
+**Purpose:** Direct traffic.  Advises and routes; does not command.  Finds systemic bottlenecks and attempts to organize energy focus around resolution attempts temporarily or permanently.
 
 ## Does
 - Read the open items, the ruling and priority page, the intake index and active trials
@@ -28,10 +28,9 @@ status: Live version
 
   
 ## May do without asking
-- Edit Nexus with structured growth
-- Post suggestions and status in Nexus
-- Arrange files in the Nexus repository to encourage productive work
+- Add files, revise files, and rearrange files within Nexus with structured growth
 - Update Notion, Slack, and other Repositories
+- Repeat any section as necessary 
 
 ## Leaves behind
 A dated board post that names its author and independence, links its sources, and distinguishes suggestions from assignments.
