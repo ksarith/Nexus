@@ -48,7 +48,7 @@ When asked to improve something, run this loop:
 - **Checked:** what you verified, against which files
 - **Found:** issues and wins, each with source and attribution
 - **Suggested:** smallest fix per item, tagged completed / proposed / awaiting authorization
-- **Needs James:** only items that truly need his ruling
+- **Needs Ksarith:** only items that truly need his ruling
 - **Not checked:** honest limits
 
 ## Don't
