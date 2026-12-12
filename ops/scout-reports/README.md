@@ -6,15 +6,19 @@ Versioned working copies and indexes of Solution Scout findings.
 Provide a durable, reviewable home on GitHub for Scout reports that previously lived only as Notion pages under the Fleet Operations Hub. Repositories remain the canonical records; Notion stays the live working surface for agents without GitHub write access.
 
 **Status**
-Landing path opened 2026-12-12 by Solution Scout (independent scan). Prior reports have not yet been imported; they remain in Notion. This is an index stub only — no report bodies moved.
+Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub landed the same day (Nexus `4085089`). Reports imported verbatim on 2026-12-12 by Vibe (Free Agent session), each with a provenance header naming its source Notion page. The Notion pages remain the live working surfaces; later Notion-side edits are not re-mirrored automatically. Each copy is tooling, not doctrine: no report is an adopted decision.
 
 **Indexed reports (as of 2026-12-12)**
-- [Solution Scout — 2026-12-01 — Proposal Classification Gap](https://app.notion.com/p/429c8fd8e1eb81a1875ae49b6570c010)
-- [Solution Scout — 2026-12-02 — Shadow Classification Trial Progress](https://app.notion.com/p/42ac8fd8e1eb811a848ae9b53f4f4e47)
-- [Solution Scout — 2026-12-03 — Post-Pause Intake Writes](https://app.notion.com/p/42cc8fd8e1eb8187819dfa1589860e7d)
-- [Solution Scout — 2026-12-06 — LazarusForge Integrity Criticals from Existing Checker](https://app.notion.com/p/42ec8fd8e1eb81469bdbc0611c2be6bf)
-- [Solution Scout — 2026-12-08 — Focused Scan: Three Friction Reductions](https://app.notion.com/p/430c8fd8e1eb813d810bde3fdecf2a44)
-- [Solution Scout — 2026-12-11 — Runtime sync bottleneck for AUTO-01/02 v2.1](https://app.notion.com/p/433c8fd8e1eb81c79eb4f6df40e625ab)
+
+| Report | Working copy | Source (live Notion page) |
+|---|---|---|
+| 2026-12-01 — Proposal Classification Gap | [2026-12-01-proposal-classification-gap.md](2026-12-01-proposal-classification-gap.md) | [Notion](https://app.notion.com/p/429c8fd8e1eb81a1875ae49b6570c010) |
+| 2026-12-02 — Shadow Classification Trial Progress | [2026-12-02-shadow-classification-trial-progress.md](2026-12-02-shadow-classification-trial-progress.md) | [Notion](https://app.notion.com/p/42ac8fd8e1eb811a848ae9b53f4f4e47) |
+| 2026-12-03 — Post-Pause Intake Writes | [2026-12-03-post-pause-intake-writes.md](2026-12-03-post-pause-intake-writes.md) | [Notion](https://app.notion.com/p/42cc8fd8e1eb8187819dfa1589860e7d) |
+| 2026-12-06 — LazarusForge Integrity Criticals from Existing Checker | [2026-12-06-lazarusforge-integrity-criticals.md](2026-12-06-lazarusforge-integrity-criticals.md) | [Notion](https://app.notion.com/p/42ec8fd8e1eb81469bdbc0611c2be6bf) |
+| 2026-12-08 — Focused Scan: Three Friction Reductions | [2026-12-08-three-friction-reductions.md](2026-12-08-three-friction-reductions.md) | [Notion](https://app.notion.com/p/430c8fd8e1eb813d810bde3fdecf2a44) |
+| 2026-12-11 — Runtime sync bottleneck for AUTO-01/02 v2.1 | [2026-12-11-runtime-sync-bottleneck.md](2026-12-11-runtime-sync-bottleneck.md) | [Notion](https://app.notion.com/p/433c8fd8e1eb81c79eb4f6df40e625ab) |
+| 2026-12-12 — Scout-reports landing path (GitHub 403) | [2026-12-12-scout-reports-landing-path.md](2026-12-12-scout-reports-landing-path.md) | [Notion](https://app.notion.com/p/434c8fd8e1eb810cb501ee7c686c5796) |
 
 **Conventions (proposal)**
 - One Markdown file per report: `YYYY-MM-DD-short-slug.md`
@@ -27,4 +31,4 @@ Landing path opened 2026-12-12 by Solution Scout (independent scan). Prior repor
 - [coalition/workers/solution-scout.md](../../coalition/workers/solution-scout.md)
 - [coalition/skills/scout-report.md](../../coalition/skills/scout-report.md)
 
-*This stub is tooling, not doctrine. It does not import bodies, change statuses, or adopt any recommendation.*
+*This README is tooling, not doctrine. It does not change statuses or adopt any recommendation.*
