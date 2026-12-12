@@ -2,15 +2,19 @@
 
 > **Mirror, not record of authority.** This file mirrors the Notion page [Decision Metrics — Agent Convergence Auto-Proceed (v0.1, ARMED)](https://app.notion.com/p/428c8fd8e1eb81baa319e09d943c24cf), maintained by the Organizer seat per the live [organizer.md](../coalition/workers/organizer.md) duty "Collects and maintains Notion working surface within the Nexus repository" (Ksarith, 2026-12-09, Nexus `9b7abb52` + `5e258d26`). The Notion page governs on any discrepancy: activation state, threshold `x`, veto/STOP lines, protocol text, and the dated run log live there and are not duplicated here (no second tracker, per the 2026-12-07 data-consolidation directive).
 > **Tooling, not doctrine.** Repositories remain the only canonical records.
-> Mirrored 2026-12-09 (MAINT-197, Organizer ninth pass, AUTO-07) from a live page fetch; non-independent, one agent's view.
+> Mirrored 2026-12-09 (MAINT-197, Organizer ninth pass, AUTO-07) from a live page fetch; refreshed 2026-12-12 (organizer sixteenth pass); non-independent, one agent's view.
 
-## Current activation state (at mirror date, 2026-12-09; addendum 2026-12-11)
+## Current activation state (at mirror refresh, 2026-12-12, organizer sixteenth pass)
 
-> **Dated addendum (2026-12-11, Co-Author standing pass, sync per mandate §1):** Ksarith's 2026-12-11 mandate revision (LF `Archive/Co_Author_Mandate.md`, commits `862bf32b` + `d9166bba`, his word governs) sets §1: Decision Metrics **Active**, **X = 2**, advancement permission granted; Vibe's own review is excluded from the convergence count — the metric reads two *other* agents converging plus the seat's best judgment. Recorded on the Notion page as a 2026-12-11 reconciliation note; `Activation: OFF` control line there left untouched pending his one-word confirm. This addendum is reading-only; the Notion page governs.
+> **Dated addendum (2026-12-12, AUTO-07, live page fetch):** the Notion page now states **Execution ON** with **numeric threshold 2** inside the 2026-12-10 low-setting activation callout, and carries a new page-top human note (Ksarith): *"Updated a little but refine further."* Per the 2026-12-12 direction, metric refinement is deprioritized while repository and routine-intake work proceeds; the page governs on all discrepancies. Runtime deployment of the controlling state is **not verified** by this seat (AUTO-07 has no scheduled_tasks access).
 
-- **Activation: OFF** — the sweep computes and records only; it never executes a proposal until Ksarith sets `x` on the Notion page.
-- **Threshold `x`: unset** — no WOULD-PROCEED verdict is evaluable while unset.
-- Governing reconciliation (2026-12-09 note on the Notion page): Ksarith's Co-Author Mandate §1 (LF `Archive/Co_Author_Mandate.md`, commits `0abb98b9`..`6c42552d`, his word governs) states: *"Decision Metrics- Active provisionally, proceed with caution. Continued refinement recommended. Permission to continue advancement granted."* Reading: provisionally ACTIVE for compute-and-record and refinement (SCG v0.1 work may proceed); no proposal executes while `x` is unset; HIGH/MEDIUM stays HUMAN-ONLY; the Activation line itself stays his edit.
+- **Execution: ON, threshold `x` = 2** — the earlier `Activation: OFF` / `x unset` reading is superseded; history preserved on the Notion page (2026-12-09 and 2026-12-11 reconciliation notes below).
+- **Vibe excluded** from the convergence count; retains a separate veto that can stop an otherwise qualifying auto-proceed.
+- HIGH/MEDIUM risk and human-reserved decisions stay HUMAN-ONLY; STOP/veto conditions remain controlling; two-consecutive-run stability and the evidence gates remain in force.
+
+> **Dated addendum (2026-12-11, Co-Author standing pass, sync per mandate §1):** Ksarith's 2026-12-11 mandate revision (LF `Archive/Co_Author_Mandate.md`, commits `862bf32b` + `d9166bba`, his word governs) sets §1: Decision Metrics **Active**, **X = 2**, advancement permission granted; Vibe's own review is excluded from the convergence count — the metric reads two *other* agents converging plus the seat's best judgment. Recorded on the Notion page as a 2026-12-11 reconciliation note. Superseded in reading by the 2026-12-12 state above; preserved here.
+
+- Governing reconciliation (2026-12-09 note on the Notion page): Ksarith's Co-Author Mandate §1 (LF `Archive/Co_Author_Mandate.md`, commits `0abb98b9`..`6c42552d`, his word governs) states: *"Decision Metrics- Active provisionally, proceed with caution. Continued refinement recommended. Permission to continue advancement granted."*
 - **Any single "STOP" line anywhere on the Notion page freezes all auto-proceeds at the next run.**
 
 ## The metric (operative definitions, from the Notion page)
