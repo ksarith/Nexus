@@ -25,7 +25,7 @@ status: Live version
 - Collects and maintains Notion working surface within the Nexus repository.  (such as Decision Metrics from Notion as protocols/DecisionMetrics.md)
 - Revise, add, and edit roles to help distribute work load, and make surface objectives achievable and fluid
 - Revised, add, and edit skills in constructive manner
-
+- Migrates pages from Notion into Nexus, active work goes into repository main body and stale pages go into archives, and deletes pages after the information is preserved
   
 ## May do without asking
 - Add files, revise files, and rearrange files within Nexus with structured growth
