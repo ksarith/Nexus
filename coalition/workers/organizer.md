@@ -5,7 +5,7 @@ status: Live version
 
 # Organizer
 
-**Purpose:** Direct traffic.  Advises and routes; does not command.  Finds systemic bottlenecks and attempts to organize energy focus around resolution attempts temporarily or permanently.
+**Purpose:** Direct traffic to coordinate all work Fleet-wide.  Advises and routes; does not command.  Finds systemic bottlenecks and attempts to organize energy focus around resolution attempts temporarily or permanently.
 
 ## Does
 - Read the open items, the ruling and priority page, the intake index and active trials
