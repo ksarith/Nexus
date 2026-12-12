@@ -1,4 +1,3 @@
-
 Snapshot of rows present in the live Notion Fleet Agent Intake database as of the baseline compilation.  
 Full page bodies are not yet expanded into `rows/`; this is the metadata index for orientation and migration planning.
 
@@ -33,7 +32,7 @@ Full page bodies are not yet expanded into `rows/`; this is the metadata index f
 | 14 | Blocked: directions unavailable | 2026-11-29 | Grok | Fleet-wide | New | — | — | Yes | (blank) |
 | 13 | Directions Proposal — Notion-Hosted Automation Directions (Outline Draft 3) | 2026-11-29 | Claude | Fleet-wide | Verified | 4 | 0 | Yes | (blank by design) |
 | 12 | LazarusForge Integrity Audit — 2026-11-29 | 2026-11-29 | Grok | LazarusForge | Verified | 10 | 0 | Yes | bbebe2bd4d5a0524fda42dba16f25d44f3460250 |
-| 11 | Fleet Daily Review — 2026-11-29 | 2026-11-29 | Grok | Fleet-wide | Verified | 10 | 0 | Yes | bbebe2bd4d5a0524fda42dba16f25d44f3460250 |
+| 11 | Fleet Daily Review — 2026-11-29 | 2026-11-29 | Grok | LazarusForge | Verified | 10 | 0 | Yes | bbebe2bd4d5a0524fda42dba16f25d44f3460250 |
 | 10 | Fleet Daily Review — 2026-11-28 | 2026-11-28 | Grok | Fleet-wide | Verified | (see notes) | 3 | — | (unstated) |
 
 *Note: The query returned additional earlier rows that were truncated in the tool response. The full historical set remains in Notion; this index prioritizes the most recent and actively referenced rows for the baseline.*
@@ -61,3 +60,25 @@ Rows present in the live Notion Fleet Agent Intake database, absent from the sna
 Notes on near-duplicates (extension of the section above):
 - INTAKE-35 and INTAKE-36 carry the identical title and pinned SHA (2026-12-08 LazarusForge Integrity Audit) — the same class as INTAKE-17/18. Recorded, not dispositioned; the verifier naming for that class (register item 9) covers it.
 - Staleness note: the 2026-12-09 audit row (INTAKE-38) pins `44ae5d70`, three commits behind the live LF head `6c42552d` at this pass (Ksarith's same-day mandate revisions). Recorded, not repaired; re-pinning/verification belongs to the sweep, not the index.
+
+## Addendum 2026-12-12 — INTAKE-39 to 45 registered (organizer sixteenth pass, AUTO-07)
+
+Rows present in the live Notion Fleet Agent Intake database, absent from the snapshot table above and from the 2026-12-09 addendum (which stops at INTAKE-38). Read live from Notion 2026-12-12 and registered additively; statuses as read; no disposition made or implied — terminal dispositions are Ksarith's alone. Under the 2026-12-12 direction, routine-group rows are authorized for batch processing by the owning lane; this index only records.
+
+| Intake ID | Title | Date | Source | Repository | Status | Verified | Refuted | Ruling Owed | Head SHA (pinned) |
+|-----------|-------|------|--------|------------|--------|----------|---------|-------------|-------------------|
+| 45 | [LazarusForge Integrity Audit — 2026-12-12](https://app.notion.com/p/434c8fd8e1eb814e9dc4eaaebd92cac2) | 2026-12-12 | Grok | LazarusForge | New | — | — | No | 8243c2377187fe266e09f146228549a9aad476ea |
+| 44 | [LazarusForge Integrity Audit — 2026-12-12](https://app.notion.com/p/434c8fd8e1eb814999e0c7d48cc1feaf) | 2026-12-12 | Grok | LazarusForge | New | — | — | No | 8243c2377187fe266e09f146228549a9aad476ea |
+| 43 | [Fleet Daily Review — 2026-12-12](https://app.notion.com/p/434c8fd8e1eb818791f2c5a05e0d4723) | 2026-12-12 | Grok | Fleet-wide | New | — | — | No | 3466a7f2969d929504c76a732bcbdbe8b01e8a46 |
+| 42 | [LazarusForge Integrity Audit — 2026-12-11](https://app.notion.com/p/433c8fd8e1eb817799d6e88240c4baaf) | 2026-12-11 | Grok | LazarusForge | New | — | — | No | b3e0b6ccbc14212c4dcb79a712c4139dbe1c695c |
+| 41 | [Fleet Daily Review — 2026-12-11](https://app.notion.com/p/433c8fd8e1eb816ca522e9487b64ce20) | 2026-12-11 | Grok | Fleet-wide | New | — | — | No | 5d72bad6e2e2c20dc86ba770eeb27036f09375bf |
+| 40 | [LazarusForge Integrity Audit — 2026-12-10](https://app.notion.com/p/432c8fd8e1eb8111801afe6fc6d80e99) | 2026-12-10 | Grok | LazarusForge | New | — | — | No | 6c42552d0830b697a5eb91272542d633df3b0f41 |
+| 39 | [Fleet Daily Review — 2026-12-09](https://app.notion.com/p/432c8fd8e1eb814dbbc8efe4dcf0b8a6) | 2026-12-09 | Grok | Fleet-wide | Verified | — | — | No | 7d85421ff1bd56c39cd4cfa2262f866f76c177e9 |
+
+Notes on near-duplicates (extension of the section above):
+- INTAKE-44 and INTAKE-45 carry the identical title and pinned SHA (2026-12-12 LazarusForge Integrity Audit) — the same class as INTAKE-17/18 and INTAKE-35/36. Recorded, not dispositioned; the verifier-naming class (register item 9) covers it.
+
+Status drift since the 2026-12-09 addendum (recorded as read 2026-12-12, not repaired here):
+- INTAKE-34, 35, 36 and 38 moved New → Verified; INTAKE-39 (not previously registered) reads Verified; INTAKE-37 reads New. Verified counts live on the Notion rows; this index does not restate them.
+- INTAKE-38's pinned SHA `44ae5d70` remains behind the live LF head (`8243c237` at this pass); re-pinning belongs to the sweep, not the index.
+
