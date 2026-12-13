@@ -27,6 +27,8 @@ Versioned working copies of the fleet's scheduled Vibe automation prompts. The s
 | AUTO-06 | Forge Review Queue Monday check | Mondays 09:00 CT | [prompt](AUTO-06_forge_review_queue_monday_check.md) |
 | AUTO-07 | Fleet organizer (Nexus & GitHub repos) | Daily 12:00 CT | [prompt](AUTO-07_fleet_organizer_nexus_github.md) |
 
+**Folder-runner change (2026-12-13, organizer nineteenth pass, AUTO-07):** the daily runtime task "Fleet daily repo rotation (CRC v2)" (02:00 CT, updated at the runtime 2026-12-12 ~21:40 CT) now prompts the session to run this entire folder ("These automations need to be ran ... Please run to the best of your abilities") instead of carrying AUTO-01's prompt body verbatim. Effect: the repo text in this directory is **operative**, not a mirror; v2.1 mirror-side text is what the runner reads, so the AUTO-01/AUTO-02 v2.1 runtime-adoption items are dissolved by design. First-run evidence: VS MAINT-211 (2026-12-13 Sunday consolidated run). Remaining confirmation owed: one unambiguous *scheduled* run (not manual) observed producing its landings. Rule 4 above is restated by this change: same-session recording of runtime prompt-model changes is now the directory's core discipline.
+
 ## Related
 
 - [Decision Metrics snapshot 2026-12-06](../decision-metrics-snapshot-2026-12-06.md) — dated snapshot; the Notion page remains the live control surface.
