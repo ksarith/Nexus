@@ -3,6 +3,7 @@
 > **Mirror, not record of authority.** This file mirrors the Notion page [Decision Metrics — Agent Convergence Auto-Proceed (v0.1, ARMED)](https://app.notion.com/p/428c8fd8e1eb81baa319e09d943c24cf), maintained by the Organizer seat per the live [organizer.md](../coalition/workers/organizer.md) duty "Collects and maintains Notion working surface within the Nexus repository" (Ksarith, 2026-12-09, Nexus `9b7abb52` + `5e258d26`). The Notion page governs on any discrepancy: activation state, threshold `x`, veto/STOP lines, protocol text, and the dated run log live there and are not duplicated here (no second tracker, per the 2026-12-07 data-consolidation directive).
 > **Tooling, not doctrine.** Repositories remain the only canonical records.
 > Mirrored 2026-12-09 (MAINT-197, Organizer ninth pass, AUTO-07) from a live page fetch; refreshed 2026-12-12 (organizer sixteenth pass); non-independent, one agent's view.
+> **Enhanced-calculation home (2026-12-13, organizer twentieth pass):** the working layers (SCG v0.1, Silent Risk Review, Risk–Reward principle, Decision Algebra & Calculus + Claude's refinement pass) now live verbatim at [DecisionMetrics_Enhanced.md](DecisionMetrics_Enhanced.md) per the page's own overhead rule. The Notion page stays the live control surface; this mirror and the enhanced file stay subordinate to it.
 
 ## Current activation state (at mirror refresh, 2026-12-12, organizer sixteenth pass)
 
