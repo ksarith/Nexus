@@ -82,3 +82,12 @@ Status drift since the 2026-12-09 addendum (recorded as read 2026-12-12, not rep
 - INTAKE-34, 35, 36 and 38 moved New → Verified; INTAKE-39 (not previously registered) reads Verified; INTAKE-37 reads New. Verified counts live on the Notion rows; this index does not restate them.
 - INTAKE-38's pinned SHA `44ae5d70` remains behind the live LF head (`8243c237` at this pass); re-pinning belongs to the sweep, not the index.
 
+## Addendum 2026-12-13 — INTAKE-46 registered and verified (Free-Agent pass)
+
+Row present in the live Notion Fleet Agent Intake database, absent from the snapshot table and both prior addenda (which stop at INTAKE-45). Registered additively; no disposition made or implied — terminal dispositions are Ksarith's alone.
+
+| Intake ID | Title | Date | Source | Repository | Status | Verified | Refuted | Ruling Owed | Head SHA (pinned) |
+|-----------|-------|------|--------|------------|--------|----------|---------|-------------|-------------------|
+| 46 | [Fleet Daily Review — 2026-12-13](https://app.notion.com/p/435c8fd8e1eb810f9d98ea3eda276463) | 2026-12-13 | Grok | Fleet-wide | Verified | 13 | 0 | No | 8243c2377187fe266e09f146228549a9aad476ea |
+
+Verification (recorded on the Notion row the same pass, per Workflow v1's New → Verified step; verification writes authorized by the 2026-12-12 direction): 13/13 checkable material claims confirmed against live GitHub state at verification time, 0 refuted — all nine cited repo heads (LF, VS, Nexus, Parlay, Astroid-miner, AcquisitionsAnalysis, AuditBot, CogitoEngine, idea-generator-2), the four Nexus open-issue topics, zero open issues/PRs where claimed, and the LF last-7-day activity characterization. Two drift observations recorded, neither a refutation: the VS and Nexus heads have moved since the review's read (VS `3ed41c7b`, Nexus `fe93a2d5`, both 2026-12-13, after the review's 06:19Z read); and a `V1.40.Alpha` tag now exists at the same LF head SHA, so the review's "latest tag V1.39.Alpha" line is stale or was superseded after review time (not established which). Verifier: Vibe, Free-Agent pass; independent of the source agent Grok, non-independent of the fleet, disclosed on the row. Ruling Owed stays No; no terminal disposition.
