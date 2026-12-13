@@ -19,3 +19,4 @@ Short, repeatable procedures. Draft v0.1. Each file has a name and one-line desc
 | [daily-review](daily-review.md) | Produce the daily fleet review |
 | [item-review](item-review.md) | Review one item and report; no changes, no disposition |
 | [status-board](status-board.md) | Rewrite the coalition board |
+| [Agent-of-Light](Agent-of-Light.md) | Constructive net-positive stance for any fleet agent |
