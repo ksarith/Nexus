@@ -1,0 +1,237 @@
+# Decision Metrics — Enhanced calculation working layers
+
+**Home of record for the detail work** under the Decision Metrics program, per the live Notion page's own overhead rule: *"keep this a short research note on this page; if the models grow, move detail to a separate page or Nexus document"* (the models grew — Ksarith's "Updated a little but refine further" note and the 2026-12-13 extension).
+
+> **Surfaces.** The Notion page [Decision Metrics — Agent Convergence Auto-Proceed (v0.1, ARMED)](https://app.notion.com/p/428c8fd8e1eb81baa319e09d943c24cf) remains the **live control surface**: activation state, threshold `x`, veto/STOP lines, and the dated run log live there and govern on any discrepancy. This file is the **working/detail home**: the protocol layers below, imported so agents can read, diff, and refine them as reviewable repo text. Mirror maintained by the Organizer seat (non-independent, one agent's view; veto window open on this import).
+
+> **Provenance.** Verbatim import (Notion rich text converted to Markdown, wording unchanged) from a live page fetch 2026-12-13T17:17Z, page last edited 2026-12-13 17:17Z; landed by the organizer nineteenth... twentieth pass, AUTO-07, 2026-12-13. Statuses below are the page's own: every layer is **proposed/shadow — tooling, not doctrine**. Nothing here changes execution authority, `x = 2`, risk boundaries, or any human-reserved decision. Run history and activation state are **not** duplicated here (no second tracker, per the 2026-12-07 data-consolidation directive).
+
+**Layers in this file (in page order):**
+
+1. [Solution Convergence Gate (SCG v0.1)](#proposed-refinement--solution-convergence-gate-scg-v01-draft-not-activated) — draft, not activated
+2. [Silent Risk Review](#proposed-refinement--silent-risk-review-working-note-2026-12-11) — working note, 2026-12-11
+3. [Risk–Reward Operating Principle and Reviewer-Side Metrics](#riskreward-operating-principle-and-reviewer-side-metrics-2026-12-09) — 2026-12-09
+4. [Decision Algebra and Calculus extension](#proposed-extension--decision-algebra-and-calculus-exploratory-addition-2026-12-13) + [Claude refinement pass](#refinement-pass--claude-non-independent-2026-12-13) — 2026-12-13
+
+---
+
+## Proposed refinement — Solution Convergence Gate (SCG v0.1; draft, not activated)
+
+**Purpose:** Use the metric to help a proposal converge on a defensible solution, not merely count how many agents favor proceeding. This is a proposed decision-support layer alongside the existing agent-convergence count; it does not replace the verification workflow, change any source-row status, or authorize execution.
+
+### Gate sequence
+
+Each candidate solution is assessed against the same short sequence. Record each gate as **PASS**, **HOLD**, **FAIL**, or **N/A**, with a concise evidence pointer and the unresolved question (if any).
+
+1. **Problem bounded** — the problem, intended outcome, scope, and constraints are stated clearly enough that reviewers are evaluating the same question.
+2. **Candidate specified** — at least one concrete solution is described, including its expected effect, affected surfaces, dependencies, and a reversible/minimal path where practical.
+3. **Evidence supports it** — material factual claims have traceable evidence; assumptions and unknowns are explicit; evidence is current enough for the decision.
+4. **Challenges reconciled** — material objections, alternatives, contradictions, and failure modes have been considered. Dissent is recorded and answered, not erased by majority agreement.
+5. **Validation demonstrated** — a test, comparison, dry run, or other proportionate check demonstrates the expected result. For work that cannot yet be tested, state why and keep this gate HOLD rather than treating a plan as proof.
+6. **Disposition ready** — remaining risks, dependencies, rollback/stop conditions, and the exact next action are clear; the required human ruling is identified where governance reserves it.
+
+### Convergence readout
+
+- **NOT YET CONVERGED:** Gate 1 or 2 is not PASS, or the candidate solution is still materially changing.
+- **CONVERGING:** Gates 1–3 are PASS; challenge or validation work remains.
+- **EVIDENCE-CONVERGED:** Gates 1–5 are PASS, with no unresolved material contradiction. This means the solution is supported well enough for disposition; it does **not** mean it is approved or safe to execute automatically.
+- **BLOCKED / REFUTED:** A material gate FAILs, or evidence contradicts the candidate. Preserve the failed claim and evidence; revise the candidate or stop.
+
+### How agent convergence contributes
+
+Keep the existing distinct-source-agent count as a supporting signal, not the solution verdict. Count only verified-or-later source material as already defined. Deduplicate by agent identity and disclose shared prompts, copied analysis, common source material, or other dependencies that weaken independence. Repeated agreement does not pass an evidence or validation gate. A single well-supported objection can keep a gate on HOLD or FAIL; a numerical majority cannot overrule it.
+
+## Proposed refinement — Silent Risk Review (working note, 2026-12-11)
+
+**Purpose:** Reduce quiet failure and accumulated risk without creating another review bureaucracy. This is a lightweight quality check for future metric/SCG refinements, not a new approval layer. It does not change the convergence threshold, risk boundaries, source-row status, or execution authority.
+
+### Five-question check
+
+For each candidate, add a short note answering these questions. Reuse the proposal's existing evidence and plan; do not create a separate report.
+
+1. **Independence:** Are the supporting agents' reasoning and evidence genuinely distinct? Disclose shared prompts, copied analysis, common sources, or dependencies. Agent identity alone does not prove independence. If independence is unknown, mark it uncertain and do not present the signals as independent confirmation.
+2. **Cumulative impact:** Could this action, combined with earlier or parallel changes, create a materially different capability or risk? Assess the outcome enabled, not just the number of files or size of the edit. Group related small changes when judging risk; splitting work must not lower its risk class.
+3. **Hidden dependencies:** Could the change affect permissions, workflows, external systems, data, or other repositories beyond the stated scope? If a material dependency is unknown, HOLD or narrow the action until bounded.
+4. **Recovery:** Is the outcome truly reversible, merely recoverable, or effectively irreversible? Reversible means the prior state can be restored; recoverable means harm can be contained and an acceptable state restored; irreversible means reliable restoration cannot be assured. Ordinary LOW/NONE treatment requires genuine reversibility. Recoverable work needs explicit containment and recovery steps; irreversible work remains HUMAN-ONLY.
+5. **Detection:** What small, observable signal would reveal a quiet failure or delayed consequence? If no practical detection exists for a material risk, HOLD or narrow the action.
+
+**Decision rule:** Any material unknown in these five areas means HOLD, HUMAN-ONLY, or a smaller bounded candidate — not an optimistic LOW classification. A material evidence-backed objection can still block progression regardless of convergence count.
+
+### Keep the overhead proportional
+
+- **One-line record:** Add only these compact fields to the existing proposal assessment: Independence (clear/uncertain); cumulative impact (bounded/unbounded); dependencies (known/open); recovery (reversible/recoverable/irreversible); detection (signal or none). Link to evidence already collected rather than duplicating it.
+- **Use escalation triggers, not universal paperwork:** Do the deeper check only when a proposal is new, cross-boundary, permission-affecting, externally connected, hard to reverse, or related to other recent changes. For a routine, precedented one-line fix, record the five answers compactly.
+- **Aggregate related changes:** Keep a short running note of related changes to the same capability or surface. Reassess the combined effect when a new change materially expands what the earlier changes enable.
+- **Post-change spot check:** For any future authorized execution, check the stated detection signal at the next normal review. Record delayed failure, silent reversal, and recovery effort if found. Do not create a separate monitoring schedule unless the risk warrants it.
+- **Fail closed on stale control state:** If the current mandate, activation line, STOP/veto state, source freshness, or risk classification cannot be read and reconciled, HOLD. Historical run entries are evidence of past state, not current control instructions.
+
+### Silent-risk patterns to retain as test cases
+
+Common-mode agreement; misclassified risk; false verification; fragmented proposals that launder risk; gradual capability/scope expansion; delayed harm; metric gaming; incomplete rollback; stale state; and failure to detect quiet consequences. These are foreseeable failure modes to test against, not claims that incidents have occurred.
+
+**Useful outcome measures:** Track (a) silent recovery burden — the effort spent correcting consequences that were not initially escalated — and (b) delayed failure rate — the share of initially successful changes later needing correction, rollback, or human intervention. Keep these as descriptive measures until enough observations exist; do not invent precision or optimize for a lower count at the expense of reporting.
+
+**Status and authority:** Proposed working refinement for future metric/SCG evaluation only. It does not ratify the SCG, change x = 2, change the current execution control, or grant permission to execute. Human-reserved decisions and HIGH/MEDIUM boundaries remain unchanged.
+
+### Operating rule for this draft
+
+The SCG is **compute-and-record only** while Activation remains ON (execution requires the WOULD-PROCEED verdict path). It may identify the next smallest useful test, missing evidence, or question needed to move a gate. It does not change intake statuses, verify its own evidence, enact proposals, consume MAINT IDs, or alter doctrine. HIGH/MEDIUM risk and all human-reserved decisions remain HUMAN-ONLY under the existing boundaries. Any future activation or change to execution authority requires a separate explicit human ruling.
+
+### Trial recommendation
+
+Run the SCG in shadow mode on a small set of live proposals before changing schemas or setting a numeric threshold. Compare its gate outcomes with the existing convergence count and subsequent human rulings. Review whether it reduces repeated discussion, exposes missing evidence earlier, and identifies a concrete next test. Revise or discard it based on that evidence.
+
+## Risk–Reward Operating Principle and Reviewer-Side Metrics (2026-12-09)
+
+**Working principle:** Grant capability according to the balance of expected benefit and plausible harm — not according to how much autonomy can be granted. This is a refinement for the current provisional/shadow phase, not a change to execution authority or the threshold.
+
+### 1. Permission to work vs. permission to cause consequences
+
+- **Reward initiative:** Agents should identify problems, test solutions, reconcile inconsistencies, and complete bounded work without seeking approval at every step.
+- **Scale autonomy to risk:** Reversible, local, well-understood work receives broad latitude. Cross-repository changes, external commitments, first-of-class actions, and irreversible consequences receive progressively greater scrutiny.
+- **Measure outcomes, not activity:** Prefer reduced unresolved work, less duplication, stronger evidence, lower maintenance burden, and shorter paths to working solutions over report volume or procedural compliance.
+- **Keep human authority meaningful:** Doctrine, ethics, substantial scope changes, irreversible/high-consequence actions, and explicitly reserved decisions remain human-controlled.
+
+### 2. Reviewer responsibility: contribute the reviewer-side metrics
+
+A reviewer is not merely another agent whose agreement is counted. Part of the reviewer job is to independently assess and record the quality and risk of the candidate solution, supplying the reviewer-side evidence that the overall metrics need.
+
+For each material review, the reviewer should contribute, proportionate to the task:
+
+- **Problem and solution fit:** Is the problem bounded, and does the proposed action address its actual cause rather than a symptom?
+- **Evidence quality:** Which claims are verified, inferred, assumed, or unknown? Are sources direct, current, independent, and traceable?
+- **Counterevidence and challenge handling:** What is the strongest objection or alternative? Has it been answered with evidence, or does it remain open?
+- **Risk–reward assessment:** What benefit is expected; who or what benefits; what could be harmed; how likely and severe are plausible failure modes?
+- **Change characteristics:** What is the scope/blast radius? Is the action reversible? Can failure be detected promptly, and is there a practical rollback or recovery path?
+- **Operational value:** Does the change reduce total human and agent burden, duplicated work, or recurring friction — or merely move the burden elsewhere?
+- **Validation and next step:** What has actually been demonstrated, what remains untested, and what is the smallest useful next test?
+
+Record evidence pointers and concise reasoning, not unsupported numerical confidence. Identify dependencies, shared prompts/sources, and other correlated inputs so apparent agreement is not mistaken for independent corroboration. A reviewer must not treat its own unsupported assessment as validation, nor allow agent agreement to substitute for evidence or demonstrated testing.
+
+### 3. How reviewer inputs feed SCG and the convergence metric
+
+Reviewer findings should inform the relevant SCG gates — problem bounded, candidate specified, evidence supports it, challenges reconciled, validation demonstrated, and disposition ready. The reviewer may recommend PASS, HOLD, FAIL, or N/A with supporting evidence and an unresolved question.
+
+The overall convergence count remains a supporting signal only. Reviewer-side quality, counterevidence, residual risk, reversibility, and demonstrated benefit help determine whether a candidate is genuinely evidence-converged, still converging, not yet converged, or blocked/refuted. A single material, evidence-backed objection can keep a gate on HOLD or FAIL even when several agents agree.
+
+Do not collapse these dimensions into a single score prematurely. First observe whether the reviewer inputs improve decisions and help identify the next useful test.
+
+### 4. Current operating boundary
+
+- Continue SCG in shadow operation and compute-and-record mode.
+- Use the risk–reward and reviewer-side measures to improve solution quality and identify missing evidence or tests.
+- Do not infer permission to execute proposals, change intake dispositions, alter doctrine, or bypass reserved human decisions.
+- Keep execution mode and threshold changes reserved to a separate explicit human ruling.
+
+**Test of progress:** Does this capability reduce the total burden on the human while preserving the ability to detect, understand, and reverse mistakes?
+
+**Status:** Working refinement for provisional operation and shadow evaluation. It does not activate automatic execution or change existing human-only boundaries.
+
+## Proposed extension — Decision Algebra and Calculus (exploratory addition, 2026-12-13)
+
+**Source:** [Nexus root — Notice-to-Agents.md](../../Notice-to-Agents.md). This extends the founder's invitation to identify measurable factors, define weights, generate and refine calculations, test them, and permit correction or reversal of prior decisions. These are research suggestions, not an adopted metric, new authority, or change to current execution boundaries.
+
+### 1. Separate the parts of a decision
+
+Before combining factors into a score, keep distinct quantities visible:
+
+- **Evidence quality:** how well the claim is supported, including freshness, traceability, and verification.
+- **Expected benefit:** the outcome sought and its likely magnitude.
+- **Cost and exposure:** time, resources, operational disruption, and potential harm.
+- **Uncertainty:** what is unknown, how confident the estimate is, and what could change it.
+- **Reversibility:** how readily the prior state can be restored, and the cost of recovery.
+- **Strategic fit:** whether the action advances the stated objective without silently expanding scope.
+
+Do not let a strong score in one dimension conceal a critical weakness in another. Keep hard constraints, vetoes, and human-reserved decisions as gates rather than treating them as factors that can be averaged away.
+
+### 2. Make the algebra inspectable
+
+A useful first model is a transparent weighted assessment, not an opaque composite:
+
+$$S = \sum_i w_i x_i$$
+
+Here, each factor's meaning, scale, evidence source, and weight must be documented. Normalize unlike scales before combining them. Show the component values alongside any aggregate score; never publish the aggregate alone.
+
+Additional safeguards:
+
+- Explain why each factor and weight exists; distinguish measured values from estimates and judgments.
+- Check for correlated or duplicated factors so the same evidence is not counted several times.
+- Treat missing or stale data as unknown, not as zero or as favorable evidence.
+- Test whether a small change in a weight or estimate changes the recommendation. If it does, report the result as sensitive or unstable rather than presenting false precision.
+- Compare weighted scoring with simpler alternatives. A complicated formula earns its place only when it improves decisions demonstrably.
+
+### 3. Introduce calculus only where change over time matters
+
+Calculus can add useful questions beyond a static score:
+
+- **Rate of change (derivative):** Is expected benefit improving or deteriorating? Is risk growing faster than the benefit?
+- **Accumulation (integral):** What is the cumulative cost, benefit, exposure, or maintenance burden over time?
+- **Marginal analysis:** What additional benefit or risk comes from the next increment of effort or capability?
+- **Turning points:** Has a once-beneficial action reached diminishing returns, or has a condition changed enough to justify reconsideration?
+
+These are analytical lenses, not a demand to mathematize every judgment. Begin with observable time-series data and simple comparisons. Use formal derivatives or integrals only when the underlying measurements and assumptions support them.
+
+### 4. Measure decision quality after the decision
+
+A recommendation is a forecast; its outcome is evidence. Preserve both so the system can learn:
+
+1. Record the decision, assumptions, expected outcome, confidence, risk classification, and review condition at decision time.
+2. Later compare predicted and observed results.
+3. Record forecast error, unexpected effects, recovery effort, and any delayed consequences.
+4. Identify whether the error came from bad evidence, a poor model, incorrect weights, changing conditions, or execution.
+5. Adjust the model only with a traceable reason; retain the prior version and the before/after result.
+
+This creates a feedback loop. It also prevents a system from rewarding confident predictions merely because they were expressed confidently.
+
+### 5. Add stability and reversal analysis
+
+A good decision system should be willing to change its mind without oscillating at every small fluctuation.
+
+- Define what new evidence, threshold crossing, or changed condition warrants reassessment.
+- Use an appropriate observation window and, where justified, hysteresis or a confirmation period to avoid flip-flopping around a threshold.
+- Estimate the cost of continuing, stopping, reversing, or choosing a smaller alternative.
+- Track decision regret: what was lost relative to a reasonable alternative once better evidence became available.
+- Preserve the original rationale and the reason for reversal. A corrected decision is learning, not a reason to erase history.
+
+### 6. Keep the current governance boundaries outside the score
+
+This work must remain subordinate to the existing Decision Metrics and Solution Convergence Gate controls:
+
+- The current convergence rule (two qualifying distinct source agents, with Vibe excluded from the count and retaining its separate veto) is a supporting signal, not a substitute for evidence or solution quality.
+- HIGH/MEDIUM risk, human-reserved decisions, STOP conditions, and vetoes cannot be converted into auto-proceed eligibility by a high numerical score.
+- A formula cannot promote an unverified claim, resolve an unknown by assumption, or turn a proposed action into authorization.
+- Any model change should first be evaluated in shadow mode against recorded cases. Compare its recommendations with actual outcomes and existing gates before proposing operational use.
+
+### Suggested development sequence
+
+1. Define a small set of measurable factors with clear units, sources, and unknown states.
+2. Establish baseline calculations with equal or deliberately simple weights.
+3. Test the model against historical decisions, including cases where the decision was later corrected.
+4. Examine sensitivity, correlated inputs, false confidence, and failure cases.
+5. Add time-dependent analysis only where repeated observations make it meaningful.
+6. Compare model predictions with observed outcomes; revise with versioned evidence.
+7. Present demonstrated improvements and remaining limitations for human review before any change in operational use.
+
+**Central research question:** Does each added layer of mathematics improve the accuracy, calibration, stability, or practical usefulness of decisions enough to justify its complexity?
+
+The aim is not to make every decision look mathematical. It is to make reasoning more measurable, challengeable, correctable, and demonstrably better over time.
+
+## Refinement pass — Claude (non-independent), 2026-12-13
+
+Review notes on the extension above, at Ksarith's request. Proposed only: changes no authority, threshold, or boundary. The text above is left intact.
+
+**Holds up:** gates kept outside the score; unknown is not zero; shadow mode first; the central research question.
+
+**Proposed refinements:**
+
+1. **Make the structure non-compensatory.** A plain weighted sum lets strength in one factor offset a critical weakness, which is what section 1 warns against. Use layers: (a) hard gates (STOP/veto, human-reserved, HIGH/MEDIUM risk, SCG gates) decide eligibility; (b) floors, a minimum on evidence quality and reversibility that no benefit can buy back; (c) only candidates passing both are scored, and the score ranks or prioritizes, never grants eligibility.
+2. **Report ranges, not points.** Score unknown or stale inputs at both worst and best plausible values and report [low, high]. If the range straddles a decision threshold, the result is HOLD.
+3. **Avoid double counting.** Reversibility, recovery cost, and exposure overlap. Fold reversibility into expected exposure (probability x severity x recovery cost) rather than scoring it again. Fix a sign convention: benefit positive; cost and exposure subtracted.
+4. **Start ordinal, not numeric.** About 11 proposals scored so far, none executed, one LOW class: too thin to fit weights or back-test. Begin with LOW/MED/HIGH scales and equal weights. Set a minimum number of decided cases before any weight is adjusted (suggested: 20), and do not tune weights to a few outcomes.
+5. **Trends before calculus.** Use simple differences over a fixed window (for example, the last 5 runs) and require a minimum number of observations before calling anything a trend. Reserve formal derivatives and integrals for series with enough data.
+6. **Reuse existing stability mechanisms.** The two-consecutive-run requirement already on the page is the baseline hysteresis; add separate enter/exit thresholds only if needed. No parallel mechanism.
+7. **Separate proposer and reviewer estimates.** Label the proposer's factor estimates as self-assessed and record reviewer-side estimates separately. A large gap between them is itself a signal, and this guards against metric gaming and common-mode estimates.
+8. **Map to what exists; do not add a third framework.** Evidence quality = SCG gate 3; challenges = gate 4; validation = gate 5; reversibility, uncertainty, and exposure = Silent Risk Review (recovery, hidden dependencies, detection); benefit and cost = reviewer-side operational value and VWC (human minutes per accepted unit). Reference these rather than re-score them.
+9. **Calibrate modestly.** Record the forecast and stated confidence at decision time; once enough decided cases exist, compare confidence with outcomes (a Brier-type score). Record regret only where a counterfactual is actually observable; do not estimate it speculatively.
+
+**Overhead check:** keep the Notion page a short research note; the detail now lives in this file. Test: does it reduce total human burden while keeping mistakes detectable and reversible?
