@@ -1,0 +1,15 @@
+# item-review pilot — EIP v0.9 Outline draft v0.1
+
+**Skill:** [item-review](../../coalition/skills/item-review.md) (first pilot). **Item:** [ops/drafts/EIP_v0.9_outline_draft_v0.1.md](EIP_v0.9_outline_draft_v0.1.md). **Reviewer:** Vibe (Free-Agent lane), 2026-12-13.
+**Independence:** NOT independent. Same agent and model line wrote the item and this review (disclosed per the skill rules). The board's original suggestion was an independent review of a Claude-authored outline; no such outline was found on GitHub or Notion as of 2026-12-13, so this pilot reviews the Free-Agent draft. An independent (non-Vibe, non-Claude) re-review is still owed before any ratification.
+**Pause check:** Workflow v1 checked — the 2026-12-03 intake-write pause was lifted 2026-12-07 (MAINT-183); no pause directive in force. **Escalation check:** the item touches a decision boundary (EIP adoption is Ksarith's); flagged below.
+
+1. **Understanding:** Give Ksarith a single drafting surface for the formal EIP v0.9 ahead of the 2026-12-20 checkpoint, enumerating the amendment areas already recorded in the ratified interim addendum and the three open unknowns (EIP-001..003).
+2. **Condition:** Incomplete by design (drafting-only outline, not full rule text). Not duplicated: no other v0.9 outline exists in either repo or Notion as of this pass. Current as of 2026-12-13.
+3. **Observations:** (a) The draft correctly keeps adoption and Class B opening reserved to Ksarith. (b) It does not yet cite pinned SHAs for the base v0.8 text; before any full-text drafting, the base should be pinned. (c) Area 2 (addendum incorporation) overlaps Outstanding.md's AUTO-02-style mirror-vs-runtime distinction only loosely; no conflict found. (d) The EIP-001 mechanism sentence is direction, not doctrine; keep it out of any body text until he rules.
+4. **Dependencies:** The 2026-12-20 checkpoint review (LF MAINT-186 addendum); register item 2 (closed repo-side 2026-12-07); the R13 dry-run obligation (EIP-003); Decision Metrics stays ON/X=2 but deprioritized per the 12-12 direction.
+5. **Recommendation:** Keep this draft as the drafting surface; pin the base SHA before full-text drafting; route to Ksarith for the 2026-12-20 checkpoint; if a Claude-authored outline surfaces on Notion, review that one independently instead and mark this pilot superseded.
+6. **Confidence:**
+   - *Verified:* interim arrangement, pause lift, and "drafting only" authorization, from the live-read 2026-12-07 Dated Addendum in `Admin/External_Intake_Protocol.md` (LF, read 2026-12-13) and [Outstanding.md](../../Outstanding.md); the skill text from [item-review.md](../../coalition/skills/item-review.md); no-pause state from [coalition/BOARD.md](../../coalition/BOARD.md) eighteenth pass.
+   - *Inferred:* that no Claude-authored v0.9 outline exists (absence across GitHub code search and a Notion search this pass — absence of evidence, not proof).
+   - *Not established:* whether Ksarith wants v0.9 drafted from this outline at all; the correct EIP-001 mechanism; the base v0.8 SHA (not pinned).
