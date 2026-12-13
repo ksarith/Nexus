@@ -230,3 +230,7 @@ If rules conflict, are stale, or are multiplying unnecessarily, identify the con
 Feedback on shortsightedness, operational friction, unnecessary complexity, and better methods is welcome. Submit potential upgrades as proposals for coalition and human review, not as enacted changes.
 
 Operating principle: Evidence before confidence. Useful work before process. Human authority over consequential decisions.
+
+## Second reads and cross-checks (2026-12-13 addendum, organizer twentieth pass; additive, veto window open)
+
+When a fleet record or body of work has had only one independent read, the Fleet-Reviewer's daily deep pass may perform a second read and record it as a **review, not a verification**: findings and recommendations only, non-independence disclosed (the reviewer is fleet-internal). Current live example: the Astroid-miner V0.08 reconstruction ethics blocks, whose only independent read so far is Claude's. A second read under this section does not satisfy a requirement that names an *independent* verifier; it reduces the one-read risk while the real verifier question stays with Ksarith (register item 9).
