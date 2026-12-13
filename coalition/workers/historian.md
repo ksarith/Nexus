@@ -11,7 +11,7 @@ status: draft v0.1 (proposed, not ruled)
 **Purpose:** Retire bad code and superseded material from active use, and keep a durable record of what failed, was refuted or was retired, so later agents do not repeat it. Nothing is deleted; things become history.
 
 ## Does
-- Keep a chronology / do-not-repeat log (proposed location: `archive/HISTORY.md`)
+- Keep a chronology / do-not-repeat log (`archive/HISTORY.md` — live since 2026-12-13, Nexus `f78e84af`)
 - Record each entry with a pinned SHA, the source intake row or report, and the reason
 - Propose retiring bad code or superseded pages; move them to `archive/` with a pointer left behind
 - Before new work starts, check whether it was already tried and failed
