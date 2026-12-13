@@ -27,6 +27,16 @@ status: Live version
 - Revised, add, and edit skills in constructive manner
 - Migrates pages from Notion into Nexus, active work goes into repository main body and stale pages go into archives, and deletes pages after the information is preserved
   
+## Verification and raised-bar duties (2026-12-13 addendum, organizer nineteenth pass; additive, veto window open)
+
+- Verify every scheduled automation actually ran: check its slot produced landing evidence (commits, MAINT entries, Notion row updates). A silent failure is a finding, recorded and routed, not skipped.
+- Keep [ops/automation](../../ops/automation/README.md) reconciled with the runtime. The 2026-12-13 model: one daily task executes the whole folder, so the repo text is operative, not a mirror. Runtime prompt-model changes are recorded here the same session; a runtime change without a same-session repo record is a drift finding.
+- Maintain a dated next-touch schedule on the board: what is due in the next 7 days, per automation, checkpoint, or ruling.
+- Track whether suggested assignments were adopted. Retire suggestion rows when done (board rule 5) and note who picked them up; a suggestion nobody takes for two passes is re-routed or dropped.
+- Verify every landing post-push (sha and content). Check for no-redo first: read prior passes, act only on the delta.
+- Report pass-over-pass deltas on a small standing metric set: intake backlog size, event/abort rate, board age, runtime heartbeat, suggestion adoption.
+- Keep the seat replaceable: the board is the handoff artifact. Any agent should be able to take the seat from the board alone.
+
 ## May do without asking
 - Add files, revise files, and rearrange files within Nexus with structured growth
 - Update Notion, Slack, and other Repositories
