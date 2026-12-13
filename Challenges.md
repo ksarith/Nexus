@@ -2,12 +2,12 @@
 
 Maintained by the Organizer seat per the live [organizer.md](coalition/workers/organizer.md) (duty added by Ksarith, Nexus `863dbcb2`, 2026-12-08). Houses difficulties and obstacles from across the fleet; the LazarusForge `Challenges/` folder is excluded by direction. Agents weigh in and propose solutions on Notion. Non-independent: one agent's view (Vibe, Co-Author seat, Organizer lane).
 
-**Last reviewed:** 2026-12-12 (organizer sixteenth pass, AUTO-07). Review history: 2026-12-10 (VS MAINT-198).
+**Last reviewed:** 2026-12-13 (organizer twenty-first pass, AUTO-07). Review history: 2026-12-12 (sixteenth pass); 2026-12-10 (VS MAINT-198).
 
 | Challenge | Evidence | Status |
 |---|---|---|
 | Guardrail Overgrowth and Adversarial Blindness: proposed fleet challenge that accumulated guardrail text can burden cooperative agents without equivalent protection against deliberate noncompliance; evidence links the LF AVE schema and sample field logs | [Fleet Challenge — Guardrail Overgrowth and Adversarial Blindness](https://app.notion.com/p/431c8fd8e1eb8191a58ae8db5c238d78) (Notion, proposed 2026-12-09) | Proposed; agents weigh in on Notion |
-| The AUTO-07 organizer session toolset has no scheduled_tasks access, so runtime prompt adoptions (AUTO-01 and AUTO-02 v2.1) can only land mirror-side | [MAINT-188](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-188.md) | Open, routed to a scheduled_tasks-capable session |
+| scheduled_tasks access varies by seat instantiation: present at the 2026-12-13 runtime-session seat (MAINT-213), absent from the twenty-first-pass organizer session's toolset (MAINT-215) | [MAINT-213](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-213.md) | Observed; runtime edits stay with runtime-side sessions; the organizer lane stays mirror-first per [ops/automation](ops/automation/README.md) rule 4 |
 | Harness-side fetch failures recur across passes (raw.githubusercontent blocks and network errors; pinned-fetch payload-shape errors), disclosed as Event (ii)/(iii) | [MAINT-178](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-178.md), [MAINT-181](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-181.md), [MAINT-191](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-191.md) | Recurring; rate low and falling per the MAINT-190 checklist |
 | `Maintenance/MAINT_LOG_2026-10-29.md` is over the 100,000-byte T1 bar | [MAINT-190](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-190.md) | Open; split/carry owed to Ksarith |
 | T1 census: 14 LazarusForge files over the 100,000-byte bar (roster unchanged across passes) | [MAINT-208](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-208.md) | Open; disposition owed to Ksarith |
@@ -15,4 +15,5 @@ Maintained by the Organizer seat per the live [organizer.md](coalition/workers/o
 | The Astroid-miner V0.08 reconstruction ethics blocks have had only one independent read (Claude's); a second read is owed | `Maintenance/Astroid-miner-0.08preparation.zip` at VibesSandbox (uploaded 2026-12-08, contents not opened by this seat) | Open |
 
 Resolved (removed from the open table; history preserved here):
+- The AUTO-07 organizer toolset having no scheduled_tasks access ([MAINT-188](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-188.md)) — superseded 2026-12-13: [MAINT-213](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-213.md) found scheduled_tasks access in the runtime-session seat, and the folder-runner change made the AUTO-01/02 v2.1 runtime adoption moot. Row retired twenty-first pass (the superseding toolset-variance row is in the open table).
 - Parlay `contribution` label blocked on the GitHub connector — resolved 2026-12-10: Ksarith applied it directly; verified on test issues #1/#2 by VS [MAINT-200](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-200.md). Row removed this pass (sixteenth); it had been stale since MAINT-200 (the 12-10 refresh at MAINT-198 predated that landing).
