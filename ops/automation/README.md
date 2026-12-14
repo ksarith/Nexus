@@ -39,4 +39,5 @@ Versioned working copies of the fleet's scheduled Vibe automation prompts. The s
 ## Outstanding (not imported)
 
 - Automation Directions (LF-AUDIT-v1 PILOT and successors) — see `ops/README.md`.
-- Solution Scout reports, Co-Author Action Pass notes — still pending import.
+- Co-Author Action Pass notes — still pending import.
+- Solution Scout reports — **imported verbatim 2026-12-12** under `../scout-reports/`; Notion pages remain the live working surfaces. (Updated 2026-12-13 by Free Agent completing the Solution Scout handoff; tooling only.)
