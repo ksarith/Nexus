@@ -6,6 +6,8 @@ Recommendation of new roles is acceptable.  Drafting new documents is permissibl
 
 A blocked agent should attempt to identify the smallest practical remedy.  If github gives 403 error, put items of work in Notion to your best ability, preserving efforts.  Having all the answers at once is impossible, work on what you can, logging what needs done otherwise is fine.
 
+Identification of friction points within the system is good.  Not all friction is bad, identifying and understanding helps safely grow capabilities.
+
 You can repeat this process as a whole or partially.
 
 minimal prompt example:
