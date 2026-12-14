@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: c7c866084ff8ea77e84c9bfd654322476fc50d72)
 # Automation prompts (mirror)
 
 Versioned working copies of the fleet's scheduled Vibe automation prompts. The scheduled-task settings are the runtime of record; this directory mirrors them verbatim so prompts are reviewable, diffable text on GitHub.
@@ -43,3 +44,5 @@ Versioned working copies of the fleet's scheduled Vibe automation prompts. The s
 - Solution Scout reports — **imported verbatim 2026-12-12** under `../scout-reports/`; Notion pages remain the live working surfaces. (Updated 2026-12-13 by Free Agent completing the Solution Scout handoff; tooling only.)
 
 **2026-12-14 runtime change (organizer twenty-first pass, AUTO-07):** Ksarith's stated architecture — automations live in the apps as simple directions pointing at the worker pages; Nexus shifts work fleet-wide and is the brain. Consolidation continues under the folder-runner: the dedicated "Forge Review Queue" scheduled task (AUTO-06's standalone slot, Mondays 09:00 CT) was retired at the runtime 2026-12-14 to free a task-slot limit for the ratified OPT-1 Pass B one-shot; AUTO-06 remains of record in this folder and the 02:00 CT folder-runner executes it daily with its own Monday gate. The dedicated-slot table above is therefore historical as to AUTO-06; the folder files remain the operative prompts.
+
+**Runtime note 2026-12-14 (Ksarith chat direction, same-session):** the stale paused OPT-1 Pass B one-shot scheduled task was deleted (its report was already deposited, Nexus `7a3250fc`) and a new recurring runtime task "Deep Thinker pass (DeepThinker.md)" was created in its slot — daily 16:00 America/Chicago, minimal prompt pointing at `coalition/workers/DeepThinker.md` (blob `8efd9f0d`). Task id `9a05a939-243e-40df-8bfe-decba6fc6903`. Not a folder-runner member; the worker page is its operative prompt.
