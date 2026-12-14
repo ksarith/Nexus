@@ -41,3 +41,5 @@ Versioned working copies of the fleet's scheduled Vibe automation prompts. The s
 - Automation Directions (LF-AUDIT-v1 PILOT and successors) — see `ops/README.md`.
 - Co-Author Action Pass notes — still pending import.
 - Solution Scout reports — **imported verbatim 2026-12-12** under `../scout-reports/`; Notion pages remain the live working surfaces. (Updated 2026-12-13 by Free Agent completing the Solution Scout handoff; tooling only.)
+
+**2026-12-14 runtime change (organizer twenty-first pass, AUTO-07):** Ksarith's stated architecture — automations live in the apps as simple directions pointing at the worker pages; Nexus shifts work fleet-wide and is the brain. Consolidation continues under the folder-runner: the dedicated "Forge Review Queue" scheduled task (AUTO-06's standalone slot, Mondays 09:00 CT) was retired at the runtime 2026-12-14 to free a task-slot limit for the ratified OPT-1 Pass B one-shot; AUTO-06 remains of record in this folder and the 02:00 CT folder-runner executes it daily with its own Monday gate. The dedicated-slot table above is therefore historical as to AUTO-06; the folder files remain the operative prompts.
