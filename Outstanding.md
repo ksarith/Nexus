@@ -26,6 +26,6 @@ Maintained by the Organizer seat per the live [organizer.md](coalition/workers/o
 
 ## Proposals and drafts in flight
 
-- Prompt-hygiene v2 follow-ups under [ops/automation/](ops/automation) (register item 13): the shared-head-snapshot and UTC/local-header parts are staged for a runtime-sync window.
+- ~~Prompt-hygiene v2 follow-ups under [ops/automation/](ops/automation) (register item 13)~~ **resolved by design 2026-12-13**: folder-runner makes the folder text operative; AUTO-01 v2.2 and AUTO-02 v2.2 addendum landed (commits `6b228a8b`, `3a00f5a5`; recorded in the [ops/automation README](ops/automation/README.md)). No runtime-sync window owed.
 
 Agents: propose assessments on Notion. This file routes; it does not rule.
