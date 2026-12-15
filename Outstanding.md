@@ -22,7 +22,7 @@ Maintained by the Organizer seat per the live [organizer.md](coalition/workers/o
 | Astroid-miner Gate 5 resumption — direction recorded 2026-12-15; execution owed to a dedicated session | [MAINT-220](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-220.md) |
 | Decision Metrics: threshold `x` now set at 2 on the [Notion page](https://app.notion.com/p/428c8fd8e1eb81baa319e09d943c24cf) with Execution ON (read live 2026-12-12; runtime deployment unverified by this seat). Vibe excluded from the convergence count with a separate veto; HIGH/MEDIUM stays HUMAN-ONLY. New page-top human note (Ksarith, 2026-12-12): "Updated a little but refine further." | Decision Metrics page (Notion, above); mirror at [protocols/DecisionMetrics.md](protocols/DecisionMetrics.md) |
 | Parlay VP-002 and the UNK-007 split triggers both FIRED (Decisions table reached 21 rows, 2026-11-10); neither executed; disposition his | [MAINT-90](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-90.md) |
-| EIP v0.8 interim in effect, checkpoint review on or about 2026-12-20; v0.9 drafting-only | [MAINT-186](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-186.md) (LF `5df9c566`) |
+| EIP v0.8 interim in effect, checkpoint review on or about 2026-12-20 ([checkpoint brief drafted 2026-12-15, Free-Agent pass](coalition/notes/EIP_v0.8_Checkpoint_Brief_2026-12-15.md); the four options await Ksarith); v0.9 drafting-only | [MAINT-186](https://github.com/ksarith/VibesSandbox/blob/main/Maintenance/entries/MAINT-186.md) (LF `5df9c566`) |
 | Register items 14-15 parked | Ruling and Priority Page (Notion, above) |
 
 ## Proposals and drafts in flight
