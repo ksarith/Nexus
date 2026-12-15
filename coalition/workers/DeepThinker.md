@@ -4,3 +4,5 @@ What are the ramifications?
 What can be improved? 
 
 You can repeat this process.
+
+In chess a strategic players is capable of thinking multiple steps ahead.  Github is far from chess but can the ideology help?
