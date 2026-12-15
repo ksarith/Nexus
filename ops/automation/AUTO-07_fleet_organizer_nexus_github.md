@@ -1,4 +1,4 @@
-# AUTO-07 — Fleet organizer (Nexus & GitHub repos)
+successfully downloaded text file (SHA: 4609ac70dd0355e324d0a530349c6ff6be30febc)# AUTO-07 — Fleet organizer (Nexus & GitHub repos)
 
 | Field | Value |
 |---|---|
@@ -9,6 +9,8 @@
 | Provenance | Created at Ksarith's direct instruction (chat, 2026-12-07, from mobile): collapse the AUTO-05 runtime task and create a new automation with minimal directions, taking up the role of organizing Nexus and the other GitHub repos, with the Nexus Organizer role (coalition/workers/organizer.md) as guidance. Prompt text below copied verbatim from the live scheduled task ("Fleet organizer — Nexus & GitHub repos", task id ed232dbc-8bc0-475d-a06b-df3c6a3bbdad) on 2026-12-07. |
 
 > **Mirror notice.** The scheduled-task settings are the runtime of record; this file mirrors the live prompt for review and versioning. Runtime changes are committed here first.
+
+> **Dated reconciliation (2026-12-15, Co-Author standing pass, MAINT-222; authority: Ksarith's 2026-12-12 amendment on the Ruling and Priority Page and Fleet Operations Hub, and the mandate's standing stale-instruction instruction):** the DO NOT line in the prompt below reads "No writes to CogitoEngine or Astroid-miner (review-and-observe only, 2026-11-05 rulings)". The Astroid-miner half is **superseded 2026-12-12** ("The former Astroid-miner review-and-observe-only limitation is superseded for this renewed work scope"; Parlay and Astroid-miner returned to active work under their own gates). The CogitoEngine review-and-observe boundary is explicitly unchanged. This reconciliation governs over the prompt block where they differ; the verbatim v1 text is preserved by its commit history.
 
 ## Live prompt (v1, 2026-12-07)
 
@@ -26,4 +28,6 @@ REPORT: concisely - what changed in each repo with commit SHAs, what is stale or
 
 ## Version history
 
-- **v1 (2026-12-07, live at runtime)** — initial creation at Ksarith's instruction, replacing the retired [AUTO-05](AUTO-05_notion_signal_review.md) runtime task in the same 12:00 slot. Authorization: Ksarith's chat instruction of 2026-12-07; bounded agent operational editing pre-ratified the same day (Ruling and Priority Page Status Register item 7).
+- **v1 (2026-12-07, live at runtime)** — initial creation at Ksarith's instruction, replacing the retired [AUTO-05](AUTO-05_notion_signal_review.md) runtime task in the same 12:00 slot.
+- **v1 reconciliation (2026-12-15, Co-Author standing pass, MAINT-222)** — dated reconciliation note added above the prompt: the DO NOT clause's Astroid-miner half is superseded by Ksarith's 2026-12-12 amendment; the CogitoEngine boundary unchanged. Prompt body unchanged otherwise.
+ Authorization: Ksarith's chat instruction of 2026-12-07; bounded agent operational editing pre-ratified the same day (Ruling and Priority Page Status Register item 7).
