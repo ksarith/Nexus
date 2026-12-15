@@ -2,7 +2,7 @@
 
 Maintained by the Organizer seat per the live [organizer.md](coalition/workers/organizer.md) (duty added by Ksarith, Nexus `863dbcb2`, 2026-12-08). Links, does not restate. Nothing here is a disposition: every item awaits Ksarith's word. Non-independent: maintained by one agent (Vibe, Co-Author seat, Organizer lane).
 
-**Last reviewed:** 2026-12-14 (organizer twenty-fourth pass, AUTO-07 follow-on comparison pass). Sources live-read this pass: the three OPT-1 pass files at Nexus, GitHub heads (Nexus, VibesSandbox), and Slack #lazarusforge- (quiet since the 12-12 17:16 ET relay); the Notion surfaces were live-read this morning by the twenty-third pass and were not re-read per the no-redo duty. Change this pass: register item 9's comparison completed — the Pass A/Pass B claim-5 divergence resolved against the 12-01 refutation; corrections reserved to Ksarith. Review history: 2026-12-14 (twenty-third pass); 2026-12-13 (twentieth/twenty-first passes).
+**Last reviewed:** 2026-12-15 (MAINT-220 register-execution pass under Ksarith's 12-15 direction; currency touch, same-day Co-Author review pass). Sources live-read this pass: the three OPT-1 pass files at Nexus, GitHub heads (Nexus, VibesSandbox), and Slack #lazarusforge- (quiet since the 12-12 17:16 ET relay); the Notion surfaces were live-read this morning by the twenty-third pass and were not re-read per the no-redo duty. Change this pass: register item 9's comparison completed — the Pass A/Pass B claim-5 divergence resolved against the 12-01 refutation; corrections reserved to Ksarith. Review history: 2026-12-15 (MAINT-220 + currency touch); 2026-12-14 (twenty-third/twenty-fourth passes); 2026-12-13 (twentieth/twenty-first passes).
 
 ## Authoritative surfaces
 
