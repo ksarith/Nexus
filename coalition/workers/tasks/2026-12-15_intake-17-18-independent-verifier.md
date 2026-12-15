@@ -1,4 +1,4 @@
-# Task — INTAKE-17/18 independent verification (authorized 2026-12-15)
+{"result":{"content":[{"text":"successfully downloaded text file (SHA: 2ad2fa3d109c27543f45e5f95f4a0c4506d367f9)","type":"text"},{# Task — INTAKE-17/18 independent verification (authorized 2026-12-15)
 
 | Field | Value |
 |---|---|
@@ -10,4 +10,5 @@
 | Boundary | Findings-only. No LazarusForge edits, no doctrine changes, no intake terminal dispositions. Result is reported to Ksarith and recorded as intake evidence; dispositions stay human. |
 | Context | OPT-1 Pass A/B divergence is already flagged for the Organizer comparison pass (commits 5645f4d8, 7a3250fc, 72b078e7, 2026-12-14); this independent channel is the stronger remedy Ksarith retained register item 9 for. |
 | Intake rows | [INTAKE-17](https://app.notion.com/p/428c8fd8e1eb813bb9a6e944d7158190), [INTAKE-18](https://app.notion.com/p/428c8fd8e1eb81d08fc5cda28b41f9e6) (Ruling Owed held until this lands) |
-| Status | Open — awaiting verifier assignment/execution |
+| Status | Open — awaiting verifier assignment/execution. **2026-12-15: fresh corroborating read landed (non-independent, Vibe Free-Agent lineage, disclosed; concurs 5.81 is current at pin `bbebe2bd`)** at [2026-12-15_free-agent-fresh-read_intake-17-18.md](2026-12-15_free-agent-fresh-read_intake-17-18.md); item 9 still awaits a true independent verifier. |
+","uri":"repo://ksarith/Nexus/sha/2bb42fcc5f7446ac5a8bdb53460357afd9ba20aa/contents/coalition/workers/tasks/2026-12-15_intake-17-18-independent-verifier.md"},"type":"resource"}]}}
