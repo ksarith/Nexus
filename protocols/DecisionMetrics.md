@@ -9,6 +9,8 @@
 
 > **Dated addendum (2026-12-12, AUTO-07, live page fetch):** the Notion page now states **Execution ON** with **numeric threshold 2** inside the 2026-12-10 low-setting activation callout, and carries a new page-top human note (Ksarith): *"Updated a little but refine further."* Per the 2026-12-12 direction, metric refinement is deprioritized while repository and routine-intake work proceeds; the page governs on all discrepancies. Runtime deployment of the controlling state is **not verified** by this seat (AUTO-07 has no scheduled_tasks access).
 
+> **Dated addendum (2026-12-15, Co-Author standing pass, MAINT-222):** the definition of record (LF `Archive/Co_Author_Mandate.md`, revised 2026-12-15, commits `f2d1c8d3`+`48987572`) adds two sentences to the seat's standing instructions: utilize Decision Metrics logic to proceed with rulings, and verify and apply Decision Metrics rulings; §1 re-states the metric as Active with X = 2 and directs synchronization from the mandate ("Ksarith should no longer be the bottleneck"). The Notion page remains the live control surface and is untouched by this addendum; nothing here changes activation, threshold, veto, or protocol text. The X = 2 synchronization itself was first landed 2026-12-11 (MAINT-205).
+
 - **Execution: ON, threshold `x` = 2** — the earlier `Activation: OFF` / `x unset` reading is superseded; history preserved on the Notion page (2026-12-09 and 2026-12-11 reconciliation notes below).
 - **Vibe excluded** from the convergence count; retains a separate veto that can stop an otherwise qualifying auto-proceed.
 - HIGH/MEDIUM risk and human-reserved decisions stay HUMAN-ONLY; STOP/veto conditions remain controlling; two-consecutive-run stability and the evidence gates remain in force.
