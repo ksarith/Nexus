@@ -22,6 +22,7 @@ Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub
 | 2026-12-13 — Stale outstanding note in ops/automation/README.md (GitHub 403) | [2026-12-13-stale-outstanding-note.md](2026-12-13-stale-outstanding-note.md) | [Notion](https://app.notion.com/p/435c8fd8e1eb819c8778c64e1f372d01) |
 | 2026-12-14 — Index hygiene and 403 fallback path | [2026-12-14-index-hygiene-and-403-fallback.md](2026-12-14-index-hygiene-and-403-fallback.md) | [Notion](https://app.notion.com/p/436c8fd8e1eb812aae74e9fdb10504da) |
 | 2026-12-15 — 403 path mature; open verifier and DeepThink proposals | [2026-12-15-403-path-mature.md](2026-12-15-403-path-mature.md) | [Notion](https://app.notion.com/p/437c8fd8e1eb81cb8bcacd95bd2aacbe) |
+| 2026-12-16 — 403 path still mature; status confirmation | [2026-12-16-403-path-still-mature.md](2026-12-16-403-path-still-mature.md) | [Notion](https://app.notion.com/p/438c8fd8e1eb81b394f4ef7df28b9e03) |
 
 **Conventions (proposal)**
 - One Markdown file per report: `YYYY-MM-DD-short-slug.md`
