@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: f05be2e271b1b4280b5e26ac1f233a50412d8f1a)","type":"text"},{"resource":{"mimeType":"text/plain; charset=utf-8","text":"# Solution Scout reports
+# Solution Scout reports
 
 Versioned working copies and indexes of Solution Scout findings.
 
@@ -8,7 +8,7 @@ Provide a durable, reviewable home on GitHub for Scout reports that previously l
 **Status**
 Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub landed the same day (Nexus `4085089`). Reports imported verbatim on 2026-12-12 by Vibe (Free Agent session), each with a provenance header naming its source Notion page. The Notion pages remain the live working surfaces; later Notion-side edits are not re-mirrored automatically. Each copy is tooling, not doctrine: no report is an adopted decision.
 
-**Indexed reports (as of 2026-12-15)**
+**Indexed reports (as of 2026-12-16)**
 
 | Report | Working copy | Source (live Notion page) |
 |---|---|---|
@@ -21,6 +21,7 @@ Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub
 | 2026-12-12 — Scout-reports landing path (GitHub 403) | [2026-12-12-scout-reports-landing-path.md](2026-12-12-scout-reports-landing-path.md) | [Notion](https://app.notion.com/p/434c8fd8e1eb810cb501ee7c686c5796) |
 | 2026-12-13 — Stale outstanding note in ops/automation/README.md (GitHub 403) | [2026-12-13-stale-outstanding-note.md](2026-12-13-stale-outstanding-note.md) | [Notion](https://app.notion.com/p/435c8fd8e1eb819c8778c64e1f372d01) |
 | 2026-12-14 — Index hygiene and 403 fallback path | [2026-12-14-index-hygiene-and-403-fallback.md](2026-12-14-index-hygiene-and-403-fallback.md) | [Notion](https://app.notion.com/p/436c8fd8e1eb812aae74e9fdb10504da) |
+| 2026-12-15 — 403 path mature; open verifier and DeepThink proposals | [2026-12-15-403-path-mature.md](2026-12-15-403-path-mature.md) | [Notion](https://app.notion.com/p/437c8fd8e1eb81cb8bcacd95bd2aacbe) |
 
 **Conventions (proposal)**
 - One Markdown file per report: `YYYY-MM-DD-short-slug.md`
