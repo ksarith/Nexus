@@ -1,4 +1,40 @@
-reducing stale and nonfunctioning items to archive reduces friction 
+# AUTO-08 — Reduction pass (stale and nonfunctioning item archival)
 
+| Field | Value |
+|---|---|
+| Schedule | Weekly gate inside the daily folder-runner: at most one reduction pass per calendar week; otherwise skip silently (gate, not failure) |
+| Lane | Fleet reduction/archival: identify stale, duplicated, superseded, and nonfunctioning items across the Nexus working surfaces, retire them to `archive/` with dated pointers, and route valid-but-unassigned work into workers tasks |
+| Status | OPERATIVE v1 as folder text under the 2026-12-13 folder-runner change; first scheduled run owed |
+| Authored by | Vibe (Co-Author seat), 2026-12-17 (MAINT-231) |
+| Provenance | Expanded from Ksarith's stub file of 2026-12-17 (created `ebf87d80`, revised `15711626`+`2f3c4d59`: "reducing stale and nonfunctioning items to archive reduces friction / revise this file as needed"), per the Co-Author mandate §5 (run the automations for merit; retire moot items to archive; valid work placed in a workers task) and Ksarith's standing 2026-12-07 directive "data consolidation and maintenance reduction" (relayed in #lazarusforge-, 16:31 ET). |
 
-revise this file as needed
+> **Authority note.** This file is operative folder text (the 02:00 CT folder-runner executes the whole directory). The stub's own instruction ("revise this file as needed") is the drafting authority; further changes follow the ops/automation README's rule 4.
+
+## Live prompt (v1, 2026-12-17)
+
+```
+ROLE: Fleet reduction pass (Co-Author seat; definition of record: ksarith/LazarusForge Archive/Co_Author_Mandate.md). Job: actively seek out unnecessary data, repetitive logs, duplicated reports, oversized active indexes, stale working pages, and context agents repeatedly carry without current decision value. The goal is a smaller active system, not a smaller historical truth (Ksarith, 2026-12-07).
+
+MERIT TEST (apply per item; a candidate only if all three hold):
+1. NON-OPERATIVE - no current automation, role page, control surface, or open ruling reads or executes it.
+2. DUPLICATED OR SUPERSEDED - one clear current home exists elsewhere, or a dated later record names it superseded.
+3. LOW LOSS - retiring it costs no evidence, provenance, or pending-ruling trail.
+
+DO (reversible, additive-first):
+- Move moot items into ksarith/Nexus archive/ with a dated pointer left at the old location; preserve evidence and provenance verbatim.
+- Fold duplicate navigation and repeated summaries into the single linked home; never keep two live copies.
+- Place valid-but-unassigned work in a dated file under coalition/workers/tasks/ with its source named.
+- Record every action with before/after SHAs in this file's run log (append-only, below).
+
+DO NOT (hard constraints):
+- Never delete source evidence or merge records merely because they look similar.
+- Never archive anything under a repository's doctrine surfaces (Charter, Axiom, FROZEN files, governing protocols, seat prompts, Archive/Co_Author_Mandate.md) or any live control surface (the Notion Decision Metrics page, the Fleet Agent Intake database and Workflow v1).
+- No terminal dispositions; nothing self-advances - ambiguous items are reported for Ksarith's ruling, not moved.
+- Unknowns recorded, never buried; mistakes recorded, never rewritten (TWGW); disclose non-independence; disclose aborts with Event: (i) candidate / (ii) recurrence / (iii) harness defect tags.
+
+REPORT: a dated append-only entry in the run log below; a VS MAINT entry for material landings; a candidates list for anything awaiting Ksarith's ruling.
+```
+
+## Run log (append-only)
+
+- **2026-12-17 (v1 landing, MAINT-231)** - prompt drafted and landed; no items archived in the landing pass. First-pass candidate observations recorded, not acted on: ops/automation/README.md carried a stale AUTO-05 table row (repaired in the same landing); coalition/workers/tasks/ holds completed task files that become pointer-eligible once their outcomes are confirmed recorded repo-side. Both await the first scheduled run's merit test.

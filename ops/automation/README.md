@@ -26,9 +26,13 @@ Versioned working copies of the fleet's scheduled Vibe automation prompts. The s
 | AUTO-02 | Fleet Agent Intake verification sweep | Daily 20:00 CT | [prompt](AUTO-02_intake_verification_sweep.md) |
 | AUTO-03 | Co-Author daily Slack handoff pass | Mon/Wed/Fri 18:00 CT | [prompt](AUTO-03_slack_handoff_pass.md) |
 | AUTO-04 | Co-Author daily Notion workspace pass | Daily 15:00 CT | [prompt](AUTO-04_notion_workspace_pass.md) |
-| AUTO-05 | Co-Author daily Notion signal review | Daily 12:00 CT (+ Sunday addendum) | [prompt](AUTO-05_notion_signal_review.md) |
+| AUTO-05 | Co-Author daily Notion signal review — RETIRED 2026-12-15 (MAINT-222) | Daily 12:00 CT (retired) | [archived prompt](../../archive/AUTO-05_notion_signal_review.md) |
 | AUTO-06 | Forge Review Queue Monday check | Mondays 09:00 CT | [prompt](AUTO-06_forge_review_queue_monday_check.md) |
 | AUTO-07 | Fleet organizer (Nexus & GitHub repos) | Daily 12:00 CT | [prompt](AUTO-07_fleet_organizer_nexus_github.md) |
+| AUTO-08 | Reduction pass (stale/nonfunctioning item archival) | Weekly gate inside the daily folder-runner | [prompt](AUTO_08_Reduction.md) |
+| AUTO-09 | Decision Metrics shadow-test pass (enhanced layers, compute-and-record) | After a completed AUTO-02 Step 5, at most daily | [prompt](AUTO_09_DecisionMetrics.md) |
+
+**2026-12-17 additions (Co-Author standing pass, MAINT-231):** AUTO-08 (reduction pass) and AUTO-09 (Decision Metrics shadow-test pass) landed as operative folder text, expanded from Ksarith's same-day stub files (`ebf87d80`/`b0940e18`/`15711626`/`2f3c4d59`; authority: his stub notes "revise this file as needed" / "begin running advanced calculus as a test post results for analysis", the Co-Author mandate §5, and the 2026-12-07 data-consolidation directive). The stale AUTO-05 table row (its in-folder prompt link had been dead since the 2026-12-15 archive) now points at the archived home; the MAINT-222 disposition note below the table already carried the archive pointer and is unchanged.
 
 **Folder-runner change (2026-12-13, organizer nineteenth pass, AUTO-07):** the daily runtime task "Fleet daily repo rotation (CRC v2)" (02:00 CT, updated at the runtime 2026-12-12 ~21:40 CT) now prompts the session to run this entire folder ("These automations need to be ran ... Please run to the best of your abilities") instead of carrying AUTO-01's prompt body verbatim. Effect: the repo text in this directory is **operative**, not a mirror; v2.1 mirror-side text is what the runner reads, so the AUTO-01/AUTO-02 v2.1 runtime-adoption items are dissolved by design. First-run evidence: VS MAINT-211 (2026-12-13 Sunday consolidated run). Remaining confirmation owed: one unambiguous *scheduled* run (not manual) observed producing its landings. Rule 4 above is restated by this change: same-session recording of runtime prompt-model changes is now the directory's core discipline.
 
