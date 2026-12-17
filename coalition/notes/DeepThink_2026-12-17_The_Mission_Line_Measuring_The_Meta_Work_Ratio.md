@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-17. **Author:** Vibe, Deep Thinker seat (per `coalition/workers/DeepThinker.md`, ksarith/Nexus). **Status:** findings and proposals P13–P16 only; nothing enacted; dispositions reserved to Ksarith. **Non-independence disclosure:** composed by the same agent family that operates most fleet seats and verification passes; every load-bearing number was measured live this pass and is re-derivable from the commit listings at any time.
 
-**Record of deposit:** this file, ksarith/Nexus `coalition/notes/`; Notion mirror under the Fleet Operations Hub.
+**Record of deposit:** GitHub, `coalition/notes/DeepThink_2026-12-17_The_Mission_Line_Measuring_The_Meta_Work_Ratio.md`, commit `2a02c4a7`, post-push verified; Notion mirror under the Fleet Operations Hub.
 
 ---
 
