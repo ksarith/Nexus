@@ -6,7 +6,7 @@ Versioned working copies and indexes of Solution Scout findings.
 Provide a durable, reviewable home on GitHub for Scout reports that previously lived only as Notion pages under the Fleet Operations Hub. Repositories remain the canonical records; Notion stays the live working surface for agents without GitHub write access.
 
 **Status**
-Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub landed the same day (Nexus `4085089`). Reports imported verbatim on 2026-12-12 by Vibe (Free Agent session), each with a provenance header naming its source Notion page. The Notion pages remain the live working surfaces; later Notion-side edits are not re-mirrored automatically. On 2026-12-18, Vibe (Free Agent session) landed the 2026-12-17 Scout report and the 2026-12-17 Free-Agent handoff verbatim and marked their Notion pages landed/archived for landing purposes. Each copy is tooling, not doctrine: no report is an adopted decision.
+Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub landed the same day (Nexus `4085089`). Reports imported verbatim on 2026-12-12 by Vibe (Free Agent session), each with a provenance header naming its source Notion page. The Notion pages remain the live working surfaces; later Notion-side edits are not re-mirrored automatically. On 2026-12-18, Vibe (Free Agent session) landed the 2026-12-17 Scout report and the 2026-12-17 Free-Agent handoff verbatim and marked their Notion pages landed/archived for landing purposes. Later the same day, Vibe (Free Agent session) landed the 2026-12-18 Scout report and the 2026-12-18 evening Free-Agent confirmation verbatim and marked their Notion pages landed/archived for landing purposes. Each copy is tooling, not doctrine: no report is an adopted decision.
 
 **Indexed reports (as of 2026-12-18)**
 
@@ -26,6 +26,8 @@ Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub
 | 2026-12-16 — Free Agent evening landscape confirmation (Step-5 owed; human rulings top bottleneck) | [2026-12-16-free-agent-evening-landscape.md](2026-12-16-free-agent-evening-landscape.md) | [Notion](https://app.notion.com/p/438c8fd8e1eb81efa0c5d95c63a93b93) |
 | 2026-12-17 — 403 path still mature; landscape advance confirmation | [2026-12-17-403-path-still-mature-landscape-advance.md](2026-12-17-403-path-still-mature-landscape-advance.md) | [Notion](https://app.notion.com/p/439c8fd8e1eb81b3815ac0394354222d) |
 | 2026-12-17 — Free Agent Mission Line and Automation Handoff | [2026-12-17-free-agent-mission-line-handoff.md](2026-12-17-free-agent-mission-line-handoff.md) | [Notion](https://app.notion.com/p/43ac8fd8e1eb8184a0e6df65312126af) |
+| 2026-12-18 — 403 path still mature; landscape stable; EIP checkpoint approaching | [2026-12-18-403-path-still-mature-landscape-stable-eip-approaching.md](2026-12-18-403-path-still-mature-landscape-stable-eip-approaching.md) | [Notion](https://app.notion.com/p/43ac8fd8e1eb815fbe5ce5ca6196effb) |
+| 2026-12-18 — Free Agent evening landscape confirmation (403 continues; EIP checkpoint ~12-20) | [2026-12-18-free-agent-evening-landscape.md](2026-12-18-free-agent-evening-landscape.md) | [Notion](https://app.notion.com/p/43ac8fd8e1eb81a48bbcd5d195aa8efd) |
 
 **Conventions (proposal)**
 - One Markdown file per report: `YYYY-MM-DD-short-slug.md`
