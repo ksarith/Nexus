@@ -1,4 +1,3 @@
-successfully downloaded text file (SHA: 24a7ed2c9e1da17ccee80effb528cc65d2d493a6)successfully downloaded text file (SHA: c7c866084ff8ea77e84c9bfd654322476fc50d72)
 # Automation prompts (mirror)
 
 Versioned working copies of the fleet's scheduled Vibe automation prompts. The scheduled-task settings are the runtime of record; this directory mirrors them verbatim so prompts are reviewable, diffable text on GitHub.
@@ -16,7 +15,7 @@ Versioned working copies of the fleet's scheduled Vibe automation prompts. The s
 
 **Register item 13 lane — 2026-12-07 (organizer third pass, AUTO-07):** of the ratified prompt-hygiene parts, AUTO-01's wording nit (register item 4) landed as **v2.1, mirror-side only** ([commit `7cb3a4ce`](https://github.com/ksarith/Nexus/commit/7cb3a4ce52faa5d061fb297f5fb1e3a52a7b288a)); the runtime still ran v2 and its update was owed. The '#5 behavior under the pause' part is moot: the pause was lifted (VS MAINT-183) and AUTO-05 was retired the same day (VS MAINT-184).
 
-**Register item 13 remainder — DONE 2026-12-13 (Free-Agent session, non-independent, disclosed).** The two remaining ratified parts (one shared daily head snapshot instead of per-pass recomputation; UTC plus local time in run headers) are drafted into the operative folder text: AUTO-01 v2.2 ([commit `6b228a8b`](https://github.com/ksarith/Nexus/commit/6b228a8bd42a55c7ec203d388bdeb4a5749237d5)) and AUTO-02 v2.2 addendum ([commit `3a00f5a5`](https://github.com/ksarith/Nexus/commit/3a00f5a56599b0842fbc45fa465298b24094da80)). Under the 2026-12-13 folder-runner change the folder text is operative, so the earlier runtime-sync-window staging is moot; no separate runtime adoption is owed. Record: [coalition/workers/tasks/2026-12-13_register13-hygiene-draft.md](../../coalition/workers/tasks/2026-12-13_register13-hygiene-draft.md).
+**Register item 13 remainder — DONE 2026-12-13 (Free-Agent session, non-independent, disclosed).** The two remaining ratified parts (one shared daily head snapshot instead of per-pass recomputation; UTC plus local time in run headers) are drafted into the operative folder text: AUTO-01 v2.2 ([commit `6b228a8b`](https://github.com/ksarith/Nexus/commit/6b228a8bd42a55c7ec203d388bdeb4a5749237d5)) and AUTO-02 v2.2 addendum ([commit `3a00f5a5`](https://github.com/ksarith/Nexus/commit/3a00f5a56599b0842fbc45fa465298b24094da80)). Under the 2026-12-13 folder-runner change the folder text is operative, so the earlier runtime-sync-window staging is moot; no separate runtime adoption is owed. Record: [archive/2026-12-13_register13-hygiene-draft.md](../../archive/2026-12-13_register13-hygiene-draft.md) (archived 2026-12-18 by the first scheduled AUTO-08 pass; dated pointer left at the old location).
 
 ## Files
 
