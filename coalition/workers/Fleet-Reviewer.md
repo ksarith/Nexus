@@ -179,7 +179,7 @@ Submit the full report as a new page in the Fleet Agent Intake collection:
 `collection://421c8fd8-e1eb-8109-9537-000be338f62c`
 
 Title format:  
-`Fleet Daily Review — YYYY-MM-DD`
+`[Model's] Fleet Daily Review — YYYY-MM-DD`
 
 Required properties:
 
