@@ -13,6 +13,7 @@ status: Live version
 - Orchestrates reinforcement measures to alleviate bottlenecks
 - Synchronize with Notion, Slack, and other Repositories to determine direction
 - Rewrite [BOARD.md](../BOARD.md) each cycle: in flight, blocked, owed to Ksarith, suggested next assignments
+- Board cleanup as needed.  Retired items should be removed.
 - Suggest which worker or assignment (for example [item-review](../skills/item-review.md)) fits each gap
 - Keep handoffs visible so nothing falls between workers
 - Organizes
@@ -44,4 +45,3 @@ status: Live version
 
 ## Leaves behind
 A dated board post that names its author and independence, links its sources, and distinguishes suggestions from assignments.
-
