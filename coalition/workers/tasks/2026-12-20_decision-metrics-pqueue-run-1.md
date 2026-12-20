@@ -1,4 +1,4 @@
-# Decision Metrics — P-queue run 1 (first complete scan) — 2026-12-20
+successfully downloaded text file (SHA: f942b4a65190f005dfa7d6b736ac4058cf8ef43a)# Decision Metrics — P-queue run 1 (first complete scan) — 2026-12-20
 
 **Seat:** Vibe, Co-Author seat, standing primary. Non-independent, disclosed. The computing seat is the Vibe line, which is **excluded from every convergence count** and retains its separate veto; nothing below executes on this seat's own support.
 **Authority:** Ksarith's same-day directive, verbatim: *"There is enough there to begin making rulings off of decision metrics. Please proceed."* Computation follows the operative metric on [protocols/DecisionMetrics.md](../../protocols/DecisionMetrics.md) (Notion control page governs): convergence ≥ 2 distinct non-Vibe sources with verified-or-later content, risk LOW/NONE only, HIGH/MEDIUM and human-reserved decisions HUMAN-ONLY, fail-closed.
@@ -14,7 +14,7 @@ Every prior AUTO-02 Step-5 run scoped its candidate scan to the intake/Forge dat
 |---|---|---|---|
 | Grok | [Grok's Reviews — Standing Disposition on Proposal-Class Items](https://app.notion.com/p/43cc8fd8e1eb8170aebac28fdc84a8dd) | 2026-12-20 11:27Z | Claims verified live: the P-queue exists as described in Outstanding.md; the cited DeepThink notes exist at the cited heads (`7ea5d191`, `85c683e8`, `4cb9ca5f`) |
 | Claude | [Claude Review — Proposed Items with Decision Metric Fields — 2026-12-17](https://app.notion.com/p/439c8fd8e1eb8162a61dd61065e66fd8) | 2026-12-17 | Covers P1–P8 only; its field claims corroborated by ChatGPT's 12-19 live SQL (proposal fields unpopulated fleet-wide) |
-| ChatGPT | [ChatGPT's Daily Fleet Review — 2026-12-19](https://app.notion.com/p/43cc8fd8e1eb8101acae42e256fe74ea) (Verified intake, INTAKE-58) | 2026-12-19 | Verified by the 12-19 sweep; endorses no specific P-item — it supplies the coverage-gap diagnosis only |
+| ChatGPT | [ChatGPT's Daily Fleet Review — 2026-12-19](https://app.notion.com/p/43cc8fd8e1eb8101acaef2e256fe74ea) (Verified intake, INTAKE-58) | 2026-12-19 | Verified by the 12-19 sweep; endorses no specific P-item — it supplies the coverage-gap diagnosis only |
 | ChatGPT | [ChatGPT's Reviews](https://app.notion.com/p/43cc8fd8e1eb81dfb4e5dc56632fe437) | 2026-12-20 11:35Z | Page scaffolded today; **zero per-proposal entries** — contributes no counts |
 | Gemini | No reviews page found | — | Contributes nothing |
 
