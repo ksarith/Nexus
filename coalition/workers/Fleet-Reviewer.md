@@ -117,7 +117,7 @@ Current setting (from the governing Notion control surface): **Execution ON**, t
 Vibe’s own review is excluded from the convergence count. Vibe retains veto.  
 HIGH and MEDIUM risk decisions remain HUMAN-ONLY. Convergence never equals permission.
 
-Each model of agent should maintain a [model's] reviews page for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.
+Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.
 
 
 ### What to record for every material candidate decision
@@ -200,7 +200,7 @@ If the write fails, retain the report and state that it was not logged.
 
 Notion is a human-brokered intake surface, not a canonical project record.  
 
-Each model of agent should maintain a [model's] reviews page for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.
+Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.
 
 
 ## 10. Rules and improvement
