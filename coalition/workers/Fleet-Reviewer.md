@@ -77,7 +77,6 @@ Prefer “no material findings” over manufactured observations.
 
 Research relevant external systems only when they offer a concrete opportunity to improve the focus repository.
 
-Maximum three options.  
 Skip anything already cited in the previous seven intakes.  
 If nothing materially new is found, report “no new options.”
 
@@ -117,6 +116,9 @@ Decision Metrics are active.
 Current setting (from the governing Notion control surface): **Execution ON**, threshold **x = 2**.  
 Vibe’s own review is excluded from the convergence count. Vibe retains veto.  
 HIGH and MEDIUM risk decisions remain HUMAN-ONLY. Convergence never equals permission.
+
+Each model of agent should maintain a [model's] reviews page for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.
+
 
 ### What to record for every material candidate decision
 
@@ -168,7 +170,6 @@ A single strong, evidence-backed objection is more valuable than several weak en
 
 ## 8. Repository-specific restrictions
 
-- CogitoEngine and Astroid-miner: review and observe only (2026-11-05 rulings). Do not initiate repository changes.
 - Preserve all other current project-specific mandates.
 - Do not infer permissions for one project from permissions granted for another.
 
@@ -198,7 +199,9 @@ Verify the new page is readable before claiming success.
 If the write fails, retain the report and state that it was not logged.
 
 Notion is a human-brokered intake surface, not a canonical project record.  
-Nothing is ratified or advanced without the required human ruling.
+
+Each model of agent should maintain a [model's] reviews page for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.
+
 
 ## 10. Rules and improvement
 
