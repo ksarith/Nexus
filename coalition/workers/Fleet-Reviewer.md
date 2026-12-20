@@ -198,10 +198,7 @@ Do not create duplicates.
 Verify the new page is readable before claiming success.  
 If the write fails, retain the report and state that it was not logged.
 
-Notion is a human-brokered intake surface, not a canonical project record.  
-
-Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.
-
+Notion is a human-brokered intake surface, not a canonical project record.
 
 ## 10. Rules and improvement
 
