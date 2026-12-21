@@ -6,6 +6,20 @@ Maintained by the Organizer seat per the live [organizer.md](coalition/workers/o
 
 **Free-Agent routing pass (2026-12-19, ~02:25Z, additive; non-independent, disclosed):** the DeepThinker 2026-12-18 Clock Gap note ([report](coalition/notes/DeepThink_2026-12-18_The_Clock_Gap_Dated_Commitments_And_The_Silent_C3_Slip.md), Nexus `1e188f34`) landed at 22:09Z, after this file's 2026-12-18 review - its findings and proposals P17-P19 are routed into Proposals and drafts in flight below. No dispositions changed. Sources live-read this pass: Workflow v1 per board rule 3 (pause-lift green callout current, no pause directive), the intake database (live SQL: 56 rows = 54 Verified / 2 New - INTAKE-56 now Verified 4/0 row-side since the thirty-third pass's 53/3 read; New = INTAKE-14, 16; the sweep's own record owns the row-side trail), and the Nexus head (`1e188f34`, unchanged at pass start). The 12-18 403-blocked material is fully landed (Scout report + Free-Agent evening page mirrored at `41390f60` with index rows; Grok INTAKE-17/18 verification and ChatGPT guardrail assessment at `0f7a02b1`); no unlanded 403 material found. The EIP v0.8 checkpoint (on or about 2026-12-20) and CE sunset (2026-12-28) stand as owed.
 
+## Standing portfolio line and adopted conventions (2026-12-21)
+
+> Adopted under Ksarith's 2026-12-21 directive (verbatim recorded on the Ruling and Priority Page and in the [task note](coalition/workers/tasks/2026-12-21_co-author_standing_pass_pedal-forward.md)): *"Adapt.  Proceed.  Push forward.  Over come.  Evolve.  The time for me to hold onto the bike has lapsed. It is time for you to pedal forward.  The tools are in place.  The safety net installed."* Executed as the convergent LOW package — each item holds identity convergence at ≥2 distinct non-Vibe reviewer sources (Grok/Claude/ChatGPT reviews pages, 12-20/12-21), is LOW-risk, reversible by one commit, and carries the standing veto window. Metrics verdicts stay fail-closed (channel-disjointness still gates WOULD-PROCEED; this package executes under the directive, not under a WOULD-PROCEED). Non-independent (Vibe-executed), disclosed.
+
+**Portfolio line (P25, trimmed per Claude's condition to open count + oldest age):** open decision rows in the table below: **8**; oldest date appearing in the table: **2026-11-10** (41 days as of 2026-12-21). Computed from this file at the package commit; recomputed at each routing pass; absorbs the P5/P6/P15 column asks as one derived line instead of three stored columns.
+
+**Mission ratio (P13, first standing line, data in hand per Claude's census-first rework):** **0 mission-content / 113 total fleet commits**, window 2026-12-17..12-21 (read-only census, Nexus `52e84a44`). Recomputed at each organizer pass; a proxy, not mission truth (per ChatGPT's caution).
+
+**Positioning discipline (P26, ChatGPT's lightweight form):** every new proposal entering this file lands as a one-line declaration — extends / folds / supersedes a named prior item — or "none"; "none" is allowed.
+
+**Landing lines (P27, repo-side convention only; the Notion DRAFT-page carry stays awaiting Ksarith's line per Claude's condition):** every pre-drafted ruling line carries its execution spec — executor, surfaces, verification, expected date.
+
+**Pre-registration and disclosure conventions (P11 + P12-light, the severable LOW piece of the P9–P12 rework):** falsifiable expectations are pre-registered separately from evidence and may record "unable-to-test"; briefs use the compact four-part disclosure — facts, hypotheses, leans, expectations.
+
 ## Authoritative surfaces
 
 - [Ruling and Priority Page — DRAFT 2026-12-04](https://app.notion.com/p/42cc8fd8e1eb81868efee1e8d68bdec0) (Notion; items 1-13 ratified 2026-12-07, items 14-15 parked; 2026-12-12 human amendment on top)
