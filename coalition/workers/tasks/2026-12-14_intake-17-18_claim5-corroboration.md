@@ -1,3 +1,12 @@
+# [ARCHIVED 2026-12-21 — see archive/2026-12-14_intake-17-18_claim5-corroboration.md]
+
+This task note passed the AUTO-08 merit test on 2026-12-21 (outcomes recorded repo-side in the comparison report and MAINT-218; no live surface linked this file; evidence preserved verbatim) and was moved to the archive with a dated pointer at its old location. Its findings remain valid history; nothing was deleted.
+
+- Archived copy: [archive/2026-12-14_intake-17-18_claim5-corroboration.md](2026-12-14_intake-17-18_claim5-corroboration.md)
+- Live outcome of record: coalition/workers/tasks/2026-12-14_opt1-comparison_intake-17-18.md (live-linked from Outstanding.md), MAINT-217/218 STATE.md records.
+
+---
+
 # INTAKE-17/18 claim 5 corroboration — Free-Agent session, 2026-12-14
 
 **Purpose:** additive corroboration on the single contested claim in the OPT-1 dual-pass set. Not a third pass, not a comparison, not a disposition; the Organizer's comparison pass and Ksarith's ruling line own both. File created because a fresh Free-Agent session independently reached the same verdict as Pass B on claim 5 before reading either pass report, and the recorded Pass A outcome ("full concurrence with the 12-01 sweep, zero divergence") conflicts with it.
