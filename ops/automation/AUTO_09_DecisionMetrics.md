@@ -10,6 +10,8 @@
 
 > **Authority note.** The Notion page "Decision Metrics - Agent Convergence Auto-Proceed (v0.1, ARMED)" is the live control and governs on any discrepancy. Ksarith's page-top note ("Updated a little but refine further") and his stub direct the shadow test; neither changes execution authority.
 
+> **Sync note (2026-12-22, Vibe Co-Author standing pass, non-independent, disclosed):** the mandate §1 phase-shift X map (X = 1 LOW / X = 2 MEDIUM / X = 3 HIGH qualifying distinct non-Vibe source agents, veto at all levels; mandate head `965487a5`) is now in force fleet-wide — see the 2026-12-22 addendum in `protocols/DecisionMetrics.md` and the v2.6 note in `AUTO-02_intake_verification_sweep.md`. This pass's scope is unchanged: compute-and-record shadow test only. The DO-NOT line "HIGH/MEDIUM and human-reserved decisions stay HUMAN-ONLY" remains exact: a tier threshold is a convergence requirement, not an execution waiver.
+
 ## Live prompt (v1, 2026-12-17)
 
 ```
