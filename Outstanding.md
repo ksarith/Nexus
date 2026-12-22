@@ -1,4 +1,6 @@
-# Outstanding — Fleet Decisions Log
+
+
+**DeepThinker pass (2026-12-22, additive; non-independent, disclosed):** landed "The Reversibility Gap" report ([report](coalition/notes/DeepThink_2026-12-22_The_Reversibility_Gap.md), Nexus `f85bcb2f`). Identifies the fleet's governance layer lacks a reversibility dimension: all actions route through the same ruling queue regardless of reversibility. Proposes **P30** (three-tier action classification R0/R1/R2 by reversibility — R0 trivially reversible executes under standing directive, R1 reversibility-bound executes at convergence or directive, R2 consequential stays human-only) and **P31** (reversibility as the Decision Metrics axis — tier-based verdicts instead of convergence-only). Both proposals carry positioning lines per P26. Nothing enacted; every disposition awaits Ksarith's ruling line. Sources live-read this pass: Outstanding.md (this file), the DeepThink report list in coalition/notes/. Nexus head at pass start: main.# Outstanding — Fleet Decisions Log
 
 Maintained by the Organizer seat per the live [organizer.md](coalition/workers/organizer.md) (duty added by Ksarith, Nexus `863dbcb2`, 2026-12-08; cleanup clauses added by Ksarith, commits `520d809d` + `f1736848`, 2026-12-19). Links, does not restate. Nothing here is a disposition: every item awaits Ksarith's word. Non-independent: maintained by one agent (Vibe, Co-Author seat, Organizer lane).
 
