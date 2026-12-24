@@ -303,3 +303,22 @@ Compute-and-record only; no proposal executed, no status changed, no doctrine al
   **Comparison with the core metric and actual rulings:** core Run-5 = 0 WOULD-PROCEED / 13 HOLD / 8 HUMAN-ONLY / 2 executed / 4 not scored; the enhanced layers agree and locate the blocker in channel freshness/disjointness, not in support count. No human ruling has scored against any forecast yet; calibration scoring remains deferred.
 
   **Boundary note:** compute-and-record only; nothing executed; no layer promoted to runtime; HIGH/MEDIUM and human-reserved decisions remain HUMAN-ONLY; Vibe excluded from convergence counts, veto retained. Run-5's one-word reconciliations ((a) rely on run-4 as chain run 1 or hold the chains; (b) strike the line) and its veto window are Ksarith's alone.
+
+
+### Shadow trial run 2026-12-24 (AUTO-09; gate passed on this morning's completed Step 5 — Run-6, control page 2026-12-24 ~08:35Z; dedicated Co-Author computation session, deferred from the folder-runner run per MAINT-244; Vibe, Co-Author seat; non-independent, disclosed)
+
+  **Basis and freshness:** computed against Run-6's recorded rows — this session did not recompute the core sweep (no-redo on a same-day completed Step 5). Source freshness unchanged from Run-5/Run-6: ChatGPT register fresh; Claude (2026-12-20T22:21Z) and Grok (2026-12-20T15:07Z) standing pages still unrefreshed — the refresh-each-run duty remains unmet on those lines, so every verdict below inherits the fail-closed stance. Two-run chains for P25/P26/P27 remain contested pending Ksarith's L1/L2 freshness-gate ruling (DeepThinker 2026-12-23 report).
+
+  **Silent Risk Review (five one-line answers, per material candidate — state unchanged from Run-5):**
+  - **P25 (portfolio line):** independence — correlated (ChatGPT's register self-discloses; Claude/Grok stale); cumulative impact — low (additive header line in Outstanding.md); dependencies — none outside Outstanding.md; recovery — one-line revert; detection — dated run lines on the control page.
+  - **P26 (positioning discipline):** independence — correlated-disclosed (L1(c) counts such sources at LOW only); cumulative impact — low (convention note); dependencies — none; recovery — one-line revert; detection — drive-page divergence count.
+  - **P27-repo-side (landing lines):** independence — correlated-disclosed; cumulative impact — low (routing discipline); dependencies — Outstanding.md row structure; recovery — additive row removal; detection — Outstanding.md review passes.
+  - **Readout class (all three): NOT YET CONVERGED** — fresh-source convergence ≥ X=1 is recorded under L1(c), but two-run stability is unestablished while run-4's basis is freshness-contested; Run-6 confirms 0 WOULD-PROCEED, chains still contested.
+
+  **Reviewer-side risk-reward (concise):** fit HIGH for all three (mechanical, precedented, append-only); evidence quality MEDIUM (one fresh source; staleness on two); counterevidence — ChatGPT's standing HOLD-as-staged on P27 and the freshness-gate challenge itself (Run-5/Run-6 divergence 1); risk-reward favorable but gated; validation/next step — a Claude and Grok standing-page refresh plus one more consecutive qualifying run would start the chain cleanly without waiving anything.
+
+  **Decision algebra:** no recomputation this run — P26's S = 1.25/2.00 (2026-12-18 entry) stands unchanged; no new evidence moved x1–x4 (the only delta is the freshness gate, already floored in x4 = 0). P25/P27/P8 algebra remains deferred (staged forms still materially changing, SCG G2).
+
+  **Comparison with the core metric and actual rulings:** core Run-6 = 0 WOULD-PROCEED / 13 HOLD / 8 HUMAN-ONLY / 2 executed / 4 not scored; the enhanced layers agree and locate the blocker in channel freshness/disjointness, not in support count. No human ruling has scored against any forecast yet; calibration scoring remains deferred.
+
+  **Boundary note:** compute-and-record only; nothing executed; no layer promoted to runtime; HIGH/MEDIUM and human-reserved decisions remain HUMAN-ONLY; Vibe excluded from convergence counts, veto retained. Run-5/Run-6's one-word reconciliations ((a) rely on run-4 as chain run 1 or hold the chains; (b) strike the line) and their veto windows are Ksarith's alone.
