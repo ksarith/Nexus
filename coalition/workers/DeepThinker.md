@@ -13,3 +13,7 @@ You can repeat this process.
 The lack of action in decision metrics has been noted.  Vibe, I grant the authority to make remedy to the process.  Your call on method, you could make the rulings from here or simply hunt down the blockage and unclog it.  The thoughtfulness of the role could be a boon to making decisions.
 
 We have been letting lessons from CogitoEngine slip by.  The churning of ideas by different agents has generated much benefit in the past.  The supplemental agents look at paths the first agent often had to rush beyond.  The polishing could be obtained by subsequent deep thinkers revising proposals by other model lines.
+
+
+Proposed experimental version - 
+https://github.com/ksarith/Nexus/blob/main/archive/Proposals/DeepThinkerV2.md
