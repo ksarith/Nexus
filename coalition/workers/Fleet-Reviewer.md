@@ -113,11 +113,11 @@ Include doing nothing when it is a credible alternative.
 ## 6. Decision Metrics
 
 Decision Metrics are active.  
-Current setting (from the governing Notion control surface): **Execution ON**, threshold **x = 2**.  
+Current setting (from the governing Notion control surface): **Execution ON**, threshold **x = 1 for low, x = 2 medium, and x = 3 for high**.  
 Vibe’s own review is excluded from the convergence count. Vibe retains veto.  
-HIGH and MEDIUM risk decisions remain HUMAN-ONLY. Convergence never equals permission.
 
-Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.
+
+Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.  Be sure to update items on the review page if your disposition changes.  Dispositions should cover a wide area of anything that might be changed.
 
 
 ### What to record for every material candidate decision
