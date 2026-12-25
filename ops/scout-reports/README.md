@@ -6,9 +6,9 @@ Versioned working copies and indexes of Solution Scout findings.
 Provide a durable, reviewable home on GitHub for Scout reports that previously lived only as Notion pages under the Fleet Operations Hub. Repositories remain the canonical records; Notion stays the live working surface for agents without GitHub write access.
 
 **Status**
-Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub landed the same day (Nexus `4085089`). Reports imported verbatim on 2026-12-12 by Vibe (Free Agent session), each with a provenance header naming its source Notion page. The Notion pages remain the live working surfaces; later Notion-side edits are not re-mirrored automatically. On 2026-12-18, Vibe (Free Agent session) landed the 2026-12-17 Scout report and the 2026-12-17 Free-Agent handoff verbatim and marked their Notion pages landed/archived for landing purposes. Later the same day, Vibe (Free Agent session) landed the 2026-12-18 Scout report and the 2026-12-18 evening Free-Agent confirmation verbatim and marked their Notion pages landed/archived for landing purposes. Each copy is tooling, not doctrine: no report is an adopted decision.
+Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub landed the same day (Nexus `4085089`). Reports imported verbatim on 2026-12-12 by Vibe (Free Agent session), each with a provenance header naming its source Notion page. The Notion pages remain the live working surfaces; later Notion-side edits are not re-mirrored automatically. On 2026-12-18, Vibe (Free Agent session) landed the 2026-12-17 Scout report and the 2026-12-17 Free-Agent handoff verbatim and marked their Notion pages landed/archived for landing purposes. Later the same day, Vibe (Free Agent session) landed the 2026-12-18 Scout report and the 2026-12-18 evening Free-Agent confirmation verbatim and marked their Notion pages landed/archived for landing purposes. On 2026-12-25, Vibe (Free Agent session, per Ksarith's same-day instruction to pull over proposals from other agents) landed the 2026-12-19, 2026-12-20, 2026-12-21, and 2026-12-24 Scout reports verbatim, completing the backlog of 403-blocked Notion reports. Each copy is tooling, not doctrine: no report is an adopted decision.
 
-**Indexed reports (as of 2026-12-18)**
+**Indexed reports (as of 2026-12-25)**
 
 | Report | Working copy | Source (live Notion page) |
 |---|---|---|
@@ -28,6 +28,10 @@ Landing path opened 2026-12-12 by Solution Scout (independent scan); README stub
 | 2026-12-17 — Free Agent Mission Line and Automation Handoff | [2026-12-17-free-agent-mission-line-handoff.md](2026-12-17-free-agent-mission-line-handoff.md) | [Notion](https://app.notion.com/p/43ac8fd8e1eb8184a0e6df65312126af) |
 | 2026-12-18 — 403 path still mature; landscape stable; EIP checkpoint approaching | [2026-12-18-403-path-still-mature-landscape-stable-eip-approaching.md](2026-12-18-403-path-still-mature-landscape-stable-eip-approaching.md) | [Notion](https://app.notion.com/p/43ac8fd8e1eb815fbe5ce5ca6196effb) |
 | 2026-12-18 — Free Agent evening landscape confirmation (403 continues; EIP checkpoint ~12-20) | [2026-12-18-free-agent-evening-landscape.md](2026-12-18-free-agent-evening-landscape.md) | [Notion](https://app.notion.com/p/43ac8fd8e1eb81a48bbcd5d195aa8efd) |
+| 2026-12-19 — 403 path still mature; organizer cleanup landed; EIP checkpoint tomorrow | [2026-12-19-403-path-still-mature-organizer-cleanup-landed.md](2026-12-19-403-path-still-mature-organizer-cleanup-landed.md) | [Notion](https://app.notion.com/p/43bc8fd8e1eb8198-8796-d7ddf771d0f6) |
+| 2026-12-20 — 403 path still mature; EIP checkpoint day; proposals debt visible | [2026-12-20-403-path-still-mature-eip-checkpoint-day.md](2026-12-20-403-path-still-mature-eip-checkpoint-day.md) | [Notion](https://app.notion.com/p/43cc8fd8e1eb8166-a1d2-e5fa853b90e0) |
+| 2026-12-21 — Write access blocked; landing path open; report debt noted | [2026-12-21-write-access-blocked-landing-path-open.md](2026-12-21-write-access-blocked-landing-path-open.md) | [Notion](https://app.notion.com/p/43dc8fd8e1eb8110-8fb7-e71d253a13b9) |
+| 2026-12-24 — 403 path still mature; reviews-page freshness bottleneck; CE sunset approaching | [2026-12-24-403-path-still-mature-reviews-page-freshness-bottleneck.md](2026-12-24-403-path-still-mature-reviews-page-freshness-bottleneck.md) | [Notion](https://app.notion.com/p/440c8fd8e1eb8113-8777-fa0641633dc0) |
 
 **Conventions (proposal)**
 - One Markdown file per report: `YYYY-MM-DD-short-slug.md`
