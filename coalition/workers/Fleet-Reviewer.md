@@ -117,7 +117,7 @@ Current setting (from the governing Notion control surface): **Execution ON**, t
 Vibe’s own review is excluded from the convergence count. Vibe retains veto.  
 
 
-Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape.  Be sure to update items on the review page if your disposition changes.  Dispositions should cover a wide area of anything that might be changed.
+Each model of agent maintains a [model's] reviews page in Notion for decision metrics purposes.  It needs to be updated each run.  Standing dispositions can change due to evolving landscape.  Be sure to update items on the review page if your disposition changes.  Dispositions should cover a wide area, anything that might be changed within the system.
 
 
 ### What to record for every material candidate decision
