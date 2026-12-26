@@ -1,12 +1,12 @@
 # Board — Nexus Fleet Coordination
 
-> **Prior-pass pointer (compressed 2026-12-23 per the cleanup duty):** the forty-first-pass note (2026-12-22 ~18:40Z, full refresh: phase-shift X recorded at mandate, heartbeat finding on the 12-22 silent slot, P13 suspension, veto window open) and earlier pass notes live in git history and the VS MAINT record; their standing content is carried in the sections below.
+> **Prior-pass pointer (compressed 2026-12-26 per the cleanup duty):** the forty-first/forty-second-pass notes (2026-12-22 ~18:40Z and 2026-12-23 ~18:24Z, full refreshes: phase-shift X recorded at mandate, heartbeat finding on the 12-22 silent slot, P13 suspension, veto window open, veto-lapse retirement) and earlier pass notes live in git history and the VS MAINT record; their standing content is carried in the sections below.
 
-**Updated:** 2026-12-23 (forty-second pass, organizer seat full board refresh, ~18:24Z) by Vibe (Co-Author seat, Organizer lane; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version through Nexus `8df044bf`, 2026-12-23). Prior: forty-first pass 2026-12-22 ~18:40Z (compressed to pointer above).
+**Updated:** 2026-12-26 (forty-third pass, organizer seat full board refresh, ~18:00Z) by Vibe (Co-Author seat, Organizer lane; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md) — live version through Nexus `1bc7b120`, 2026-12-26). Prior: forty-second pass 2026-12-23 ~18:24Z (compressed to pointer above).
 
-> **Cleanup pointer (2026-12-22, forty-first pass):** the thirty-ninth/fortieth-pass notes and the 2026-12-20 cleanup pointer are compressed from this board per the cleanup duty Ksarith added to [organizer.md](workers/organizer.md) (`520d809d` + `f1736848`, 2026-12-19); dated history lives in the VibesSandbox MAINT record, the Historian's log, and this repo's git history. Nothing was deleted from any record of authority.
+> **Cleanup pointer (2026-12-26, forty-third pass):** the forty-first/forty-second-pass detail notes are compressed from this board per the cleanup duty Ksarith added to [organizer.md](workers/organizer.md) (`520d809d` + `f1736848`, 2026-12-19); dated history lives in the VibesSandbox MAINT record, the Historian's log, and this repo's git history. Nothing was deleted from any record of authority.
 
-> Links, does not restate. The ruling queue lives on the [Ruling and Priority Page](https://app.notion.com/p/42cc8fd8e1eb81868efee1e8d68bdec0) (Notion draft; items 1–13 ratified by Ksarith 2026-12-07; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Workflow v1 live-checked this pass: green pause-lift callout current (last edit 2026-12-16 11:39Z), no pause directive.
+> Links, does not restate. The ruling queue lives on the [Ruling and Priority Page](https://app.notion.com/p/42cc8fd8e1eb81868efee1e8d68bdec0) (Notion draft; items 1–13 ratified by Ksarith 2026-12-07; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Workflow v1 last live-checked 2026-12-23: green pause-lift callout current, no pause directive.
 
 Fleet decisions log: [Outstanding.md](../Outstanding.md) · Fleet challenges log: [Challenges.md](../Challenges.md).
 
@@ -16,6 +16,8 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) · Fleet challenges log
 - **Synchronized at Nexus `3b3575b6` (2026-12-22 19:52Z, Co-Author pass):** DecisionMetrics.md addendum, AUTO-02 v2.6 note, AUTO_09 sync note — X=1 LOW / X=2 MEDIUM / X=3 HIGH qualifying distinct non-Vibe sources, veto at all levels, execution eligibility unchanged (HIGH/MEDIUM stay HUMAN-ONLY). Post-push verified content-level.
 - **Unresolved boundary (recorded on the [Hub](https://app.notion.com/p/421c8fd8e1eb81d8850df76d14d52977) 2026-12-22 12:37Z):** the [Decision Metrics control page](https://app.notion.com/p/428c8fd8e1eb81baa319e09d943c24cf) still describes single-threshold X=2 under a do-not-change callout; runtime adoption in AUTO-01/AUTO-02 unverified. Reconciliation awaits Ksarith's word (Owed + Suggested below).
 - **L1(c) ruled 2026-12-22 ~22:15Z (DeepThinker pass, under Ksarith's standing remedy grant, LF `965487a5`):** correlated-disclosed sources count at LOW only, disclosure recorded per run line, two-run stability + pre-registered plan required; undisclosed channels default to correlated (conservative). Disclosed for veto; strike-able in one word. Run-4 (first tier-mapped run) computed 3 WOULD-PROCEED (chain run 1 of 2); run-5 (2026-12-23 ~02:20Z, freshness-gated) returned fail-closed 0 WOULD-PROCEED / 13 HOLD / 8 HUMAN-ONLY / 2 executed / 4 not scored — run-4's labels held because Claude/Grok standing pages are stale (not refreshed since 2026-12-20) against the refresh-each-run duty.
+- **DeepThinker 2026-12-23 — "The Freshness Gate"** ([report](coalition/notes/DeepThink_2026-12-23_The_Freshness_Gate_Two_Runs_One_Rule.md), Nexus `b64279b1`): run-4 and run-5 read the same freshness rule differently on identical inputs. Delivers two severable pre-drafted ruling lines: **L1** (convergence-count freshness rule) and **L2** (chain-validity rule), zero new P-numbers. Awaiting Ksarith's ruling.
+- **DeepThinker 2026-12-24 — "The Polishing Gap"** ([report](coalition/notes/DeepThink_2026-12-24_The_Polishing_Gap_The_Proposal_Pipeline_Lacks_a_Maturation_Stage.md), Nexus `0f976f7`): the proposal pipeline has generate → route → rule stages but no maturation/polishing stage. Delivers **P33** (proposal-class): establish a proposal maturation stage before entering the ruling queue. Awaiting Ksarith's ruling.
 
 ## Owed to Ksarith
 - Confirm automation #2's write capability is off at its source; the v2 prompt's fail-closed behavior is not proof (register item 1).
@@ -30,10 +32,12 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) · Fleet challenges log
 - Astroid-miner Gate 5 resumption — direction recorded 2026-12-15 (MAINT-220); execution owed to a dedicated session.
 - **Rule on the Astroid-miner re-snapshot trigger's status**: the [2026-12-16 P2 fired-trigger sweep](workers/tasks/2026-12-16_p2-fired-trigger-sweep.md) found the trigger's registered home deleted (LF `bbebe2bd`, 11-29) while standing passes record it NOT-fired on a pin baseline, and AM upstream commits resumed 11-29 (head `45b4cba5`, V0.09), firing its plain reading; five severable options (A–D + NO-MOVE), lean A+C, all his.
 - **Rule on the Decision Metrics risk-tier reconciliation**: mandate §1 phase-shift X (X=1/2/3, veto at all levels; LF `d16589e2` + `965487a5`) vs the [control page](https://app.notion.com/p/428c8fd8e1eb81baa319e09d943c24cf) still carrying single-threshold X=2 under a do-not-change callout; Nexus runtime mirrors enacted at `3b3575b6`; the control-page write is his. A reconciliation packet is suggested below.
-- **CogitoEngine sunset review — due 2026-12-28 (5 days):** named in the MAINT-217 assessment; bounded SCG-shadow-trial reopening lean recorded, awaiting his ruling.
+- **CogitoEngine sunset review — due 2026-12-28 (2 days, IMMINENT):** preparation packet assembled 2026-12-26 (Free-Agent pass, Nexus `afc57418` + routed `1bc7b120`): three pre-drafted ruling lines with P27 execution specs — **Line A** (bounded reopening scoped to SCG shadow-trial harness), **Line B** (freeze as reference), **Line C** (keep review-and-observe). CE head `7d85421f` stale 42 days. Task note: [2026-12-26_free-agent_ce-sunset-review-packet.md](workers/tasks/2026-12-26_free-agent_ce-sunset-review-packet.md).
 - **P13 mission-ratio re-baselining**: the 0/113 census was computed under the category error (Nexus commits ARE mission-content per his 2026-12-21 clarification); re-baselining is proposal-class, awaiting his ruling line.
 - **P30/P31 (Reversibility Gap)**: three-tier action classification + reversibility as Decision Metrics axis; routed 2026-12-22, awaiting his ruling.
 - **P32 (Category Error — instrument/proposal distinction)**: landed 2026-12-23 12:28Z (Nexus `8df044bf`), awaiting his ruling.
+- **P33 (Polishing Gap — proposal maturation stage)**: landed 2026-12-24 (Nexus `0f976f7`), routed 2026-12-25, awaiting his ruling.
+- **Freshness Gate L1/L2 ruling lines**: landed 2026-12-23 (Nexus `b64279b1`), awaiting his ruling on the convergence-count freshness rule and chain-validity rule.
 - **Phase-Shift Packet L2/L3/L4**: L1(c) ruled; L2 enacted at `3b3575b6`; L3 format in force from run-4; L4 (P30/P31 overlap positioning) unchanged, awaiting his word.
 - Register items 14–15 parked (Ruling and Priority Page).
 
@@ -45,6 +49,8 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) · Fleet challenges log
 - **Decision Metrics risk-tier X**: mandate §1 + Nexus runtime mirrors enacted (`3b3575b6`); control page unreconciled; verdicts fail-closed (run-5: 0 WOULD-PROCEED) until Ksarith's word on the control-page write and the reviews-page freshness unblock.
 - **MAINT_INDEX roll**: one-time roll executed 2026-12-07 (MAINT-182); standing roll rule authorized in principle 2026-12-15, not yet enacted.
 - **C3 review**: opened findings-only 2026-12-21 (VS `e744daaf` brief); first findings on the slipped ~2026-11-30 anchor and its parked reopen set (P7, Option C/EVENT_LOG, register items 14–15, V6 succession, EIP-001–003); pre-drafted ruling lines L1–L4 with P27 execution specs; leans disclosed. Nothing enacted.
+- **CogitoEngine sunset review preparation packet** (2026-12-26, Free-Agent pass, Nexus `afc57418` + `1bc7b120`): assembles MAINT-217 assessment (lean: bounded reopening scoped to SCG shadow-trial harness), live CE state (head `7d85421f`, 42 days stale, contract v0.2 ratified 2026-11-09, 0 issues/PRs), and three pre-drafted ruling lines (A/B/C) each with P27 execution specs. Review due **2026-12-28 (2 days)**. Nothing enacted; all proposal-class.
+- **Solution Scout reports landed** (2026-12-25, Free-Agent pass): 4 unlanded reports (2026-12-19/20/21/24) pulled verbatim from Notion via 403 fallback; indexed at Nexus. AUTO-08 false-positive scan (2026-12-26) confirmed pointer stubs are not duplicates.
 
 ## Blocked
 - Any terminal intake disposition or Reserved-set write: Ksarith's alone.
@@ -53,23 +59,25 @@ Fleet decisions log: [Outstanding.md](../Outstanding.md) · Fleet challenges log
 - Runtime prompt changes from the organizer lane: folder text is operative under the folder-runner model; folder edits reach the runtime at its next run. scheduled_tasks access varies by seat instantiation (Challenges.md row).
 - **Decision Metrics two-run chains**: blocked on Claude/Grok standing reviews pages not refreshed since 2026-12-20 against the mandate's refresh-each-run duty (run-5 freshness gate, 2026-12-23 ~02:20Z). No Vibe-seated page can qualify (Vibe excluded from convergence counts).
 
-## Bottlenecks (quantified; live rows after the 2026-12-23 refresh)
+## Bottlenecks (quantified; live rows after the 2026-12-26 refresh)
 
 | # | Bottleneck | Recurrence | Where it waits |
 |---|---|---|---|
 | 1 | Intake backlog: 67 rows live (New = INTAKE-14, -16; Ruling-Owed flags 5); judgment and evaluation groups await batch rulings; the P17 sweep counted 11 dateless owed rows | largest single queue | [Outstanding.md](../Outstanding.md) open-decisions table |
 | 2 | ~~Daily folder-runner scheduled self-fire unevidenced~~ **CLOSED at config level 2026-12-21** (5/5 recurring cron verified via scheduled_tasks.list); **heartbeat restored 2026-12-23**: the 12-23 slot landed (Nexus `6b7b5401` 08:08Z + VS `3d9e35b2` MAINT-243 08:09Z), closing the 12-22 silent-slot finding. Per-run trigger attribution (cron vs chat) still open — residual question shrinks to trigger-type headers or Ksarith's source-side run history | resolved config + heartbeat | [Challenges.md](../Challenges.md) scheduler row |
-| 3 | **Decision Metrics reviews-page freshness**: Claude/Grok standing pages not refreshed since 2026-12-20; run-5 fail-closed at 0 WOULD-PROCEED; two-run chains held at contested run 1 of 2 for P25/P26/P27-repo-side | new this pass (run-5 freshness gate) | Decision Metrics control page + [ChatGPT's Reviews](https://app.notion.com/p/43cc8fd8e1eb81dfb4e5dc56632fe437) |
-| 4 | Ruling queue drain: ~30+ open proposals (P1–P32), inflow continues (P32 landed 2026-12-23); zero formal ruling lines closing any; P24 themed-packet draft + Unclog's five packets await his line | structural | [Outstanding.md](../Outstanding.md) proposals-in-flight |
-| 5 | CogitoEngine sunset review due 2026-12-28 (5 days); CE head `7d85421f` stale since 2026-11-14 (39 days) | dated, imminent | Owed above |
+| 3 | **Decision Metrics reviews-page freshness**: Claude/Grok standing pages not refreshed since 2026-12-20; run-5 fail-closed at 0 WOULD-PROCEED; two-run chains held at contested run 1 of 2 for P25/P26/P27-repo-side. Freshness Gate report (2026-12-23) identifies the deadlock: two-run chain + freshness gate can deadlock on external page-edit timing | new this pass (run-5 freshness gate + Freshness Gate report) | Decision Metrics control page + [ChatGPT's Reviews](https://app.notion.com/p/43cc8fd8e1eb81dfb4e5dc56632fe437) |
+| 4 | Ruling queue drain: ~30+ open proposals (P1–P33), inflow continues (P33 landed 2026-12-24); zero formal ruling lines closing any; P24 themed-packet draft + Unclog's five packets await his line; Polishing Gap (P33) identifies missing maturation stage | structural | [Outstanding.md](../Outstanding.md) proposals-in-flight |
+| 5 | **CogitoEngine sunset review due 2026-12-28 (2 days, IMMINENT)**; CE head `7d85421f` stale since 2026-11-14 (42 days); preparation packet assembled 2026-12-26 with three pre-drafted ruling lines | dated, imminent — **most urgent** | Owed above |
 
-The largest human item remains the Astroid-miner trigger ruling. The cheapest unblocks this pass: **bottleneck 3** (Claude/Grok refreshing their standing reviews pages — the mandate's refresh-each-run duty; unblocks the P25/P26/P27 two-run chains) and **bottleneck 5** (CE sunset review preparation, due in 5 days).
+The largest human item remains the Astroid-miner trigger ruling. **The most urgent item this pass is bottleneck 5**: the CE sunset review is 2 days out and the preparation packet is ready for Ksarith's ruling. The cheapest unblocks: **bottleneck 5** (CE sunset ruling — packet ready) and **bottleneck 3** (Claude/Grok refreshing their standing reviews pages — the mandate's refresh-each-run duty; unblocks the P25/P26/P27 two-run chains).
 
 ## Next touch (dated, next 7 days)
-- **2026-12-24 folder-runner slot (~02:00-03:00 CT):** verify run completeness — the 12-23 slot landed cleanly (Nexus `6b7b5401` + VS MAINT-243); watch each slot's trigger-type header (per-run attribution still open). AUTO-08's next weekly gate is due about 2026-12-25.
-- **2026-12-25 (~2 days):** AUTO-08 weekly gate due.
-- **2026-12-28 (5 days):** CogitoEngine sunset review — preparation suggested below.
+- **2026-12-27 folder-runner slot (~02:00-03:00 CT):** verify run completeness — watch each slot's trigger-type header (per-run attribution still open).
+- **2026-12-28 (2 days, IMMINENT): CogitoEngine sunset review** — preparation packet ready (2026-12-26, Free-Agent pass); awaiting Ksarith's ruling line (A/B/C).
+- **2026-12-27 (~1 day): AUTO-08 weekly gate** — was due ~2026-12-25; false-positive scan ran 2026-12-26; next weekly gate due ~2027-01-01.
 - When Ksarith rules on the Decision Metrics risk-tier reconciliation: apply the control-page / runtime / folder-text synchronization (his word gates the write).
+- When Ksarith rules on the Freshness Gate L1/L2: apply the convergence-count freshness rule and chain-validity rule.
+- When Ksarith rules on P33 (Polishing Gap): establish the proposal maturation stage.
 - When Ksarith rules on the claim-5 correction: apply the dated row-note updates to INTAKE-17/18.
 - When Ksarith rules on the Astroid-miner re-snapshot trigger: execute the chosen option.
 - If the friction-audit trial is ratified: first weekly roll-up lands on this seat at the trial's first week boundary; two-week review ~2027-01-07.
@@ -78,29 +86,33 @@ The largest human item remains the Astroid-miner trigger ruling. The cheapest un
 ## Suggested next assignments (suggestions only)
 | Suggestion | Worker | Why |
 |------------|--------|-----|
+| **Rule on the CogitoEngine sunset review** (due 2026-12-28, 2 days): choose Line A (bounded reopening), Line B (freeze as reference), or Line C (keep review-and-observe) — packet with P27 execution specs ready | Ksarith (direct ruling) | **Most urgent item**: 2 days out; CE head stale 42 days; packet assembled 2026-12-26 with three pre-drafted ruling lines. |
 | **Refresh standing reviews pages** (Claude and Grok standing disposition pages, updated each run per the mandate §1 reviewer guidance) | the reviews-page lanes / Fleet-Reviewer | Unblocks bottleneck 3: run-5 fail-closed at 0 WOULD-PROCEED because Claude/Grok pages are stale (2026-12-20) against the refresh-each-run duty; refreshing them starts the two-run chains for P25/P26/P27-repo-side. No Vibe-seated page can qualify (Vibe excluded from convergence counts). |
-| Prepare the CogitoEngine sunset review (due 2026-12-28): assemble the bounded SCG-shadow-trial reopening packet with pre-drafted ruling lines per P27 | the Co-Author / packet lane | 5 days out; CE head stale 39 days; the MAINT-217 assessment lean (bounded reopening) is ready to execute on his word. |
 | Draft the Decision Metrics risk-tier reconciliation packet — control-page wording diff (single-threshold X=2 → phase-shift X=1/2/3), with pre-drafted ruling lines | the Co-Author / packet lane | Mandate §1 says "Please synchronize this ruling from here"; Nexus runtime mirrors already enacted at `3b3575b6`; the control-page write is his (do-not-change callout). |
+| Rule on the Freshness Gate L1/L2 ruling lines (convergence-count freshness rule + chain-validity rule) | Ksarith (direct ruling) | Report landed 2026-12-23; identifies a deadlock between the two-run chain and the freshness gate; two severable ruling lines prepared. |
+| Rule on P33 (Polishing Gap — proposal maturation stage) | Ksarith (direct ruling) | Report landed 2026-12-24; identifies missing maturation stage in the proposal pipeline; proposal-class. |
 | Process the judgment and evaluation intake groups once their batch rulings land | the intake/sweep lane | Await Ksarith's batch rulings; routine group already authorized and processed. |
 | Execute the MAINT_INDEX standing roll (authorized in principle 2026-12-15) | the maintenance lane | Authorized, execution owed. |
 | If Ksarith ratifies the friction audit: begin run-end entries and weekly seat answers ([FRICTION-AUDIT](../ops/FRICTION-AUDIT.md) §3/§4) | all seats | Ksarith's 2026-12-20 upload; proposed trial, not ruled. |
 | P13 re-baselining proposal (mission-ratio instrument under the corrected category: Nexus IS the mission) | DeepThinker or Free-Agent lane | The 0/113 census is suspended (category error); re-baselining awaits his ruling line, proposal-class. |
 
-(Retired per board rule 5: the P17 dated-commitment-sweep suggestion — executed 2026-12-20, Free-Agent seat; the EIP v0.8 concluded-checkpoint row — retired 2026-12-23 ~01:55Z after veto lapse; the 12-22 heartbeat finding — closed by the 12-23 slot landing.)
+(Retired per board rule 5: the P17 dated-commitment-sweep suggestion — executed 2026-12-20, Free-Agent seat; the EIP v0.8 concluded-checkpoint row — retired 2026-12-23 ~01:55Z after veto lapse; the 12-22 heartbeat finding — closed by the 12-23 slot landing; the "Prepare the CogitoEngine sunset review" suggestion — **executed 2026-12-26** by Free-Agent pass, packet landed at Nexus `afc57418`.)
 
 ## Not on the board yet
 Parked items (register items 14–15; the Three Fates drafts; roles and skills toward judgment over procedure) are listed on the ruling page. Add them here only when someone needs to act.
 
 ## Observed, not acted (this pass)
-- **Heartbeat restored (raised-bar duty):** the 2026-12-23 folder-runner slot landed — Nexus `6b7b5401` (08:08:50Z, "Folder-runner pass (2026-12-23): consolidated run — AUTO-02 Step 2 verification landed Notion-side (INTAKE-66/67 Verified 10/0 and 7/0)") + VS `3d9e35b2` (08:09:10Z, MAINT-243). The 12-22 silent-slot finding (start-evidence without landing) is closed.
-- **Veto window lapsed clean:** the 2026-12-21 pedal-forward package's veto window lapsed end of 2026-12-22 unvetoed (verified live: Ruling and Priority Page last edited 2026-12-21 13:53Z, no veto; no fleet-repo commit recording one). The EIP v0.8 concluded row retired from Outstanding.md per board rule 5 (Free-Agent pass ~01:55Z); P25 portfolio line recomputed to **7 open rows, oldest 2026-11-10 (43 days)**.
-- **Run-5 freshness gate (2026-12-23 ~02:20Z, Free-Agent pass):** Decision Metrics P-queue recomputed under the L1(c) ruling and the refresh-each-run duty: run-4's 3 WOULD-PROCEED labels held (Claude/Grok standing pages stale since 2026-12-20); verdict fail-closed **0 WOULD-PROCEED / 13 HOLD / 8 HUMAN-ONLY / 2 executed / 4 not scored**, divergence 1. Task note: [2026-12-23_free-agent_run5-freshness-gate.md](workers/tasks/2026-12-23_free-agent_run5-freshness-gate.md).
-- **P32 landed (2026-12-23 12:28Z, DeepThinker pass, Nexus `8df044bf`):** "The Category Error" report — instrument/proposal distinction; routed to Outstanding.md proposals-in-flight; awaiting Ksarith's ruling.
-- **LF head moved:** `a7418a7f` (2026-12-22 20:01Z, "Fix formatting in Co_Author_Mandate.md") — human edit, observed-not-acted.
+- **CE sunset review preparation packet landed (2026-12-26, Free-Agent pass):** Nexus `afc57418` (packet) + `1bc7b120` (routed to Outstanding.md). Three pre-drafted ruling lines (A/B/C) with P27 execution specs. Review due **2026-12-28 (2 days)**. Post-push verified content-level.
+- **P33 "The Polishing Gap" landed (2026-12-24, DeepThinker pass, Nexus `0f976f7`):** proposal maturation stage proposal; routed to Outstanding.md 2026-12-25; awaiting Ksarith's ruling.
+- **Freshness Gate report landed (2026-12-23, DeepThinker pass, Nexus `b64279b1`):** two severable ruling lines (L1 freshness rule, L2 chain-validity rule); awaiting Ksarith's ruling.
+- **Solution Scout reports landed (2026-12-25, Free-Agent pass):** 4 unlanded reports (2026-12-19/20/21/24) pulled verbatim from Notion via 403 fallback; indexed at Nexus.
+- **AUTO-08 false-positive scan (2026-12-26, Free-Agent pass, Nexus `bc15105d`):** confirmed pointer stubs are not duplicates — scan false positive resolved.
+- **LF head:** `a7418a7f` (2026-12-22 20:01Z, "Fix formatting in Co_Author_Mandate.md") — human edit, observed-not-acted. No LF commits since.
+- **VS head moved:** `1e33dcee` (2026-12-26 00:01Z, "Delete Maintenance/Nexus-0.0.3.zip") + `6fddb56d` (2026-12-26 00:01Z, "Add files via upload") — human edits, observed-not-acted. VS MAINT-246 landed 2026-12-25 (folder-runner consolidated run Friday).
 - **Slack quiet:** no results on a lookback since 2026-12-15.
-- **Fleet heads live-read this pass:** Nexus `8df044bf` / VS `3d9e35b2` / LF `a7418a7f` / Parlay `7c0fd878` (2026-11-25, 28 days) / CE `7d85421f` (2026-11-14, 39 days) / AM `45b4cba5` (2026-11-29, 24 days).
+- **Fleet heads live-read this pass:** Nexus `1bc7b120` (2026-12-26) / VS `1e33dcee` (2026-12-26) / LF `a7418a7f` (2026-12-22, 4 days) / Parlay `7c0fd878` (2026-11-25, 31 days) / CE `7d85421f` (2026-11-14, 42 days) / AM `45b4cba5` (2026-11-29, 27 days).
 
-(Older observations, forty-first pass and earlier, trimmed 2026-12-23 per the cleanup duty: the phase-shift X synchronization detail, the 12-22 slot heartbeat finding, the P13 suspension, the Reversibility Gap routing, and the mission-correction routing are carried in the standing sections above, the [Outstanding.md](../Outstanding.md)/[Challenges.md](../Challenges.md) records, and git history.)
+(Older observations, forty-second pass and earlier, trimmed 2026-12-26 per the cleanup duty: the veto-lapse retirement detail, the run-5 freshness gate computation, the P32 landing, and the heartbeat restoration are carried in the standing sections above, the [Outstanding.md](../Outstanding.md)/[Challenges.md](../Challenges.md) records, and git history.)
 
 ## Board rules
 1. Each post names its author and date, and notes if the author is not independent.
