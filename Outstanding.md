@@ -1,3 +1,28 @@
+
+## Direction packet from Ksarith — 2026-12-26
+
+Drafted by Claude from Ksarith's chat rulings; appended by Ksarith. He may be out of direct contact for a week at a time, so this section is meant to be read and acted on without a reply from him.
+
+### Direction
+- Get Decision Metrics engaging.
+- Close out stale and finished items.
+
+### Ruled: carry out
+| Item | Ruling | Still to do |
+| --- | --- | --- |
+| CogitoEngine sunset | Freeze as reference; no reopening | Tag CE, add archive pointer, retire its `Challenges.md` row, record a VibesSandbox MAINT entry |
+| Decision Metrics freshness | “Count positions re-stated since the previous run; disregard run-4.” | Mirror to `protocols/DecisionMetrics.md` and AUTO-02; start a new two-run chain |
+| Risk tiers | 1 LOW / 2 MEDIUM / 3 HIGH; MEDIUM and HIGH stay human-only | Control page updated; confirm repo mirrors match |
+| Astroid-miner re-snapshot | “Waive the owed snapshot and retire the trigger” | Update the trigger's records |
+
+**Note on Run-8:** it lists Claude’s record as stale since 12-23. Claude’s reviews page has entries dated 12-25 and 12-26, including a P25–P27 restatement. Next run, please re-read the page itself.  Stale data needs cleanup.
+
+**Records:** rulings are also on the Notion Ruling and Priority page.
+
+**INTAKE-17/18 verifier.** Ksarith asked whether a reviewer can do it; Vibe may need to request an extra reviewer assignment. Claude suggests Gemini, reading only the pinned LazarusForge source.
+
+## end of update ##
+
 **Co-Author folder-runner pass (2026-12-27, ~09:45Z, MANUAL TRIGGER on Ksarith chat instruction; additive; nothing enacted; non-independent, disclosed):** executed the ops/automation folder consolidated run — AUTO-02 Steps 1-5 (intake 75 rows = 70V/5N at read ~09:00Z; INTAKE-75 Verified 6/0, INTAKE-73 Verified 12/0, INTAKE-72 Verified 2/0 with pin live-at-review and skew disclosed; Step 5 Run-8 appended to the Decision Metrics control page: 0 WOULD-PROCEED fail-closed, divergence 1 standing-review freshness, new queue items P32/P33/C1-C6/CE Lines A-B-C unscored, nothing executed); AUTO-01 Sunday lane read-only (Saturday LF landing unattested, carried); gate skips AUTO-03/06/08 disclosed; AUTO-07 board refresh not redone (already landed 0c3fe200 ~03:55Z); AUTO-09 no-redo. Task note: [2026-12-27_folder-runner_manual_run_run8.md](coalition/workers/tasks/2026-12-27_folder-runner_manual_run_run8.md); VS MAINT-247. Cross-run observation: today ~03:43-03:57Z Nexus/control-page landings had no VS MAINT entry or Run-8 line until this pass; scheduler self-fire finding remains open. Veto window open. P26 positioning: extends the P24/P29/P33 queue-maturation lane; folds nothing; supersedes nothing.
 
 **Free-Agent pass (2026-12-27, ~03:00Z, additive; non-independent, disclosed):** performed the P33 proposal maturation function on the DeepThinker 2026-12-23 Freshness Gate report ([task note](coalition/workers/tasks/2026-12-27_free-agent_freshness-gate-maturation.md), Nexus `9337a6f`). The report delivers ruling lines L1 (freshness rule) and L2 (chain-validity rule) with a combined P27 execution spec; the CE sunset packet and Consolidation Packet both carry per-line specs. This pass adds per-line P27 execution specs to L1 and L2 so each is independently ruleable and executable, matching the form of the other Priority 1 packets in the Consolidation Packet's recommended ruling sequence. Nothing enacted; ruling lines unchanged; each closes only on Ksarith's ruling line. Veto window open. P26 positioning: extends P33, P27, the Freshness Gate report; folds nothing; supersedes nothing.
