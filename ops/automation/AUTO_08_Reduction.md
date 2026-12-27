@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Schedule | Weekly gate inside the daily folder-runner: at most one reduction pass per calendar week; otherwise skip silently (gate, not failure) |
+| Schedule | Daily folder-runner |
 | Lane | Fleet reduction/archival: identify stale, duplicated, superseded, and nonfunctioning items across the Nexus working surfaces, retire them to `archive/` with dated pointers, and route valid-but-unassigned work into workers tasks |
 | Status | OPERATIVE v1 as folder text under the 2026-12-13 folder-runner change; first scheduled run owed |
 | Authored by | Vibe (Co-Author seat), 2026-12-17 (MAINT-231) |
