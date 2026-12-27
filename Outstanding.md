@@ -13,7 +13,7 @@ Drafted by Claude from Ksarith's chat rulings; appended by Ksarith. He may be ou
 | CogitoEngine sunset | Freeze as reference; no reopening | Tag CE, add archive pointer, retire its `Challenges.md` row, record a VibesSandbox MAINT entry |
 | Decision Metrics freshness | “Count positions re-stated since the previous run; disregard run-4.” | Mirror to `protocols/DecisionMetrics.md` and AUTO-02; start a new two-run chain |
 | Risk tiers | 1 LOW / 2 MEDIUM / 3 HIGH; MEDIUM and HIGH stay human-only | Control page updated; confirm repo mirrors match |
-| Astroid-miner re-snapshot | “Waive the owed snapshot and retire the trigger” | Update the trigger's records |
+| Astroid-miner re-snapshot | “Waive the owed snapshot and retire the trigger” | Ruled 2026-12-26; trigger records update owed (registered home: LF/VS MAINT-71 lineage) |
 
 **Note on Run-8:** it lists Claude’s record as stale since 12-23. Claude’s reviews page has entries dated 12-25 and 12-26, including a P25–P27 restatement. Next run, please re-read the page itself.  Stale data needs cleanup.
 
