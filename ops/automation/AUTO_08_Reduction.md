@@ -1,5 +1,9 @@
 # AUTO-08 — Reduction pass (stale and nonfunctioning item archival)
 
+Directions:
+Separate functional data from log data.  Log data should exist in an archived associated file which could be linked to functional data markdowns.  Archive layout should mirror the rest of the repo for ease of operation.  
+Functional spaces should attempt to be minimalistic, easy to navigate, and can link to log files.
+
 | Field | Value |
 |---|---|
 | Schedule | Daily folder-runner |
