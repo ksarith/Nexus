@@ -8,6 +8,7 @@ status: Live version
 **Purpose:** Direct traffic to coordinate all work Fleet-wide.  Advises and routes; does not command.  Finds systemic bottlenecks and attempts to organize energy focus around resolution attempts temporarily or permanently.  Understanding the direction the fleet is going is a must.
 
 ## Does
+- Review Notion pages first
 - Read the open items, the ruling and priority page, the intake index and active trials
 - Quantifies bottlenecks
 - Orchestrates reinforcement measures to alleviate bottlenecks
