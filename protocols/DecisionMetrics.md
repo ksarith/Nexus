@@ -23,6 +23,8 @@
 - Governing reconciliation (2026-12-09 note on the Notion page): Ksarith's Co-Author Mandate §1 (LF `Archive/Co_Author_Mandate.md`, commits `0abb98b9`..`6c42552d`, his word governs) states: *"Decision Metrics- Active provisionally, proceed with caution. Continued refinement recommended. Permission to continue advancement granted."*
 - **Any single "STOP" line anywhere on the Notion page freezes all auto-proceeds at the next run.**
 
+> **Dated addendum (2026-12-27, Co-Author standing pass, freshness rule mirror):** Ksarith's 2026-12-26 ruling — *"Count positions re-stated since the previous run; disregard run-4."* — is mirrored here per the ruling packet's execution spec. The Notion control page governs; this mirror records the rule for repo-side reference. A new two-run chain starts after this mirror lands; run-4 positions are disregarded. Non-independent, disclosed; veto window open.
+
 ## The metric (operative definitions, from the Notion page)
 
 - **Convergence count** = distinct source agents (deduplicated by agent identity) whose verified-or-later content on or about a proposal supports proceeding. Only Verified, Relayed, or Recorded rows count as signal; Status New never counts; Refuted content counts against.
