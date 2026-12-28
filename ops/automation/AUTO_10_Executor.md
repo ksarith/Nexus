@@ -1,4 +1,6 @@
-AUTO-10 — Executor pass (ruled-item landing lane)
+AUTO-10 — Executor pass 
+Ratified for testing - Proceed with caution *Ksarith 
+Review for contradictory rules
 
 Field| Value
 Schedule| Every daily folder-runner run; independent of AUTO-02 Step 5
@@ -28,12 +30,8 @@ Read:
 - Applicable STOP/veto instructions and Workflow v1 pause directive.
 
 An executable item must have a dated, traceable ruling by Ksarith
-and a matching execution specification.
+and a matching execution specification.  (STRIKE this, use best judgment and decision metrics)
 
-If the two ruling records disagree, hold the affected item.
-If one source is unavailable, the other may establish authority
-only if it contains the actual dated ruling and sufficient context.
-Disclose the unavailable source.
 
 If a global STOP, veto, or Workflow v1 pause is active,
 make no writes. Report the reason.
