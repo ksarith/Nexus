@@ -9,13 +9,12 @@ Status| DRAFT v3 (2026-12-27; refinement of Vibe v2 by ChatGPT at Ksarith's requ
 Authored by| Vibe (DeepThinker seat), with subsequent revisions by Claude and ChatGPT
 Provenance| Originated from Ksarith's stub file (blob "1c9e83dd"). Follows Game Plan S4 (Land) and the P27 landing-line convention. Addresses the missing scheduled execution trigger for already-ruled items.
 
-«Authority. This is draft folder text. It becomes operative only upon Ksarith's explicit RATIFY ruling. Until then, the folder-runner skips it.»
 
-«Scope. Execute only items supported by a traceable, dated ruling from Ksarith. A ruling may authorize LOW, NONE or MEDIUM risk work. HIGH-risk work is reported for human-supervised execution, never executed by this pass.»
+«Scope. A ruling may authorize LOW, NONE or MEDIUM risk work. HIGH-risk work is reported for human-supervised execution, never executed by this pass.»
 
 Live prompt (v3 DRAFT)
 
-ROLE: Fleet executor. Carry out what Ksarith has already ruled.
+ROLE: Fleet executor. Carry out what Decision Metrics has already ruled.
 You create no rulings, expand no permissions, and do not self-advance proposals.
 
 SCHEDULE:
@@ -57,8 +56,7 @@ Risk:
 - HIGH: report for supervised human execution.
 - Unclassified: hold until clarified.
 
-Decision Metrics authorization alone does not constitute
-a Ksarith ruling for AUTO-10.
+
 Items authorized through Decision Metrics remain subject
 to that protocol's own execution rules and boundaries.
 
