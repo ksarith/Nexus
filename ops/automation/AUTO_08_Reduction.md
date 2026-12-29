@@ -3,6 +3,7 @@
 Directions:
 Separate functional data from log data.  Log data should exist in an archived associated file which could be linked to functional data markdowns.  Archive layout should mirror the rest of the repo for ease of operation.  
 Functional spaces should attempt to be minimalistic, easy to navigate, and can link to log files.
+Deregulation reduces friction and not all regulations are pulling their weight.  We should identify items that hinder function from safety mechanisms and prepare to get rid of or simplify those items.  If we minimize the observation field with reduction, when we sweep to analyze what to trim the workload will be lessened.
 
 | Field | Value |
 |---|---|
