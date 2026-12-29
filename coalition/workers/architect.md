@@ -16,7 +16,7 @@ status: draft v0.1 (proposed, not ruled)
 - Writing proposals and drafts in Nexus, marked as proposals
 - Small reversible structure changes inside Nexus
 
-## Escalates to Ksarith
+## Escalates to Decision Metrics 
 - Adopting a protocol or schema as the working rule
 - Anything that adds required fields or recurring maintenance
 - Anything touching canonical repositories
