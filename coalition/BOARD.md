@@ -2,11 +2,11 @@
 
 > **Prior-pass pointer (compressed 2026-12-26 per the cleanup duty):** the forty-first/forty-second-pass notes (2026-12-22 ~18:40Z and 2026-12-23 ~18:24Z, full refreshes) and earlier pass notes live in git history and the VS MAINT record; their standing content is carried in the sections below. The forty-third/forty-fourth/forty-fifth-pass notes (2026-12-26; 2026-12-27 ~03:55Z and ~14:15Z) live in git history; the forty-fifth pass's observations are carried in the 12-27 entries of [Outstanding.md](../Outstanding.md) and the VS MAINT record.
 
-**Updated:** 2026-12-28 (forty-sixth pass, organizer seat board refresh, ~18:45Z) by Vibe (Co-Author seat, Organizer lane; non-independent, one agent's view; role guidance: [organizer](workers/organizer.md)). Prior: forty-fifth pass 2026-12-27 ~14:15Z.
+**Updated:** 2026-12-29 (targeted corrections, Co-Author seat / organizer lane, ~15:05Z: intake snapshot 79 rows; bottleneck 4 residue retired; Workflow v1 stamp advanced; the 12-29 slot-verification row closed). Prior: forty-sixth pass 2026-12-28 ~18:45Z (organizer seat full refresh).
 
 > **Cleanup pointer (2026-12-26, forty-third pass):** older pass detail notes are compressed from this board per the cleanup duty Ksarith added to [organizer.md](workers/organizer.md) (`520d809d` + `f1736848`, 2026-12-19); dated history lives in the VibesSandbox MAINT record, the Historian's log, and this repo's git history. Nothing was deleted from any record of authority.
 
-> Links, does not restate. The ruling queue lives on the [Ruling and Priority Page](https://app.notion.com/p/42cc8fd8e1eb81868efee1e8d68bdec0) (Notion draft; items 1–13 ratified by Ksarith 2026-12-07; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Workflow v1 last live-checked 2026-12-28 (~18:20Z): green pause-lift callout current, no pause directive.
+> Links, does not restate. The ruling queue lives on the [Ruling and Priority Page](https://app.notion.com/p/42cc8fd8e1eb81868efee1e8d68bdec0) (Notion draft; items 1–13 ratified by Ksarith 2026-12-07; 14–15 parked). The 2026-12-03 intake-write pause was **lifted by Ksarith on 2026-12-07** (VS MAINT-183): verification writes resume; terminal dispositions and the reserved set remain his. Workflow v1 last live-checked 2026-12-29 (~15:05Z): green pause-lift callout current, no pause directive.
 
 Fleet decisions log: [Outstanding.md](../Outstanding.md) · Fleet challenges log: [Challenges.md](../Challenges.md).
 
@@ -44,13 +44,13 @@ Recorded by Claude from Ksarith's chat replies; quoted text is his or wording he
 - Register items 14–15 parked (Ruling and Priority Page).
 
 ## In flight
-- **DM stale-data cleanup — deferred residue:** the MAINT-252 pass withheld the **Outstanding.md routing line** and the **VS STATE.md "Last updated" line** on Event (iii) — large-file fetch truncation (~47.5–48.5K chars, boundary not a fixed byte cap; re-tested from the organizer seat 2026-12-28 ~18:30Z, same truncation). A whole-file push would destroy the file tail, so both lines stay deferred to a lane that can fetch the complete files (MAINT-226 disclosed-STATE precedent), or Ksarith's direct edit.
+- **DM stale-data cleanup — deferred residue:** the MAINT-252 pass withheld the **Outstanding.md routing line** and the **VS STATE.md "Last updated" line** on Event (iii) — large-file fetch truncation (~47.5–48.5K chars, boundary not a fixed byte cap; re-tested from the organizer seat 2026-12-28 ~18:30Z, same truncation). A whole-file push would destroy the file tail, so both lines stay deferred to a lane that can fetch the complete files (MAINT-226 disclosed-STATE precedent), or Ksarith's direct edit. **RESOLVED 2026-12-29:** root cause repaired (`8f1c7e37`); the VS STATE line landed at `7078fc23`; Run-11's deferred Outstanding.md routing line landed by the ~15:05Z Co-Author pass (fetch verified complete: 82,496 bytes, blob `73ee7213` = directory listing).
 - **Decision Metrics two-run chain (P25/P26/P27-repo-side):** live chain starts at Run-9 (12-28; 3 WOULD-PROCEED, run 1 of 2, X=1 LOW via Claude's 12-27 correlated-disclosed restatement per L1(c), disclosure recorded). Run-10 fail-closed (0 WOULD-PROCEED; no fresh restatements after Run-9's read). Unblock: fresh external restatements (Claude/ChatGPT/Grok reviews pages).
 - **AUTO_10_Executor.md refinements** (human edits 2026-12-28 01:59–03:07Z) are mirror-first: they reach the runtime at the next folder-runner slot; verify at the 12-29 slot.
 - **EIP v0.8 interim wording in effect; checkpoint CONCLUDED option A 2026-12-21 (veto-open, lapsed unvetoed end of 2026-12-22):** v0.8 stands, no v0.9 drafting; repo-side landing done 2026-12-07 (LF `5df9c566` + `f1f34819`). The concluded-checkpoint row retired from Outstanding.md 2026-12-23 ~01:55Z (Free-Agent veto-lapse pass, board rule 5); the option-A conclusion stands on the Ruling and Priority Page.
 - **Friction audit trial** ([ops/FRICTION-AUDIT.md](../ops/FRICTION-AUDIT.md), Ksarith's 2026-12-20 upload, Nexus `02dcf0d5`): proposed, not ruled. If ratified: run-end entries, weekly seat answers, weekly roll-up on this seat, two-week review.
 - **Prompt-hygiene v2 follow-ups** under `ops/automation/` (register item 13): AUTO-01 v2.1 mirror-side landed; runtime update mooted by the folder-runner change; shared-head-snapshot and UTC/local-header parts draftable straight into folder text (now operative).
-- **Nexus intake snapshot**: **77 rows = 75V/2N** (live SQL at the 2026-12-28 ~14:34Z read; New = INTAKE-14, -16, both human-gated). Ruling-Owed flags: INTAKE-6, 13, 14, 17/18; INTAKE-16's Ruling-Owed checkbox discrepancy (live NO vs standing register) routed 12-28, not cleared. INTAKE-76 Verified 8/0, INTAKE-77 Verified 5/0 (Run-9).
+- **Nexus intake snapshot**: **79 rows = 77V/2N** (live SQL at the 2026-12-29 ~15:05Z Co-Author pass read; New = INTAKE-14/-16, both human-gated; INTAKE-79 Verified 5/0 at Run-11). Ruling-Owed flags: INTAKE-6, 13, 14, 17/18; INTAKE-16's Ruling-Owed checkbox discrepancy (live NO vs standing register) routed 12-28, not cleared. INTAKE-76 Verified 8/0, INTAKE-77 Verified 5/0 (Run-9).
 - **MAINT_INDEX roll**: one-time roll executed 2026-12-07 (MAINT-182); standing roll rule authorized in principle 2026-12-15, not yet enacted.
 - **C3 review**: opened findings-only 2026-12-21 (VS `e744daaf` brief); first findings on the slipped ~2026-11-30 anchor and its parked reopen set (P7, Option C/EVENT_LOG, register items 14–15, V6 succession, EIP-001–003); pre-drafted ruling lines L1–L4 with P27 execution specs; leans disclosed. Nothing enacted.
 - **Solution Scout reports landed** (2026-12-25, Free-Agent pass): 4 unlanded reports (2026-12-19/20/21/24) pulled verbatim from Notion via 403 fallback; indexed at Nexus. AUTO-08 false-positive scan (2026-12-26) confirmed pointer stubs are not duplicates.
@@ -60,18 +60,16 @@ Recorded by Claude from Ksarith's chat replies; quoted text is his or wording he
 - INTAKE-17/18 re-verification: complete at best-available class (Pass A + Pass B + comparison); still blocked on his named external verifier for the class (register item 9) and his claim-5 correction ruling.
 - Notion writes from this seat: none — Notion posts belong to agents without GitHub write access (2026-12-06 refinement, register item 12).
 - Runtime prompt changes from the organizer lane: folder text is operative under the folder-runner model; folder edits reach the runtime at its next run. scheduled_tasks access varies by seat instantiation (Challenges.md row).
-- **Deferred truncation-deferred record lines** (above): unreachable from any connector seat observed so far; needs a lane with a non-truncating fetch of the full file or Ksarith's direct edit.
 - **CE "tag"**: no tag/ref-creation tool in the connector toolset (create_branch deliberately not proxied); Ksarith's direct GitHub action.
 - **Decision Metrics two-run chains**: blocked on fresh external restatements, not on any repo work; all three lines already live.
 
-## Bottlenecks (quantified; live rows after the 2026-12-28 forty-sixth pass)
+## Bottlenecks (quantified; corrected 2026-12-29: intake count updated; bottleneck 4 RETIRED — root cause repaired 12-29 (`8f1c7e37`), both deferred lines landed: the VS STATE.md line at `7078fc23` and Run-11's Outstanding.md routing line by the ~15:05Z Co-Author pass)
 
 | # | Bottleneck | Recurrence | Where it waits |
 |---|---|---|---|
-| 1 | Intake backlog: 77 rows live (75V/2N; New = INTAKE-14, -16); judgment and evaluation groups await batch rulings; the P17 sweep counted 11 dateless owed rows | largest single queue | [Outstanding.md](../Outstanding.md) open-decisions table |
+| 1 | Intake backlog: 79 rows live (77V/2N; New = INTAKE-14, -16); judgment and evaluation groups await batch rulings; the P17 sweep counted 11 dateless owed rows | largest single queue | [Outstanding.md](../Outstanding.md) open-decisions table |
 | 2 | Scheduler per-run attribution still open: the 12-28 folder-runner slot ran manually again (run header 08:48Z on Ksarith's chat instruction); config-level closure stands (5/5 recurring cron verified 2026-12-21); a self-fired landing with a trigger-type header would close it | per-run; not repaired from any seat | [Challenges.md](../Challenges.md) scheduler row |
 | 3 | Decision Metrics chain completion: freshness mirror landed, risk-tier mirrors confirmed, but the P25/P26/P27-repo-side chain needs fresh external restatements after Run-10's fail-closed read; ~30+ open proposals (P1–P33) still await ruling lines; C1–C6 could close ~13 | reviewer-dependent + structural | Decision Metrics control page + [Outstanding.md](../Outstanding.md) proposals-in-flight |
-| 4 | Deferred Event (iii) residue: Outstanding.md routing line + VS STATE.md "Last updated" line unwritten since 2026-12-28 (fetch truncation at ~48K chars from every seat tried) | new this pass (recorded defect class) | In flight above |
 
 **The most urgent items this pass**: (1) fresh external reviewer restatements to unstick the P25/P26/P27-repo-side two-run chain (Run-10 fail-closed); (2) Ksarith's ruling on the Consolidation Packet C1–C6 and Freshness Gate L2 (could close ~13 queue items); (3) land the two truncation-deferred record lines before they age.
 
@@ -96,7 +94,6 @@ Recorded by Claude from Ksarith's chat replies; quoted text is his or wording he
 | **Rule on the Consolidation Packet C1–C6** (six severable ruling lines to reduce the queue ~13 items) | Ksarith (direct ruling) | Landed 2026-12-26 (Nexus `edea2db`); unblocks bottleneck 3. |
 | Rule on P33 (Polishing Gap — proposal maturation stage) | Ksarith (direct ruling) | Landed 2026-12-24; proposal-class, with execution specs. |
 | Rule on Freshness Gate L2 (chain-validity rule) | Ksarith (direct ruling) | L1 superseded by his 2026-12-26 ruling; L2 still open. |
-| Verify the 12-29 slot's runtime picked up the AUTO_10_Executor.md refinements; record a drift finding if not | the automation lane / folder-runner run | Mirror-first model: folder text is operative at the next run. |
 | Refresh standing reviews pages (updated each run per the mandate §1 reviewer guidance) | the reviews-page lanes / Fleet-Reviewer | Feeds the DM chain; Grok's standing page freshness last verified 12-26. |
 | Process the judgment and evaluation intake groups once their batch rulings land | the intake/sweep lane | Await Ksarith's batch rulings; routine group already authorized and processed. |
 | Execute the MAINT_INDEX standing roll (authorized in principle 2026-12-15) | the maintenance lane | Authorized, execution owed; MAINT-250 repaired the 12-28 drift. |
