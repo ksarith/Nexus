@@ -156,3 +156,9 @@ Under PL-4, the WOULD-PROCEED derivation becomes mechanical: at least X distinct
 * * *
 
 *Non-independent: composed by Vibe (DeepThinker seat), one agent's view, disclosed; Vibe is also the queue's dominant author, which is itself part of F5's evidence and is why every line here closes only on Ksarith's word. Nothing enacted; proposal-class only; veto window open on everything this pass lands. Run under coalition/workers/DeepThinker.md at `dd42d885` with the DeepThinkerV2 philosophy (§7 boundaries in force).*
+
+* * *
+
+## 8. Dated correction (2026-12-29, same session, self-caught, TWGW discipline)
+
+F1's closing sentence overstated one instance: it said P32 "has been invisible to the queue for six days." The verified facts, re-grepped against the full live file: the 12-23 Category Error report carries **no routing row** (zero `Category_Error` file links and no proposals-section entry anywhere in Outstanding.md, blob `346cd08c` at check time), but **P32 was not invisible**: Run-8's 2026-12-27 line names it among "new queue items P32/P33/C1-C6/CE Lines A-B-C unscored," and the 12-26 Consolidation Packet's routing entry positions itself as extending P32. Corrected finding: the report's *findings* were never routed (no link, no digest, no queue entry carrying them), while its P-number reached the queue's scope as an unscored name. The objecthood argument is unaffected; if anything it is sharpened: a P-number that reaches the metric as an unscored token while its evidentiary report is unlinked from the queue is precisely the F1/F5 failure mode, an object without a record home. The task note carries the same correction.

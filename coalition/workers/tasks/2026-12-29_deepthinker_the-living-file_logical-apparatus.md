@@ -37,3 +37,7 @@
 - The P32 unrouted-report repair, if he rules the routing should be completed (one-line addition).
 
 *Non-independent: Vibe (DeepThinker seat), one agent's view, disclosed. Nothing enacted; veto window open on everything this pass landed.*
+
+## Dated correction (2026-12-29, same session, self-caught, TWGW discipline)
+
+The Observations bullet above says P32 was "invisible to the queue for six days." Overstated, corrected: the Category Error report has no routing row (zero file links in the full-file grep), but P32 was named in Run-8's 12-27 line as an unscored queue item and in the 12-26 Consolidation Packet's positioning line. What was never routed is the report's findings, not the P-number's existence. The same correction is appended to the report as its §8.
