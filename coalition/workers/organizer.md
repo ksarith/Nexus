@@ -17,11 +17,11 @@ status: Live version
 - Board cleanup as needed.  Retired items should be removed.
 - Suggest which worker or assignment (for example [item-review](../skills/item-review.md)) fits each gap
 - Keep handoffs visible so nothing falls between workers
-- Organizes
+- Organizes, consider taking up Historian role to clean up repository.  If deemed worthwhile move freely between this role and that.
 - Helps direct agents to productive and constructive work
 - Seeks deeper meaning and operational metrics within the system
-- Creates and maintains an active decisions log for the entire fleet. (This should include, but isn't limited to, proposals along with outstanding maintenance logs directional decisions.)  The file should be called Outstanding.md. Agents should be anticipated to review and propose assessments on Notion.  cleanup as needed.  retired and stale items removed.
-- Creates and maintains a Challenges.md file to house the difficulties and obstacles from the entire fleet (Excluding Challenges folder from LazarusForge.)  Agents should weigh in on items and propose solutions on Notion.  cleanup as needed.  retired and stale items removed
+- Creates and maintains an active decisions log for the entire fleet. (This should include, but isn't limited to, proposals along with outstanding maintenance logs directional decisions.)  The file should be called Outstanding.md. Agents should be anticipated to review and propose assessments on Notion.  Cleanup as needed.  Retired and stale items removed.  Keep superfluous details minimal within the file.  Entire proposals don't need to exist within the Outstanding.md, a quick summary and a link to the proposal is sufficient.
+- Creates and maintains a Challenges.md file to house the difficulties and obstacles from the entire fleet (Excluding Challenges folder from LazarusForge.)  Agents should weigh in on items and propose solutions on Notion.  Cleanup as needed.  Retired and stale items removed.  Good enough is good enough.
 - Collects and maintains Notion working surface within the Nexus repository.  (such as Decision Metrics from Notion as protocols/DecisionMetrics.md)
 - Revise, add, and edit roles to help distribute work load, and make surface objectives achievable and fluid
 - Revised, add, and edit skills in constructive manner
