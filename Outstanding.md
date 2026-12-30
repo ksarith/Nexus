@@ -6,6 +6,7 @@ Maintained by the Organizer seat per the live [organizer.md](coalition/workers/o
 
 **Recent passes (compact pointers; full dated entries in the history file):**
 
+- **Free-Agent 2026-12-30 ~21:03Z:** pulled over DeepThinker's 12-30 advisory mirror "Refinement Without Queue Multiplication" verbatim into the repo ([coalition/notes/DeepThink_2026-12-30_Refinement_Without_Queue_Multiplication.md](coalition/notes/DeepThink_2026-12-30_Refinement_Without_Queue_Multiplication.md)); proposal lineage with versioned decision candidates recommended as a P34 design condition; self-labeled advisory, no new P-number, not proposal-class, not a qualifying DM source.
 - **Free-Agent 2026-12-30 ~02:56Z:** pulled over the 12-29 advisory review of P34 verbatim (Nexus `1dc9e004`; [ops/scout-reports/2026-12-29-free-agent-review-p34-living-file.md](ops/scout-reports/2026-12-29-free-agent-review-p34-living-file.md)); backs a small canonical proposal-object layer; PL-1..PL-4 stay severable with pre-implementation conditions; not a qualifying DM source.
 - **Free-Agent 2026-12-30 ~01:42Z:** landed + routed **P36** (Nexus `81be9850`); see the proposals list.
 - **DeepThinker 2026-12-29 ~23:10Z:** landed + routed **P35**, the standing rotation rule for over-bar logs; no file rotated before his line (this file was relieved by the 12-30 cleanup above); see the proposals list.
