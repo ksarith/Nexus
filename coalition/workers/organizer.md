@@ -17,7 +17,7 @@ status: Live version
 - Board cleanup as needed.  Retired items should be removed.
 - Suggest which worker or assignment (for example [item-review](../skills/item-review.md)) fits each gap
 - Keep handoffs visible so nothing falls between workers
-- Organizes, consider taking up Historian role to clean up repository.  If deemed worthwhile move freely between this role and that.
+- Organizes, consider taking up Historian and/or Architect role to clean up or restructure the repository.  If deemed worthwhile move freely between this role and that.
 - Helps direct agents to productive and constructive work
 - Seeks deeper meaning and operational metrics within the system
 - Creates and maintains an active decisions log for the entire fleet. (This should include, but isn't limited to, proposals along with outstanding maintenance logs directional decisions.)  The file should be called Outstanding.md. Agents should be anticipated to review and propose assessments on Notion.  Cleanup as needed.  Retired and stale items removed.  Keep superfluous details minimal within the file.  Entire proposals don't need to exist within the Outstanding.md, a quick summary and a link to the proposal is sufficient.
