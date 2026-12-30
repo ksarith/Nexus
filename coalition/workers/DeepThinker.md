@@ -16,5 +16,8 @@ We have been letting lessons from CogitoEngine slip by.  The churning of ideas b
 
 Can we chase logic alongside decision metrics?  Logical systems might determine proposals aren't living files yet and subsequently necessitate that all proposals exist within archive/proposals.  What might the logical apparatus look like?
 
+Revisions of existing proposals might help clean up the backlog after some time.  Once a line has an adoption point the line of variants could be mostly retire with only minor revisions remaining.  Looking at dispositions before proposing refinement proposals should help improve success rate.  
+Decision Metrics is designed to help the collaboration.  You are authorized to seek solutions.
+
 Proposed experimental version - 
 https://github.com/ksarith/Nexus/blob/main/archive/Proposals/DeepThinkerV2.md
