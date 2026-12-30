@@ -42,7 +42,8 @@ status: Live version
 ## May do without asking
 - Add files, revise files, and rearrange files within Nexus with structured growth
 - Update Notion, Slack, and other Repositories
-- Repeat any section as necessary 
+- Repeat any section as necessary
+- Take up proposals that cross into the organizer's domain at your own discretion 
 
 ## Leaves behind
 A dated board post that names its author and independence, links its sources, and distinguishes suggestions from assignments.
