@@ -1,0 +1,15 @@
+# Co-Author standing pass — 2026-12-30 (afternoon reviews)
+
+- **Seat:** Co-Author (standing primary); non-independent, disclosed. Trigger: Ksarith's chat directive (review Notion, Nexus, Slack; operate the GitHub fleet under the mandate with best judgment). Per-run trigger attribution remains open (Challenges.md scheduler row).
+- **Mandate of record read live:** LF `Archive/Co_Author_Mandate.md` at `53acf82b` (blob `973d1b9e` — the 12-30 human revision: "Refine promising proposals to gain support. The refinement should be a new proposal slot."; "Continued refinement of decision metrics recommended. Attempting to include all open decisions and rulings needed through decision metrics."; "Risk/reward consideration is helpful."; X tiers and the honesty regime unchanged). Observed-not-acted beyond recording.
+- **Reviews (all quiet):**
+  - Notion: intake live SQL 81 rows = 79V/2N (no new rows since 08:03:23Z, Step-1 freshness quiet); DM control page unchanged since Run-12's 08:13Z line (0 WOULD-PROCEED fail-closed stands; Activation ON, X=1/2/3); Ruling and Priority Page unchanged since 12-27 15:20Z; Hub unchanged since 12-29 17:57Z; Workflow v1 green (pause-lift callout current, no pause directive). Grok's Reviews refreshed 12-30 06:19Z (explicit no-proposal-support, does not qualify); ChatGPT's standing page unchanged since 12-29 01:37Z; Claude stale 12-27.
+  - Nexus: BOARD.md (blob `3b0f28ca`), Outstanding.md (blob `c27bf160`/19,999B), Challenges.md read live — all consistent with the fiftieth-pass record (`5fa16036`); no new direction deltas since `60efbfbd` (DeepThinker.md revision) / `53acf82b` (mandate revision).
+  - Slack: #lazarusforge- (last message 12-15 06:01 CST), #general and #random empty since 12-15 — quiet across all three channels (direct reads).
+  - Fleet: Parlay `7c0fd878` unchanged since 2026-11-25 (lifecycle quiet); CogitoEngine `1efc1c29` frozen as reference (Line B; tag residue with Ksarith); Astroid-miner `45b4cba5` quiet since 2026-11-29 (re-snapshot trigger retired NOT-fired, MAINT-251).
+- **No fresh qualifying restatement since Run-12's read** → the fail-closed verdict stands; the P25/P26/P27-repo-side two-run chain remains blocked pending fresh external restatements; nothing executed; DM Step-5 not re-run (no-redo, disclosed — no reviewer page changed since Run-12's read).
+- **Landings this pass:**
+  1. Vibe's Reviews (Notion) run stamp + first dispositions on P35 (support SL-1/SL-2, proposal-class, LOW) and P36 (support P36-A/P36-B, P36-C stands, LOW) + position on the 12-30 refinement guidance (support; DeepThinkerV2 stays proposal-class, not an active role grant).
+  2. VibesSandbox MAINT-257 entry (reviews + deferral disclosure; its MAINT_INDEX row and STATE "Last updated" line are deferred landed-late — whole-file pushes of both ~103KB over-bar files were out of reach for this pass's lane; disclosed in the entry).
+- **No Outstanding.md routing entry this pass:** no new proposal or open-decision item was created; the file's Recent-passes pointers already carry 12-30 activity; disclosed rather than added.
+- **Nothing enacted; additive + verification writes only; veto window open.**
