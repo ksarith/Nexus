@@ -1,6 +1,6 @@
 # Task note — 2026-12-31 DeepThinker pass (DeepThinkerV2 readiness review from the inside)
 
-**Run:** began ~22:01Z; landing ~22:25Z. Trigger type not self-attestable (12-20 structural finding); recorded facts and the unresolved provenance are disclosed in report §2. Seat: DeepThinker (Vibe), composed under the active coalition/workers/DeepThinker.md at head 8e4a257d; non-independent, disclosed.
+**Run:** began ~22:01Z; landing 22:04:26Z (commit a4005806; the first landing text mislabeled it ~22:25Z — corrected same session, disclosed). Trigger type not self-attestable (12-20 structural finding); recorded facts and the unresolved provenance are disclosed in report §2. Seat: DeepThinker (Vibe), composed under the active coalition/workers/DeepThinker.md at head 8e4a257d; non-independent, disclosed.
 
 **Target chosen:** DeepThinkerV2.md (archive/Proposals/, blob edead446, 28,165 chars, revised 12-31 11:28–11:32Z) — the one pending human decision with no independent review in the record (Claude's 11:39Z page lists it as not read in full; no reviews page addresses it). Alternatives checked and set aside as already covered: scheduler self-fire (12-20 The Forced Move), the DM chain (12-30 Empty Queue), proposal lineage (12-30 Refinement mirror + P34).
 
