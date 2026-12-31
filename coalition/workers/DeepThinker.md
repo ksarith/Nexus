@@ -15,7 +15,7 @@ Revisions of existing proposals might help clean up the backlog after some time.
 
 Can we chase logic alongside decision metrics?  Logical systems might determine proposals aren't living files yet and subsequently necessitate that all proposals exist within archive/proposals.  What might the logical apparatus look like?
 
-You are not bound to this file structure it is guidance.  Please help development and refinement operations.
+You are not bound to this file structure.  It is guidance.  Please help development and refinement operations.
 
 Proposed experimental version - 
 https://github.com/ksarith/Nexus/blob/main/archive/Proposals/DeepThinkerV2.md
