@@ -168,3 +168,6 @@ Open items
 4. Confirm the organizer receives completion evidence for S6 closure.
 
 Operational principle: Execute narrowly, verify honestly, report everything, and leave authority where it belongs.
+
+- 2027-01-01 (folder-runner consolidated run Run-15, manual on Ksarith's chat instruction; VS MAINT-261 lane) — first run under the RATIFY (testing) reconciliation. Step 1 controls read live: Workflow v1 green (no pause directive); DM control page Activation ON (X=1/2/3), no STOP/veto line; board In-flight read live at Nexus `79029497`; Ruling and Priority Page carried on MAINT-260's 12-27-unchanged read, not re-fetched (disclosed). Step 2 eligibility: 0 eligible items — the dedicated-pass execution queue (C1–C6, DeepThinkerV2 V2-A..D, P34 PL-1..PL-4, P30/P31, P33, P36 AUTO-08 carrier edit) is recorded-not-started with no execution specifications (no target surfaces, verification methods, or completion dates), and doctrine-class work stays outside executor scope; the friction-audit trial is proposed, not ruled. Result: none (HELD/none). No repository writes; this run-log entry + the Run-15 task note are the only landings. Nothing enacted; non-independent, disclosed; veto window open.
+
