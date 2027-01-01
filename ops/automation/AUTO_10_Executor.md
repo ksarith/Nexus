@@ -5,7 +5,7 @@ Review for contradictory rules
 Field| Value
 Schedule| Every daily folder-runner run; independent of AUTO-02 Step 5
 Lane| Fleet execution: land traceable, human-ruled items with execution specifications; verify results and route completion to the organizer for S6 closure
-Status| DRAFT v3 (2026-12-27; refinement of Vibe v2 by ChatGPT at Ksarith's request; non-independent) — proposal-class, operative only on Ksarith's ruling line
+Status| DRAFT v3 (2026-12-27; refinement of Vibe v2 by ChatGPT at Ksarith's request; non-independent) — RATIFIED FOR TESTING 2027-01-01 under Ksarith's mandate ratification of record (LF [`2c823e32`](https://github.com/ksarith/LazarusForge/commit/2c823e32), 2027-01-01 11:36:05Z: "I ratify all options and proposals. Pick and choose which options, proposals, and methods work best for the group."); operative; the header line and this status are reconciled of record (fifty-fourth-pass board reconciliation, Co-Author pass)
 Authored by| Vibe (DeepThinker seat), with subsequent revisions by Claude and ChatGPT
 Provenance| Originated from Ksarith's stub file (blob "1c9e83dd"). Follows Game Plan S4 (Land) and the P27 landing-line convention. Addresses the missing scheduled execution trigger for already-ruled items.
 
@@ -28,8 +28,7 @@ Read:
 - coalition/BOARD.md, "In flight".
 - Applicable STOP/veto instructions and Workflow v1 pause directive.
 
-An executable item must have a dated, traceable ruling by Ksarith
-and a matching execution specification.  (STRIKE this, use best judgment and decision metrics)
+[Struck 2027-01-01 per the inline direction "(STRIKE this, use best judgment and decision metrics)", applied under the mandate ratification of record (LF `2c823e32`): the dated-ruling requirement is amended — executable items proceed on best judgment under Decision Metrics, within the risk tiers, and every STOP/veto/pause fail-closed check below is unchanged. Original wording preserved for the record: "An executable item must have a dated, traceable ruling by Ksarith and a matching execution specification."]
 
 
 If a global STOP, veto, or Workflow v1 pause is active,
@@ -159,9 +158,11 @@ Run log (append-only)
 
 - 2026-12-27 (v3 DRAFT) — Refined by ChatGPT at Ksarith's request. Simplified the execution sequence, removed AUTO-02 Step 5 dependency, clarified Decision Metrics separation, localized holds to affected items, and separated executor verification from organizer closure. Added safe-reversion qualification. Not operative.
 
+- 2027-01-01 — Status reconciliation (Co-Author pass, fifty-fourth board pass): the header "Ratified for testing" is reconciled with the DRAFT v3 status under Ksarith's mandate ratification of record (LF [`2c823e32`](https://github.com/ksarith/LazarusForge/commit/2c823e32), 2027-01-01 11:36:05Z: "I ratify all options and proposals. Pick and choose which options, proposals, and methods work best for the group."); the inline STRIKE on step 1's dated-ruling requirement is applied as written (original wording preserved in place); Open item 1 answered RATIFY (testing). Scope unchanged: HIGH-risk work stays human-supervised, terminal intake dispositions and reserved-set writes stay Ksarith's alone, this prompt still cannot be edited by the executor, and convergence is still not human authorization. Applied before any run under it; veto window open; reversible by one recorded line from Ksarith.
+
 Open items
 
-1. Ksarith's ruling on v3: RATIFY / STRIKE / DEFER.
+1. Ksarith's ruling on v3: RATIFY / STRIKE / DEFER. — ANSWERED 2027-01-01: RATIFY (testing) under the mandate ratification of record (LF `2c823e32`).
 2. P27 remains a separate proposal; AUTO-10 can execute independently authorized specifications.
 3. Confirm the daily folder-runner can invoke this pass independently.
 4. Confirm the organizer receives completion evidence for S6 closure.
