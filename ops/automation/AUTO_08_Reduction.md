@@ -40,7 +40,21 @@ DO NOT (hard constraints):
 REPORT: a dated append-only entry in the run log below; a VS MAINT entry for material landings; a candidates list for anything awaiting Ksarith's ruling.
 ```
 
+## P36-B carrier — capability share of Nexus work (landed 2027-01-01, dedicated Free-Agent pass)
+
+Executed under Ksarith's mandate ratification of record (LF `2c823e32`, 2027-01-01 11:36:05Z: "I ratify all options and proposals. Pick and choose which options, proposals, and methods work best for the group."), which adopted P36 lines A/B/C (record-only, Co-Author pass ~11:39Z; the AUTO-08 weekly-gate carrier edit was the staged next touch).
+
+At each weekly gate, this lane additionally computes the **capability share of Nexus work** — the P36 re-baseline of the suspended P13 mission ratio: all Nexus commits in the elapsed window (since the previous computed line) classified Machinery / Reports / Records per the bucket table of record in the P36 task note (`coalition/workers/tasks/2026-12-30_free-agent_p13-rebaseline-proposal.md`; the bucket definitions are part of the ruling, amendable only by a dated ruling line):
+
+- **Machinery** (capability): changes to Nexus's durable operating machinery — role files, `ops/automation/*`, protocols, scripts, intake config, docs, README, human uploads of new ops files.
+- **Reports** (analysis/proposal artifacts): DeepThink-style reports and proposal packets — durable findings/proposal objects.
+- **Records** (process bookkeeping): board refreshes, Outstanding.md/Challenges.md routing and pass entries, task notes, intake verification writes, Decision Metrics run lines, MAINT-style run outputs, 403-blocked material imports.
+
+Verification spec (P36-B): every computed line names its window and n; recomputation is a `git log` re-derivation. Method limits carry over disclosed: first-line-message classification is a lossy proxy; bucket edges involve judgment; same-family bias. The first window (2026-12-17T00:00Z..2026-12-30T02:00Z, n=190: Machinery 43 / 22.6%, Reports 28 / 14.7%, Records 119 / 62.6%) stands as the baseline dataset (P36-C). The suspended 0/113 mission ratio is never recomputed.
+
 ## Run log (append-only)
+
+- **2027-01-01 (dedicated Free-Agent pass, P36-B carrier edit; no reduction sweep executed by this pass)** - the staged P36-B carrier edit landed under the mandate ratification of record (LF `2c823e32`): the new P36-B carrier section above makes the weekly gate compute the capability share of Nexus work (Machinery/Reports/Records per the bucket table of record; each computed line names window + n; first window stands as baseline per P36-C). Task note `coalition/workers/tasks/2027-01-01_free-agent_p36-aut08-carrier.md`. No items archived (no merit-test sweep by this pass; the reduction function is unchanged). No doctrine surfaces, control surfaces, or evidence records touched; nothing deleted.
 
 - **2026-12-17 (v1 landing, MAINT-231)** - prompt drafted and landed; no items archived in the landing pass. First-pass candidate observations recorded, not acted on: ops/automation/README.md carried a stale AUTO-05 table row (repaired in the same landing); coalition/workers/tasks/ holds completed task files that become pointer-eligible once their outcomes are confirmed recorded repo-side. Both await the first scheduled run's merit test.
 
