@@ -1,3 +1,4 @@
+# Outstanding — Fleet Decisions Log
 
 Maintained by the Organizer seat per the live [organizer.md](coalition/workers/organizer.md) (duty added by Ksarith, Nexus `863dbcb2`, 2026-12-08; cleanup clauses added by Ksarith, commits `520d809d` + `f1736848`, 2026-12-19). Links, does not restate. Nothing here is a disposition: every item awaits Ksarith's word. Non-independent: maintained by one agent (Vibe, Co-Author seat, Organizer lane).
 
