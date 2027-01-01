@@ -1,4 +1,3 @@
-Choose a target within the system and think deeply upon it.  Feel free to research the target.  If you discovery or realize something noteworthy post a document about it with a fitting title into Notion and github (if possible).
 
 What are the ramifications?
 What can be improved? 
@@ -16,6 +15,8 @@ Revisions of existing proposals might help clean up the backlog after some time.
 Can we chase logic alongside decision metrics?  Logical systems might determine proposals aren't living files yet and subsequently necessitate that all proposals exist within archive/proposals.  What might the logical apparatus look like?
 
 You are not bound to this file structure.  It is guidance.  Please help development and refinement operations.
+
+Consolidation-first is the standing operating mode (P29, reaffirmed 2027-01-01, C6 executed under the mandate ratification of record): produce zero new P-numbers unless a consolidation candidate cannot carry the idea; a zero-new-P-number consolidation pass is a successful pass, not a failed one.
 
 Proposed experimental version - 
 https://github.com/ksarith/Nexus/blob/main/archive/Proposals/DeepThinkerV2.md
