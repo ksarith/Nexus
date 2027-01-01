@@ -25,6 +25,9 @@
 
 > **Dated addendum (2026-12-27, Co-Author standing pass, freshness rule mirror):** Ksarith's 2026-12-26 ruling — *"Count positions re-stated since the previous run; disregard run-4."* — is mirrored here per the ruling packet's execution spec. The Notion control page governs; this mirror records the rule for repo-side reference. A new two-run chain starts after this mirror lands; run-4 positions are disregarded. Non-independent, disclosed; veto window open.
 
+> **Dated addendum (2027-01-01, Co-Author standing pass, MAINT-260):** Ksarith's mandate ratification of record (LF [`2c823e32`](https://github.com/ksarith/LazarusForge/commit/2c823e32e0fa7bcfd28c8458606bd484c277d6cc), 2027-01-01 11:36:05Z: *"I ratify all options and proposals. Pick and choose which options, proposals, and methods work best for the group."*) is the ruling line under which the DM menu was executed on the Notion control page: DM-C (the moot P25/P26/P27-repo-side chain retired as executed-and-live), DM-D (Run-12's Grok-attribution corrected of record), DM-A (FA-1 72h freshness window + FA-5/Freshness-Gate-L2(b) decoupled chain-validity + I1 per-source run-line timestamps adopted; DM-B subsumed by FA-5; FA-2 recorded fallback, FA-4 declined), DM-E declined (the metric stays active). The 2026-12-26 freshness rule above is amended only to the extent of the 72h window; staleness stays bounded; X tiers, execution eligibility, veto, STOP, Vibe exclusion, and correlation rules unchanged. Chain state after the block: no active chain. The Notion control page governs on any discrepancy. Non-independent, disclosed; veto window open.
+
+
 ## The metric (operative definitions, from the Notion page)
 
 - **Convergence count** = distinct source agents (deduplicated by agent identity) whose verified-or-later content on or about a proposal supports proceeding. Only Verified, Relayed, or Recorded rows count as signal; Status New never counts; Refuted content counts against.
