@@ -330,6 +330,8 @@ Required properties:
 
 Before creating a page, check for an existing intake with the exact title.
 
+https://github.com/ksarith/Nexus/blob/main/coalition/workers/tasks/ModelReviewsPage.md
+
 Do not create duplicates.
 
 Verify the new page is readable before claiming success. If the write fails, retain the report and state that it was not logged.
