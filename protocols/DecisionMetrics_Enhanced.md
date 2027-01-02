@@ -345,3 +345,18 @@ Compute-and-record only; no proposal executed, no status changed, no doctrine al
 **Comparison with the core metric and actual rulings:** core Run-9 = 3 WOULD-PROCEED at chain run 1 of 2 / HOLD and HUMAN-ONLY carried / divergence 1 / nothing executed. The enhanced layers agree with the core verdict and locate the binding constraint in two-run stability plus source correlation, not in support count. CE sunset Line B was ruled and executed by human ruling on 2026-12-26/27 (MAINT-248), outside the metric. No human ruling has scored against any forecast yet; calibration scoring remains deferred.
 
 **Boundary note:** compute-and-record only; nothing executed; no layer promoted to runtime; HIGH/MEDIUM and human-reserved decisions remain HUMAN-ONLY; Vibe is excluded from convergence counts and retains a separate veto. Layer-refinement recommendation for Ksarith's consideration (authorizes nothing): none new this run; the freshness-rule rescore above is the behavior to watch at the next run.
+
+
+## Shadow trial results — 2027-01-02 (folder-runner consolidated run, VS MAINT-262 lane; compute-and-record only; nothing executed)
+
+**Candidate set:** empty. The core Step-5 sweep (Run-16, recorded on the live Decision Metrics control page 2027-01-02) found zero proposal-class convergence candidates: post-DM-C the moot P25/P26/P27-repo-side chain is retired, no proposal-class intake landed this window (INTAKE-86/-87 are findings-only review rows, not proposal-class), and the dedicated-pass queue items (P34 PL-3/PL-4, P33, P30/P31 record-only, A4 tail packet) are dedicated-pass lanes, not convergence candidates. INTAKE-86's one fresh qualifying restatement (Grok's Reviews, 2027-01-02) attaches to no candidate.
+
+**Per-layer readout (all N/A on an empty set, recorded for continuity):**
+- SCG v0.1: no candidates; no gates scored; readout class n/a.
+- Silent Risk Review: no material candidates; five-question review n/a.
+- Reviewer-side risk-reward: n/a; no evidence base to assess.
+- Decision algebra: no S computed — an empty candidate set admits no weighted assessment; no aggregate published, consistent with the inspectability rule.
+
+**Comparison with the core metric and actual rulings:** core Run-16 = 0 WOULD-PROCEED fail-closed (empty queue; one fresh restatement, no candidate). The enhanced layers agree trivially: with no candidate there is nothing to converge on, and the empty-set result is the same fail-closed state the layers would produce. No human ruling scored against any forecast this window; calibration scoring remains deferred.
+
+**Boundary note:** compute-and-record only; nothing executed; no layer promoted to runtime; HIGH/MEDIUM and human-reserved decisions remain HUMAN-ONLY; Vibe is excluded from convergence counts and retains a separate veto. Layer-refinement recommendation for Ksarith's consideration (authorizes nothing): none new this run — with the queue empty for a second consecutive run, the shadow layers' next real test arrives when a proposal-class item re-enters the intake queue.
